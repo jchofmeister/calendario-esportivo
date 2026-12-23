@@ -1,0 +1,44 @@
+name: Atualizar calendários
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia, 06:17 em Brasília
+  workflow_dispatch:
+  push:
+    paths: ["data/**", "src/**", "scripts/**", "config.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Atualizar F1 (API Jolpica)
+        continue-on-error: true
+        run: python scripts/atualizar_f1.py
+      - name: Atualizar NBA e NFL (NBA.com e ESPN)
+        continue-on-error: true
+        run: python scripts/atualizar_bola.py
+      - name: Atualizar ligas europeias (openfootball)
+        continue-on-error: true
+        run: python scripts/gerar_ligas.py
+      - name: Grandes eventos
+        continue-on-error: true
+        run: python scripts/gerar_grandes.py
+      - name: Atualizar notícias (Google Notícias)
+        continue-on-error: true
+        run: python scripts/atualizar_noticias.py
+      - name: Gerar site e .ics
+        run: python scripts/build.py
+      - name: Salvar mudanças
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Atualização automática dos calendários"
+          git push
