@@ -1,0 +1,101 @@
+[
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 1,
+  "evento": "Etapa Santa Cruz do Sul (RS) – Opening",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-03-14T13:00:00Z",
+  "fim": "2027-03-14T18:00:00Z",
+  "local": "Autódromo de Santa Cruz do Sul",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 2,
+  "evento": "Etapa Cascavel (PR) – Sunset Race",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-04-11T18:00:00Z",
+  "fim": "2027-04-11T21:30:00Z",
+  "local": "Autódromo Zilmar Beux",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 3,
+  "evento": "Etapa Chapecó (SC) – Estreia no anel externo",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-05-16T13:00:00Z",
+  "fim": "2027-05-16T18:00:00Z",
+  "local": "Anel externo do Autódromo de Chapecó",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 4,
+  "evento": "Etapa Interlagos (SP)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-06-06T13:00:00Z",
+  "fim": "2027-06-06T18:00:00Z",
+  "local": "Autódromo José Carlos Pace",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 5,
+  "evento": "Etapa Cuiabá (MT) – Night Challenge",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-07-04T20:00:00Z",
+  "fim": "2027-07-04T22:00:00Z",
+  "local": "Oval do Autódromo de Mato Grosso",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 6,
+  "evento": "Etapa Mogi Guaçu (SP)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-08-01T13:00:00Z",
+  "fim": "2027-08-01T18:00:00Z",
+  "local": "Autódromo Velocitta",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 7,
+  "evento": "Etapa Curvelo (MG)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-09-19T13:00:00Z",
+  "fim": "2027-09-19T18:00:00Z",
+  "local": "Oval do Circuito dos Cristais",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 8,
+  "evento": "Etapa Londrina (PR)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-10-24T13:00:00Z",
+  "fim": "2027-10-24T18:00:00Z",
+  "local": "Autódromo de Londrina",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "nascar-brasil",
+  "etapa": 9,
+  "evento": "Etapa Goiânia (GO) – Final",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-12-12T13:00:00Z",
+  "fim": "2027-12-12T18:00:00Z",
+  "local": "Autódromo Internacional Ayrton Senna",
+  "horario_estimado": true
+ }
+]

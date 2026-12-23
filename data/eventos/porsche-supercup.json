@@ -1,0 +1,98 @@
+[
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 1,
+  "evento": "GP de Mônaco",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-06",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "local": "Monte Carlo",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 2,
+  "evento": "GP de Portugal",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-20",
+  "fim": "2027-06-21",
+  "dia_inteiro": true,
+  "local": "Portimão",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 3,
+  "evento": "GP da Áustria",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-07-11",
+  "fim": "2027-07-12",
+  "dia_inteiro": true,
+  "local": "Spielberg",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 4,
+  "evento": "GP da Bélgica",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-07-25",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "local": "Spa-Francorchamps",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 5,
+  "evento": "GP da Hungria",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-08-01",
+  "fim": "2027-08-02",
+  "dia_inteiro": true,
+  "local": "Hungaroring",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 6,
+  "evento": "GP da Itália",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-09-05",
+  "fim": "2027-09-06",
+  "dia_inteiro": true,
+  "local": "Monza",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 7,
+  "evento": "GP da Espanha",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-09-12",
+  "fim": "2027-09-13",
+  "dia_inteiro": true,
+  "local": "Madri",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "porsche-supercup",
+  "etapa": 8,
+  "evento": "GP da Turquia",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-10-03",
+  "fim": "2027-10-04",
+  "dia_inteiro": true,
+  "local": "Istambul",
+  "horario_estimado": true
+ }
+]

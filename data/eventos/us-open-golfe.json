@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "us-open-golfe",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Torneio",
+  "evento": "Rodadas 1 a 4",
+  "local": "Pebble Beach, Califórnia (EUA)",
+  "inicio": "2027-06-17",
+  "fim": "2027-06-21",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "us-open-golfe",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Rodada final",
+  "evento": "Domingo",
+  "local": "Pebble Beach, Califórnia (EUA)",
+  "inicio": "2027-06-20",
+  "fim": "2027-06-21",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

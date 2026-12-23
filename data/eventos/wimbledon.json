@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "wimbledon",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Chave principal",
+  "evento": "Torneio (1ª rodada à final)",
+  "local": "All England Club, Londres (Inglaterra)",
+  "inicio": "2027-06-28",
+  "fim": "2027-07-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wimbledon",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Final feminina",
+  "evento": "Final de simples",
+  "local": "All England Club, Londres (Inglaterra)",
+  "inicio": "2027-07-10",
+  "fim": "2027-07-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wimbledon",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Final masculina",
+  "evento": "Final de simples",
+  "local": "All England Club, Londres (Inglaterra)",
+  "inicio": "2027-07-11",
+  "fim": "2027-07-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

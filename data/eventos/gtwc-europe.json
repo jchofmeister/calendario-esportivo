@@ -1,0 +1,122 @@
+[
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 1,
+  "evento": "Paul Ricard (Endurance)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "local": "Le Castellet (França)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 2,
+  "evento": "Brands Hatch (Sprint)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "local": "Brands Hatch (Reino Unido)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 3,
+  "evento": "Ímola (Endurance)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "local": "Ímola (Itália)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 4,
+  "evento": "CrowdStrike 24 Horas de Spa",
+  "sessao": "Corrida de 24 horas",
+  "tipo": "corrida",
+  "inicio": "2027-06-26",
+  "fim": "2027-06-28",
+  "dia_inteiro": true,
+  "local": "Spa (Bélgica)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 5,
+  "evento": "Misano (Sprint)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-07-18",
+  "fim": "2027-07-19",
+  "dia_inteiro": true,
+  "local": "Misano (Itália)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 6,
+  "evento": "Magny-Cours (Sprint)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-08-01",
+  "fim": "2027-08-02",
+  "dia_inteiro": true,
+  "local": "Magny-Cours (França)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 7,
+  "evento": "Nürburgring (Endurance)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-08-29",
+  "fim": "2027-08-30",
+  "dia_inteiro": true,
+  "local": "Nürburg (Alemanha)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 8,
+  "evento": "Zandvoort (Sprint)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-09-19",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "local": "Zandvoort (Holanda)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 9,
+  "evento": "Hungaroring (Sprint)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-10-03",
+  "fim": "2027-10-04",
+  "dia_inteiro": true,
+  "local": "Budapeste (Hungria)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "gtwc-europe",
+  "etapa": 10,
+  "evento": "Barcelona (Endurance) – final",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-10-24",
+  "fim": "2027-10-25",
+  "dia_inteiro": true,
+  "local": "Barcelona (Espanha)",
+  "horario_estimado": true
+ }
+]

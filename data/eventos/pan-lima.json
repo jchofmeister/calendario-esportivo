@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "pan-lima",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Jogos Pan-Americanos",
+  "evento": "Competições",
+  "local": "Lima (Peru)",
+  "inicio": "2027-07-23",
+  "fim": "2027-08-09",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "pan-lima",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "Cerimônia de abertura",
+  "evento": "Abertura",
+  "local": "Lima (Peru)",
+  "inicio": "2027-07-23",
+  "fim": "2027-07-24",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "pan-lima",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Cerimônia de encerramento",
+  "evento": "Encerramento",
+  "local": "Lima (Peru)",
+  "inicio": "2027-08-08",
+  "fim": "2027-08-09",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

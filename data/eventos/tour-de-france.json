@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "tour-de-france",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Grande volta",
+  "evento": "21 etapas",
+  "local": "Edimburgo (Escócia) a Paris",
+  "inicio": "2027-07-02",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "tour-de-france",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Última etapa",
+  "evento": "Chegada final",
+  "local": "Edimburgo (Escócia) a Paris",
+  "inicio": "2027-07-25",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

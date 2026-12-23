@@ -1,0 +1,182 @@
+[
+ {
+  "competicao": "imsa",
+  "busca": "Rolex 24",
+  "titulo": "24 Horas de Daytona"
+ },
+ {
+  "competicao": "dakar",
+  "busca": "Dakar",
+  "titulo": "Rally Dakar"
+ },
+ {
+  "competicao": "brasileirao",
+  "busca": "Supercopa Rei",
+  "titulo": "Supercopa Rei"
+ },
+ {
+  "competicao": "brasileirao",
+  "busca": "Abertura do Brasileirão",
+  "titulo": "Abertura do Brasileirão"
+ },
+ {
+  "competicao": "australian-open",
+  "busca": "Final feminina",
+  "titulo": "Australian Open – final feminina"
+ },
+ {
+  "competicao": "australian-open",
+  "busca": "Final masculina",
+  "titulo": "Australian Open – final masculina"
+ },
+ {
+  "competicao": "nfl",
+  "busca": "Super Bowl",
+  "titulo": "Super Bowl LXI"
+ },
+ {
+  "competicao": "nba",
+  "busca": "All-Star Game",
+  "titulo": "NBA All-Star Game"
+ },
+ {
+  "competicao": "nascar-cup",
+  "busca": "Daytona 500",
+  "titulo": "Daytona 500"
+ },
+ {
+  "competicao": "f1",
+  "busca": "GP do Bahrein|Corrida",
+  "titulo": "F1 – abertura da temporada (GP do Bahrein)"
+ },
+ {
+  "competicao": "motogp",
+  "busca": "GP do Brasil|Corrida",
+  "titulo": "MotoGP – GP do Brasil"
+ },
+ {
+  "competicao": "masters",
+  "busca": "Rodada final",
+  "titulo": "The Masters – rodada final"
+ },
+ {
+  "competicao": "nba",
+  "busca": "NBA Finais",
+  "titulo": "Finais da NBA"
+ },
+ {
+  "competicao": "indycar",
+  "busca": "500 Milhas",
+  "titulo": "500 Milhas de Indianápolis"
+ },
+ {
+  "competicao": "champions",
+  "busca": "Final",
+  "titulo": "Final da Champions League"
+ },
+ {
+  "competicao": "roland-garros",
+  "busca": "Final feminina",
+  "titulo": "Roland-Garros – final feminina"
+ },
+ {
+  "competicao": "roland-garros",
+  "busca": "Final masculina",
+  "titulo": "Roland-Garros – final masculina"
+ },
+ {
+  "competicao": "f1",
+  "busca": "GP de Mônaco|Corrida",
+  "titulo": "F1 – GP de Mônaco"
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "busca": "Senior TT",
+  "titulo": "Isle of Man TT – Senior TT"
+ },
+ {
+  "competicao": "wec",
+  "busca": "Le Mans",
+  "titulo": "24 Horas de Le Mans"
+ },
+ {
+  "competicao": "copa-feminina",
+  "busca": "Abertura",
+  "titulo": "Copa do Mundo Feminina – abertura (Brasil)"
+ },
+ {
+  "competicao": "tour-de-france",
+  "busca": "Grande volta",
+  "titulo": "Tour de France"
+ },
+ {
+  "competicao": "wimbledon",
+  "busca": "Final feminina",
+  "titulo": "Wimbledon – final feminina"
+ },
+ {
+  "competicao": "wimbledon",
+  "busca": "Final masculina",
+  "titulo": "Wimbledon – final masculina"
+ },
+ {
+  "competicao": "the-open",
+  "busca": "Rodada final",
+  "titulo": "The Open – rodada final"
+ },
+ {
+  "competicao": "pan-lima",
+  "busca": "Cerimônia de abertura",
+  "titulo": "Pan-Americano Lima 2027 – abertura"
+ },
+ {
+  "competicao": "copa-feminina",
+  "busca": "Final",
+  "titulo": "Final da Copa do Mundo Feminina"
+ },
+ {
+  "competicao": "us-open-tenis",
+  "busca": "Final feminina",
+  "titulo": "US Open – final feminina"
+ },
+ {
+  "competicao": "us-open-tenis",
+  "busca": "Final masculina",
+  "titulo": "US Open – final masculina"
+ },
+ {
+  "competicao": "f1",
+  "busca": "GP de São Paulo|Corrida",
+  "titulo": "F1 – GP de São Paulo (Interlagos)"
+ },
+ {
+  "competicao": "sul-americana",
+  "busca": "Final",
+  "titulo": "Final da Sul-Americana"
+ },
+ {
+  "competicao": "libertadores",
+  "busca": "Final",
+  "titulo": "Final da Libertadores"
+ },
+ {
+  "competicao": "brasileirao",
+  "busca": "38ª rodada",
+  "titulo": "Última rodada do Brasileirão"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "busca": "Final",
+  "titulo": "Final da Copa do Brasil"
+ },
+ {
+  "competicao": "stock-car",
+  "busca": "Super Final",
+  "titulo": "Stock Car – Super Final"
+ },
+ {
+  "competicao": "f1",
+  "busca": "GP de Abu Dhabi|Corrida",
+  "titulo": "F1 – GP de Abu Dhabi (última etapa)"
+ }
+]

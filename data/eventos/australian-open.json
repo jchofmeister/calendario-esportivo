@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "australian-open",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Chave principal",
+  "evento": "Torneio (1ª rodada à final)",
+  "local": "Melbourne Park, Melbourne (Austrália)",
+  "inicio": "2027-01-17",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "australian-open",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Final feminina",
+  "evento": "Final de simples",
+  "local": "Melbourne Park, Melbourne (Austrália)",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "australian-open",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Final masculina",
+  "evento": "Final de simples",
+  "local": "Melbourne Park, Melbourne (Austrália)",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

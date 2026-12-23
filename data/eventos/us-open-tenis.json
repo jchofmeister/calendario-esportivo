@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "us-open-tenis",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Chave principal",
+  "evento": "Torneio (1ª rodada à final)",
+  "local": "Flushing Meadows, Nova York (EUA)",
+  "inicio": "2027-08-29",
+  "fim": "2027-09-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "us-open-tenis",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Final feminina",
+  "evento": "Final de simples",
+  "local": "Flushing Meadows, Nova York (EUA)",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "us-open-tenis",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Final masculina",
+  "evento": "Final de simples",
+  "local": "Flushing Meadows, Nova York (EUA)",
+  "inicio": "2027-09-12",
+  "fim": "2027-09-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

@@ -1,0 +1,3233 @@
+[
+ {
+  "competicao": "bundesliga",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Augsburg",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-stuttgart-augsburg",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Bayer Leverkusen",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-hamburgo-bayer-leverkusen",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Colônia x Freiburg",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-colonia-freiburg",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Schalke 04",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-schalke-04",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Elversberg",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-elversberg",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Bayern de Munique",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-bayern-de-munique",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Mainz",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-mainz",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Union Berlin",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-union-berlin",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Paderborn x RB Leipzig",
+  "evento": "Rodada 15",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-paderborn-rb-leipzig",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Mainz x Hoffenheim",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-mainz-hoffenheim",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Hamburgo",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-freiburg-hamburgo",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Werder Bremen",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-schalke-04-werder-bremen",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Stuttgart",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-stuttgart",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Paderborn",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-union-berlin-paderborn",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Bayer Leverkusen",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-bayer-leverkusen",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Borussia M'gladbach",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-augsburg-borussia-m-gladbach",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Eintracht Frankfurt",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-elversberg-eintracht-frankfurt",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Colônia x Borussia Dortmund",
+  "evento": "Rodada 16",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-colonia-borussia-dortmund",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Elversberg",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-elversberg",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Bayern de Munique",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-bayern-de-munique",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Colônia",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-paderborn-colonia",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x RB Leipzig",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-rb-leipzig",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Schalke 04",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-schalke-04",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Mainz",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-stuttgart-mainz",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Augsburg",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-hamburgo-augsburg",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Union Berlin",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-union-berlin",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Freiburg",
+  "evento": "Rodada 17",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-freiburg",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Freiburg",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-freiburg",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Borussia Dortmund",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-hamburgo-borussia-dortmund",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Mainz",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-paderborn-mainz",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Augsburg",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-schalke-04-augsburg",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Colônia",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-colonia",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Bayern de Munique",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-stuttgart-bayern-de-munique",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x RB Leipzig",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-rb-leipzig",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Union Berlin",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-union-berlin",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Elversberg",
+  "evento": "Rodada 18",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-elversberg",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Borussia M'gladbach",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-elversberg-borussia-m-gladbach",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Eintracht Frankfurt",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-augsburg-eintracht-frankfurt",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Mainz x Hamburgo",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-mainz-hamburgo",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Werder Bremen",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-werder-bremen",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Colônia x Stuttgart",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-colonia-stuttgart",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Bayer Leverkusen",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-union-berlin-bayer-leverkusen",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Paderborn",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-freiburg-paderborn",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Hoffenheim",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-hoffenheim",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Schalke 04",
+  "evento": "Rodada 19",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-schalke-04",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Mainz",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-mainz",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Freiburg",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-freiburg",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Union Berlin",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-schalke-04-union-berlin",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x RB Leipzig",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-hamburgo-rb-leipzig",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 50,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Augsburg",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-augsburg",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 51,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Colônia",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-colonia",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 52,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Hoffenheim",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-stuttgart-hoffenheim",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 53,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Elversberg",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-elversberg",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 54,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Borussia Dortmund",
+  "evento": "Rodada 20",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-paderborn-borussia-dortmund",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 55,
+  "tipo": "jogo",
+  "sessao": "Colônia x Hamburgo",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-colonia-hamburgo",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 56,
+  "tipo": "jogo",
+  "sessao": "Mainz x Borussia M'gladbach",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-mainz-borussia-m-gladbach",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 57,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Bayern de Munique",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-union-berlin-bayern-de-munique",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 58,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Schalke 04",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-elversberg-schalke-04",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 59,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Stuttgart",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-stuttgart",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 60,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Paderborn",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-paderborn",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 61,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Eintracht Frankfurt",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-freiburg-eintracht-frankfurt",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 62,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Werder Bremen",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-augsburg-werder-bremen",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 63,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Bayer Leverkusen",
+  "evento": "Rodada 21",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-bayer-leverkusen",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 64,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Freiburg",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-schalke-04-freiburg",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 65,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Paderborn",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-stuttgart-paderborn",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 66,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Colônia",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-colonia",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 67,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Borussia Dortmund",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-borussia-dortmund",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 68,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Hoffenheim",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-hamburgo-hoffenheim",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 69,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Mainz",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-mainz",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 70,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x RB Leipzig",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-rb-leipzig",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 71,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Augsburg",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-augsburg",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 72,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Union Berlin",
+  "evento": "Rodada 22",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-elversberg-union-berlin",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 73,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Hamburgo",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-stuttgart-hamburgo",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 74,
+  "tipo": "jogo",
+  "sessao": "Colônia x Eintracht Frankfurt",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-colonia-eintracht-frankfurt",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 75,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Bayer Leverkusen",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-freiburg-bayer-leverkusen",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 76,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Elversberg",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-augsburg-elversberg",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 77,
+  "tipo": "jogo",
+  "sessao": "Mainz x Schalke 04",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-mainz-schalke-04",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 78,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Borussia M'gladbach",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-borussia-m-gladbach",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 79,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Werder Bremen",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-paderborn-werder-bremen",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 80,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Bayern de Munique",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-bayern-de-munique",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 81,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Union Berlin",
+  "evento": "Rodada 23",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-union-berlin",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 82,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Borussia Dortmund",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-borussia-dortmund",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 83,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Colônia",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-schalke-04-colonia",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 84,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Hoffenheim",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-hoffenheim",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 85,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Freiburg",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-freiburg",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 86,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Mainz",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-mainz",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 87,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Augsburg",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-union-berlin-augsburg",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 88,
+  "tipo": "jogo",
+  "sessao": "Elversberg x RB Leipzig",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-elversberg-rb-leipzig",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 89,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Stuttgart",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-stuttgart",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 90,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Paderborn",
+  "evento": "Rodada 24",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-hamburgo-paderborn",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 91,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Bayern de Munique",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-bayern-de-munique",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 92,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Augsburg",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-freiburg-augsburg",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 93,
+  "tipo": "jogo",
+  "sessao": "Mainz x Elversberg",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-mainz-elversberg",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 94,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Eintracht Frankfurt",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-hamburgo-eintracht-frankfurt",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 95,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Bayer Leverkusen",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-stuttgart-bayer-leverkusen",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 96,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Schalke 04",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-schalke-04",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 97,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Borussia M'gladbach",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-paderborn-borussia-m-gladbach",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 98,
+  "tipo": "jogo",
+  "sessao": "Colônia x Union Berlin",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-colonia-union-berlin",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 99,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Werder Bremen",
+  "evento": "Rodada 25",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-werder-bremen",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 100,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Freiburg",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-union-berlin-freiburg",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 101,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Borussia Dortmund",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-elversberg-borussia-dortmund",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 102,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Paderborn",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-paderborn",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 103,
+  "tipo": "jogo",
+  "sessao": "Augsburg x RB Leipzig",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-augsburg-rb-leipzig",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 104,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Hamburgo",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-hamburgo",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 105,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Stuttgart",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-stuttgart",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 106,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Hoffenheim",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-schalke-04-hoffenheim",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 107,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Mainz",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-mainz",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 108,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Colônia",
+  "evento": "Rodada 26",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-colonia",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 109,
+  "tipo": "jogo",
+  "sessao": "Colônia x Bayern de Munique",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-colonia-bayern-de-munique",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 110,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Eintracht Frankfurt",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-eintracht-frankfurt",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 111,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Borussia M'gladbach",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-borussia-m-gladbach",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 112,
+  "tipo": "jogo",
+  "sessao": "Mainz x Augsburg",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-mainz-augsburg",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 113,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Schalke 04",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-stuttgart-schalke-04",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 114,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Union Berlin",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-union-berlin",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 115,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Elversberg",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-freiburg-elversberg",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 116,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Werder Bremen",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-hamburgo-werder-bremen",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 117,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Bayer Leverkusen",
+  "evento": "Rodada 27",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-paderborn-bayer-leverkusen",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 118,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Freiburg",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-freiburg",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 119,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Colônia",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-elversberg-colonia",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 120,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Hamburgo",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-hamburgo",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 121,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Hoffenheim",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-augsburg-hoffenheim",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 122,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Werder Bremen",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-werder-bremen",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 123,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Stuttgart",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-stuttgart",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 124,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Mainz",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-union-berlin-mainz",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 125,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Borussia Dortmund",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-borussia-dortmund",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 126,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Paderborn",
+  "evento": "Rodada 28",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-schalke-04-paderborn",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 127,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Elversberg",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-stuttgart-elversberg",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 128,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Bayern de Munique",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-paderborn-bayern-de-munique",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 129,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Freiburg",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-freiburg",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 130,
+  "tipo": "jogo",
+  "sessao": "Mainz x RB Leipzig",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-mainz-rb-leipzig",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 131,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Eintracht Frankfurt",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-eintracht-frankfurt",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 132,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Schalke 04",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-schalke-04",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 133,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Union Berlin",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-hamburgo-union-berlin",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 134,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Bayer Leverkusen",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-bayer-leverkusen",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 135,
+  "tipo": "jogo",
+  "sessao": "Colônia x Augsburg",
+  "evento": "Rodada 29",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-colonia-augsburg",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 136,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Werder Bremen",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-werder-bremen",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 137,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Borussia M'gladbach",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-borussia-m-gladbach",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 138,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Stuttgart",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-union-berlin-stuttgart",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 139,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Hoffenheim",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-hoffenheim",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 140,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Hamburgo",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-schalke-04-hamburgo",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 141,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Paderborn",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-elversberg-paderborn",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 142,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Borussia Dortmund",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-augsburg-borussia-dortmund",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 143,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Mainz",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-freiburg-mainz",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 144,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Colônia",
+  "evento": "Rodada 30",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-colonia",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 145,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Bayern de Munique",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-bayern-de-munique",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 146,
+  "tipo": "jogo",
+  "sessao": "Colônia x Mainz",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-colonia-mainz",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 147,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Elversberg",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-hamburgo-elversberg",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 148,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x RB Leipzig",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-rb-leipzig",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 149,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Union Berlin",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-union-berlin",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 150,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Augsburg",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-paderborn-augsburg",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 151,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Freiburg",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-stuttgart-freiburg",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 152,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Schalke 04",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-schalke-04",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 153,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Bayer Leverkusen",
+  "evento": "Rodada 31",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-bayer-leverkusen",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 154,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Eintracht Frankfurt",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-schalke-04-eintracht-frankfurt",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 155,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Paderborn",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-paderborn",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 156,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Colônia",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-freiburg-colonia",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 157,
+  "tipo": "jogo",
+  "sessao": "Mainz x Borussia Dortmund",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-mainz-borussia-dortmund",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 158,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Stuttgart",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-augsburg-stuttgart",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 159,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Werder Bremen",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-union-berlin-werder-bremen",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 160,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Hoffenheim",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-elversberg-hoffenheim",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 161,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Hamburgo",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-hamburgo",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 162,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Borussia M'gladbach",
+  "evento": "Rodada 32",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-borussia-m-gladbach",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 163,
+  "tipo": "jogo",
+  "sessao": "Eintracht Frankfurt x Elversberg",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "EINTRACHT-FRANKFURT",
+   "ELVERSBERG"
+  ],
+  "uid": "bundesliga-2027-eintracht-frankfurt-elversberg",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 164,
+  "tipo": "jogo",
+  "sessao": "Paderborn x Union Berlin",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "PADERBORN",
+   "UNION-BERLIN"
+  ],
+  "uid": "bundesliga-2027-paderborn-union-berlin",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 165,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x RB Leipzig",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "STUTTGART",
+   "RB-LEIPZIG"
+  ],
+  "uid": "bundesliga-2027-stuttgart-rb-leipzig",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 166,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x Colônia",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "COLONIA"
+  ],
+  "uid": "bundesliga-2027-borussia-dortmund-colonia",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 167,
+  "tipo": "jogo",
+  "sessao": "Hamburgo x Freiburg",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "HAMBURGO",
+   "FREIBURG"
+  ],
+  "uid": "bundesliga-2027-hamburgo-freiburg",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 168,
+  "tipo": "jogo",
+  "sessao": "Bayer Leverkusen x Bayern de Munique",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "BAYER-LEVERKUSEN",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "bundesliga-2027-bayer-leverkusen-bayern-de-munique",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 169,
+  "tipo": "jogo",
+  "sessao": "Werder Bremen x Schalke 04",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "WERDER-BREMEN",
+   "SCHALKE-04"
+  ],
+  "uid": "bundesliga-2027-werder-bremen-schalke-04",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 170,
+  "tipo": "jogo",
+  "sessao": "Borussia M'gladbach x Augsburg",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "BORUSSIA-M-GLADBACH",
+   "AUGSBURG"
+  ],
+  "uid": "bundesliga-2027-borussia-m-gladbach-augsburg",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 171,
+  "tipo": "jogo",
+  "sessao": "Hoffenheim x Mainz",
+  "evento": "Rodada 33",
+  "local": "Alemanha",
+  "times": [
+   "HOFFENHEIM",
+   "MAINZ"
+  ],
+  "uid": "bundesliga-2027-hoffenheim-mainz",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 172,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Hoffenheim",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "RB-LEIPZIG",
+   "HOFFENHEIM"
+  ],
+  "uid": "bundesliga-2027-rb-leipzig-hoffenheim",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 173,
+  "tipo": "jogo",
+  "sessao": "Union Berlin x Borussia M'gladbach",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "UNION-BERLIN",
+   "BORUSSIA-M-GLADBACH"
+  ],
+  "uid": "bundesliga-2027-union-berlin-borussia-m-gladbach",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 174,
+  "tipo": "jogo",
+  "sessao": "Mainz x Stuttgart",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "MAINZ",
+   "STUTTGART"
+  ],
+  "uid": "bundesliga-2027-mainz-stuttgart",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 175,
+  "tipo": "jogo",
+  "sessao": "Schalke 04 x Bayer Leverkusen",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "SCHALKE-04",
+   "BAYER-LEVERKUSEN"
+  ],
+  "uid": "bundesliga-2027-schalke-04-bayer-leverkusen",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 176,
+  "tipo": "jogo",
+  "sessao": "Elversberg x Werder Bremen",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "ELVERSBERG",
+   "WERDER-BREMEN"
+  ],
+  "uid": "bundesliga-2027-elversberg-werder-bremen",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 177,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Eintracht Frankfurt",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "EINTRACHT-FRANKFURT"
+  ],
+  "uid": "bundesliga-2027-bayern-de-munique-eintracht-frankfurt",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 178,
+  "tipo": "jogo",
+  "sessao": "Augsburg x Hamburgo",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "AUGSBURG",
+   "HAMBURGO"
+  ],
+  "uid": "bundesliga-2027-augsburg-hamburgo",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 179,
+  "tipo": "jogo",
+  "sessao": "Freiburg x Borussia Dortmund",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "FREIBURG",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "bundesliga-2027-freiburg-borussia-dortmund",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "bundesliga",
+  "etapa": 180,
+  "tipo": "jogo",
+  "sessao": "Colônia x Paderborn",
+  "evento": "Rodada 34",
+  "local": "Alemanha",
+  "times": [
+   "COLONIA",
+   "PADERBORN"
+  ],
+  "uid": "bundesliga-2027-colonia-paderborn",
+  "inicio": "2027-05-22T13:30:00Z",
+  "fim": "2027-05-22T15:30:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ }
+]

@@ -1,0 +1,3236 @@
+[
+ {
+  "competicao": "ligue-1",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Lyon",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-le-mans-lyon",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Brest x Olympique de Marselha",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "BREST",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-brest-olympique-de-marselha",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Troyes x Rennes",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-troyes-rennes",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Angers",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-toulouse-angers",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Monaco x Nice",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-monaco-nice",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Le Havre",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-paris-fc-le-havre",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Lorient x Auxerre",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-lorient-auxerre",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Lille x Strasbourg",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-lille-strasbourg",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Lens x Paris Saint-Germain",
+  "evento": "Rodada 15",
+  "local": "França",
+  "times": [
+   "LENS",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-lens-paris-saint-germain",
+  "inicio": "2027-01-03T19:45:00Z",
+  "fim": "2027-01-03T21:45:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Lille",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-lille",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Lyon x Lorient",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "LYON",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-lyon-lorient",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Toulouse",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-paris-fc-toulouse",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Rennes x Lens",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-rennes-lens",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Nice x Le Havre",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "NICE",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-nice-le-havre",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Troyes",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-auxerre-troyes",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Le Mans",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-strasbourg-le-mans",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Monaco x Brest",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-monaco-brest",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Angers x Paris Saint-Germain",
+  "evento": "Rodada 16",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-angers-paris-saint-germain",
+  "inicio": "2027-01-16",
+  "fim": "2027-01-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Rennes",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-le-havre-rennes",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Lyon",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-strasbourg-lyon",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Lille x Paris FC",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-lille-paris-fc",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Lens x Brest",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "LENS",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-lens-brest",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Auxerre",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-auxerre",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Troyes x Monaco",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-troyes-monaco",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Lorient x Olympique de Marselha",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-lorient-olympique-de-marselha",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Angers",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-le-mans-angers",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Nice",
+  "evento": "Rodada 17",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-toulouse-nice",
+  "inicio": "2027-01-23",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Auxerre",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-paris-fc-auxerre",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Lyon x Lille",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "LYON",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-lyon-lille",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Rennes x Lorient",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-rennes-lorient",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Nice",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-le-mans-nice",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Troyes",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-troyes",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Angers x Le Havre",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-angers-le-havre",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Brest x Strasbourg",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "BREST",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-brest-strasbourg",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Monaco x Paris Saint-Germain",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-monaco-paris-saint-germain",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Lens",
+  "evento": "Rodada 18",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-toulouse-lens",
+  "inicio": "2027-01-30",
+  "fim": "2027-01-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Troyes x Lille",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-troyes-lille",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Lens x Angers",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "LENS",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-lens-angers",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Toulouse",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-le-havre-toulouse",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Lorient x Le Mans",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-lorient-le-mans",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Nice x Brest",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "NICE",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-nice-brest",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Rennes x Lyon",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-rennes-lyon",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Paris FC",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-strasbourg-paris-fc",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Monaco",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-auxerre-monaco",
+  "inicio": "2027-02-06",
+  "fim": "2027-02-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Olympique de Marselha",
+  "evento": "Rodada 19",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-olympique-de-marselha",
+  "inicio": "2027-02-07T19:45:00Z",
+  "fim": "2027-02-07T21:45:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Brest x Rennes",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "BREST",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-brest-rennes",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Troyes",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-paris-fc-troyes",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Paris Saint-Germain",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-le-mans-paris-saint-germain",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Lorient x Le Havre",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-lorient-le-havre",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 50,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Strasbourg",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-auxerre-strasbourg",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 51,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Monaco",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-toulouse-monaco",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 52,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Angers",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-angers",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 53,
+  "tipo": "jogo",
+  "sessao": "Lille x Nice",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-lille-nice",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 54,
+  "tipo": "jogo",
+  "sessao": "Lyon x Lens",
+  "evento": "Rodada 20",
+  "local": "França",
+  "times": [
+   "LYON",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-lyon-lens",
+  "inicio": "2027-02-13",
+  "fim": "2027-02-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 55,
+  "tipo": "jogo",
+  "sessao": "Angers x Paris FC",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-angers-paris-fc",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 56,
+  "tipo": "jogo",
+  "sessao": "Rennes x Toulouse",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-rennes-toulouse",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 57,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Brest",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-brest",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 58,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Olympique de Marselha",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-strasbourg-olympique-de-marselha",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 59,
+  "tipo": "jogo",
+  "sessao": "Nice x Auxerre",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "NICE",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-nice-auxerre",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 60,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Lyon",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-le-havre-lyon",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 61,
+  "tipo": "jogo",
+  "sessao": "Monaco x Le Mans",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-monaco-le-mans",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 62,
+  "tipo": "jogo",
+  "sessao": "Lille x Lorient",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-lille-lorient",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 63,
+  "tipo": "jogo",
+  "sessao": "Lens x Troyes",
+  "evento": "Rodada 21",
+  "local": "França",
+  "times": [
+   "LENS",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-lens-troyes",
+  "inicio": "2027-02-20",
+  "fim": "2027-02-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 64,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Le Havre",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-strasbourg-le-havre",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 65,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Lille",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-auxerre-lille",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 66,
+  "tipo": "jogo",
+  "sessao": "Troyes x Nice",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-troyes-nice",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 67,
+  "tipo": "jogo",
+  "sessao": "Brest x Monaco",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "BREST",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-brest-monaco",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 68,
+  "tipo": "jogo",
+  "sessao": "Lorient x Angers",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-lorient-angers",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 69,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Rennes",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-rennes",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 70,
+  "tipo": "jogo",
+  "sessao": "Lyon x Toulouse",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "LYON",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-lyon-toulouse",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 71,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Paris FC",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-le-mans-paris-fc",
+  "inicio": "2027-02-27",
+  "fim": "2027-02-28",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 72,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Lens",
+  "evento": "Rodada 22",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-lens",
+  "inicio": "2027-02-28T19:45:00Z",
+  "fim": "2027-02-28T21:45:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 73,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Nice",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-le-havre-nice",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 74,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Rennes",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-rennes",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 75,
+  "tipo": "jogo",
+  "sessao": "Lens x Strasbourg",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "LENS",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-lens-strasbourg",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 76,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Le Mans",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-toulouse-le-mans",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 77,
+  "tipo": "jogo",
+  "sessao": "Troyes x Lorient",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-troyes-lorient",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 78,
+  "tipo": "jogo",
+  "sessao": "Angers x Auxerre",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-angers-auxerre",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 79,
+  "tipo": "jogo",
+  "sessao": "Monaco x Lyon",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-monaco-lyon",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 80,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Brest",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-paris-fc-brest",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 81,
+  "tipo": "jogo",
+  "sessao": "Lille x Olympique de Marselha",
+  "evento": "Rodada 23",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-lille-olympique-de-marselha",
+  "inicio": "2027-03-06",
+  "fim": "2027-03-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 82,
+  "tipo": "jogo",
+  "sessao": "Nice x Toulouse",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "NICE",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-nice-toulouse",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 83,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Lorient",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-paris-fc-lorient",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 84,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Angers",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-strasbourg-angers",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 85,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Rennes",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-le-mans-rennes",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 86,
+  "tipo": "jogo",
+  "sessao": "Brest x Lille",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "BREST",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-brest-lille",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 87,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Lens",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-le-havre-lens",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 88,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Monaco",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-monaco",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 89,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Paris Saint-Germain",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-auxerre-paris-saint-germain",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 90,
+  "tipo": "jogo",
+  "sessao": "Lyon x Troyes",
+  "evento": "Rodada 24",
+  "local": "França",
+  "times": [
+   "LYON",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-lyon-troyes",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-14",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 91,
+  "tipo": "jogo",
+  "sessao": "Angers x Le Mans",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-angers-le-mans",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 92,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Brest",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-toulouse-brest",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 93,
+  "tipo": "jogo",
+  "sessao": "Troyes x Auxerre",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-troyes-auxerre",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 94,
+  "tipo": "jogo",
+  "sessao": "Rennes x Paris FC",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-rennes-paris-fc",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 95,
+  "tipo": "jogo",
+  "sessao": "Monaco x Le Havre",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-monaco-le-havre",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 96,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Strasbourg",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-strasbourg",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 97,
+  "tipo": "jogo",
+  "sessao": "Lens x Lille",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "LENS",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-lens-lille",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 98,
+  "tipo": "jogo",
+  "sessao": "Lorient x Nice",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-lorient-nice",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 99,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Lyon",
+  "evento": "Rodada 25",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-lyon",
+  "inicio": "2027-03-21T19:45:00Z",
+  "fim": "2027-03-21T21:45:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 100,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Troyes",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-le-havre-troyes",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 101,
+  "tipo": "jogo",
+  "sessao": "Angers x Monaco",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-angers-monaco",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 102,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Olympique de Marselha",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-le-mans-olympique-de-marselha",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 103,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Lens",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-auxerre-lens",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 104,
+  "tipo": "jogo",
+  "sessao": "Lille x Rennes",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-lille-rennes",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 105,
+  "tipo": "jogo",
+  "sessao": "Brest x Lorient",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "BREST",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-brest-lorient",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 106,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Toulouse",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-strasbourg-toulouse",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 107,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Paris Saint-Germain",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-paris-fc-paris-saint-germain",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 108,
+  "tipo": "jogo",
+  "sessao": "Nice x Lyon",
+  "evento": "Rodada 26",
+  "local": "França",
+  "times": [
+   "NICE",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-nice-lyon",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 109,
+  "tipo": "jogo",
+  "sessao": "Lorient x Lens",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-lorient-lens",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 110,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Brest",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-brest",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 111,
+  "tipo": "jogo",
+  "sessao": "Monaco x Rennes",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-monaco-rennes",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 112,
+  "tipo": "jogo",
+  "sessao": "Troyes x Angers",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-troyes-angers",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 113,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Le Havre",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-le-havre",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 114,
+  "tipo": "jogo",
+  "sessao": "Lyon x Strasbourg",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "LYON",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-lyon-strasbourg",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 115,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Auxerre",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-le-mans-auxerre",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 116,
+  "tipo": "jogo",
+  "sessao": "Lille x Toulouse",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-lille-toulouse",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 117,
+  "tipo": "jogo",
+  "sessao": "Nice x Paris FC",
+  "evento": "Rodada 27",
+  "local": "França",
+  "times": [
+   "NICE",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-nice-paris-fc",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 118,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Lorient",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-auxerre-lorient",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 119,
+  "tipo": "jogo",
+  "sessao": "Brest x Le Mans",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "BREST",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-brest-le-mans",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 120,
+  "tipo": "jogo",
+  "sessao": "Monaco x Strasbourg",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-monaco-strasbourg",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 121,
+  "tipo": "jogo",
+  "sessao": "Angers x Lyon",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-angers-lyon",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 122,
+  "tipo": "jogo",
+  "sessao": "Lens x Nice",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "LENS",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-lens-nice",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 123,
+  "tipo": "jogo",
+  "sessao": "Rennes x Troyes",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-rennes-troyes",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 124,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Olympique de Marselha",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-le-havre-olympique-de-marselha",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 125,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Lille",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-lille",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 126,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Paris FC",
+  "evento": "Rodada 28",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-toulouse-paris-fc",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 127,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Lens",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-paris-fc-lens",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 128,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Auxerre",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-auxerre",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 129,
+  "tipo": "jogo",
+  "sessao": "Lille x Monaco",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-lille-monaco",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 130,
+  "tipo": "jogo",
+  "sessao": "Lorient x Paris Saint-Germain",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-lorient-paris-saint-germain",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 131,
+  "tipo": "jogo",
+  "sessao": "Troyes x Toulouse",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-troyes-toulouse",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 132,
+  "tipo": "jogo",
+  "sessao": "Nice x Angers",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "NICE",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-nice-angers",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 133,
+  "tipo": "jogo",
+  "sessao": "Lyon x Brest",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "LYON",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-lyon-brest",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 134,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Le Havre",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-le-mans-le-havre",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 135,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Rennes",
+  "evento": "Rodada 29",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-strasbourg-rennes",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 136,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Lille",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-strasbourg-lille",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 137,
+  "tipo": "jogo",
+  "sessao": "Monaco x Lorient",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-monaco-lorient",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 138,
+  "tipo": "jogo",
+  "sessao": "Troyes x Brest",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-troyes-brest",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 139,
+  "tipo": "jogo",
+  "sessao": "Lens x Le Mans",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "LENS",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-lens-le-mans",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 140,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Angers",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-angers",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 141,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Paris FC",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-le-havre-paris-fc",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 142,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Lyon",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-auxerre-lyon",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 143,
+  "tipo": "jogo",
+  "sessao": "Rennes x Nice",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-rennes-nice",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 144,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Olympique de Marselha",
+  "evento": "Rodada 30",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-toulouse-olympique-de-marselha",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-02",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 145,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Lille",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-paris-fc-lille",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 146,
+  "tipo": "jogo",
+  "sessao": "Lorient x Strasbourg",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-lorient-strasbourg",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 147,
+  "tipo": "jogo",
+  "sessao": "Brest x Auxerre",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "BREST",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-brest-auxerre",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 148,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Troyes",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-le-mans-troyes",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 149,
+  "tipo": "jogo",
+  "sessao": "Rennes x Le Havre",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-rennes-le-havre",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 150,
+  "tipo": "jogo",
+  "sessao": "Lens x Monaco",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "LENS",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-lens-monaco",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 151,
+  "tipo": "jogo",
+  "sessao": "Angers x Toulouse",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-angers-toulouse",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 152,
+  "tipo": "jogo",
+  "sessao": "Nice x Olympique de Marselha",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "NICE",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-nice-olympique-de-marselha",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-09",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 153,
+  "tipo": "jogo",
+  "sessao": "Lyon x Paris Saint-Germain",
+  "evento": "Rodada 31",
+  "local": "França",
+  "times": [
+   "LYON",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-lyon-paris-saint-germain",
+  "inicio": "2027-05-09T18:45:00Z",
+  "fim": "2027-05-09T20:45:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 154,
+  "tipo": "jogo",
+  "sessao": "Monaco x Paris FC",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-monaco-paris-fc",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 155,
+  "tipo": "jogo",
+  "sessao": "Lyon x Le Mans",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "LYON",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-lyon-le-mans",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 156,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Nice",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-nice",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 157,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Lorient",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-toulouse-lorient",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 158,
+  "tipo": "jogo",
+  "sessao": "Brest x Le Havre",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "BREST",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-brest-le-havre",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 159,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Lens",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-lens",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 160,
+  "tipo": "jogo",
+  "sessao": "Lille x Angers",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-lille-angers",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 161,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Rennes",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-auxerre-rennes",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 162,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Troyes",
+  "evento": "Rodada 32",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-strasbourg-troyes",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 163,
+  "tipo": "jogo",
+  "sessao": "Nice x Monaco",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "NICE",
+   "MONACO"
+  ],
+  "uid": "ligue-1-2027-nice-monaco",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 164,
+  "tipo": "jogo",
+  "sessao": "Angers x Brest",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "ANGERS",
+   "BREST"
+  ],
+  "uid": "ligue-1-2027-angers-brest",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 165,
+  "tipo": "jogo",
+  "sessao": "Lorient x Lyon",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "LORIENT",
+   "LYON"
+  ],
+  "uid": "ligue-1-2027-lorient-lyon",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 166,
+  "tipo": "jogo",
+  "sessao": "Troyes x Paris Saint-Germain",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "TROYES",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ligue-1-2027-troyes-paris-saint-germain",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 167,
+  "tipo": "jogo",
+  "sessao": "Le Mans x Strasbourg",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "LE-MANS",
+   "STRASBOURG"
+  ],
+  "uid": "ligue-1-2027-le-mans-strasbourg",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 168,
+  "tipo": "jogo",
+  "sessao": "Toulouse x Auxerre",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "TOULOUSE",
+   "AUXERRE"
+  ],
+  "uid": "ligue-1-2027-toulouse-auxerre",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 169,
+  "tipo": "jogo",
+  "sessao": "Le Havre x Lille",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "LE-HAVRE",
+   "LILLE"
+  ],
+  "uid": "ligue-1-2027-le-havre-lille",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 170,
+  "tipo": "jogo",
+  "sessao": "Paris FC x Olympique de Marselha",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "PARIS-FC",
+   "OLYMPIQUE-DE-MARSELHA"
+  ],
+  "uid": "ligue-1-2027-paris-fc-olympique-de-marselha",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 171,
+  "tipo": "jogo",
+  "sessao": "Lens x Rennes",
+  "evento": "Rodada 33",
+  "local": "França",
+  "times": [
+   "LENS",
+   "RENNES"
+  ],
+  "uid": "ligue-1-2027-lens-rennes",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 172,
+  "tipo": "jogo",
+  "sessao": "Monaco x Troyes",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "MONACO",
+   "TROYES"
+  ],
+  "uid": "ligue-1-2027-monaco-troyes",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 173,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Toulouse",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "TOULOUSE"
+  ],
+  "uid": "ligue-1-2027-paris-saint-germain-toulouse",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 174,
+  "tipo": "jogo",
+  "sessao": "Lille x Le Mans",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "LILLE",
+   "LE-MANS"
+  ],
+  "uid": "ligue-1-2027-lille-le-mans",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 175,
+  "tipo": "jogo",
+  "sessao": "Brest x Lens",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "BREST",
+   "LENS"
+  ],
+  "uid": "ligue-1-2027-brest-lens",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 176,
+  "tipo": "jogo",
+  "sessao": "Olympique de Marselha x Lorient",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "OLYMPIQUE-DE-MARSELHA",
+   "LORIENT"
+  ],
+  "uid": "ligue-1-2027-olympique-de-marselha-lorient",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 177,
+  "tipo": "jogo",
+  "sessao": "Rennes x Angers",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "RENNES",
+   "ANGERS"
+  ],
+  "uid": "ligue-1-2027-rennes-angers",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 178,
+  "tipo": "jogo",
+  "sessao": "Lyon x Paris FC",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "LYON",
+   "PARIS-FC"
+  ],
+  "uid": "ligue-1-2027-lyon-paris-fc",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 179,
+  "tipo": "jogo",
+  "sessao": "Auxerre x Le Havre",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "AUXERRE",
+   "LE-HAVRE"
+  ],
+  "uid": "ligue-1-2027-auxerre-le-havre",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "ligue-1",
+  "etapa": 180,
+  "tipo": "jogo",
+  "sessao": "Strasbourg x Nice",
+  "evento": "Rodada 34",
+  "local": "França",
+  "times": [
+   "STRASBOURG",
+   "NICE"
+  ],
+  "uid": "ligue-1-2027-strasbourg-nice",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-30",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ }
+]

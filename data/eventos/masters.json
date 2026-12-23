@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "masters",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Torneio",
+  "evento": "Rodadas 1 a 4",
+  "local": "Augusta National, Geórgia (EUA)",
+  "inicio": "2027-04-08",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "masters",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Rodada final",
+  "evento": "Domingo",
+  "local": "Augusta National, Geórgia (EUA)",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

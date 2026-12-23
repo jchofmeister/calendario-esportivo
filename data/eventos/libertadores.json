@@ -1,0 +1,86 @@
+[
+ {
+  "competicao": "libertadores",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Fase 1 – ida",
+  "evento": "Fase preliminar",
+  "local": "",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "Fase 1 – volta",
+  "evento": "Fase preliminar",
+  "local": "",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 3,
+  "tipo": "evento",
+  "sessao": "Fase 2 – ida",
+  "evento": "Fase preliminar",
+  "local": "",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 4,
+  "tipo": "evento",
+  "sessao": "Fase 2 – volta",
+  "evento": "Fase preliminar",
+  "local": "",
+  "inicio": "2027-02-24",
+  "fim": "2027-02-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 5,
+  "tipo": "playoff",
+  "sessao": "Semifinal – ida",
+  "evento": "Semifinais",
+  "local": "",
+  "inicio": "2027-10-13",
+  "fim": "2027-10-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 6,
+  "tipo": "playoff",
+  "sessao": "Semifinal – volta",
+  "evento": "Semifinais",
+  "local": "",
+  "inicio": "2027-10-20",
+  "fim": "2027-10-21",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "libertadores",
+  "etapa": 7,
+  "tipo": "playoff",
+  "sessao": "Final",
+  "evento": "Final em jogo único (sede a definir)",
+  "local": "",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-28",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

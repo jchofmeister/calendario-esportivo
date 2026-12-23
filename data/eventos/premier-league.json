@@ -1,0 +1,3702 @@
+[
+ {
+  "competicao": "premier-league",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Leeds",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-aston-villa-leeds",
+  "inicio": "2026-12-26T12:30:00Z",
+  "fim": "2026-12-26T14:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Everton x Sunderland",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-everton-sunderland",
+  "inicio": "2026-12-26T15:00:00Z",
+  "fim": "2026-12-26T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Fulham x Brighton",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-fulham-brighton",
+  "inicio": "2026-12-26T15:00:00Z",
+  "fim": "2026-12-26T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Bournemouth",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-tottenham-bournemouth",
+  "inicio": "2026-12-26T15:00:00Z",
+  "fim": "2026-12-26T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Brentford",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-ipswich-brentford",
+  "inicio": "2026-12-26T15:00:00Z",
+  "fim": "2026-12-26T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Hull City x Liverpool",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-hull-city-liverpool",
+  "inicio": "2026-12-26T17:30:00Z",
+  "fim": "2026-12-26T19:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Manchester City",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-newcastle-manchester-city",
+  "inicio": "2026-12-26T20:00:00Z",
+  "fim": "2026-12-26T22:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Coventry x Chelsea",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-coventry-chelsea",
+  "inicio": "2026-12-27T14:00:00Z",
+  "fim": "2026-12-27T16:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Nottingham Forest",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-manchester-united-nottingham-forest",
+  "inicio": "2026-12-27T16:30:00Z",
+  "fim": "2026-12-27T18:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Arsenal",
+  "evento": "Rodada 17",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-crystal-palace-arsenal",
+  "inicio": "2026-12-27T19:00:00Z",
+  "fim": "2026-12-27T21:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Hull City x Leeds",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-hull-city-leeds",
+  "inicio": "2026-12-29T19:30:00Z",
+  "fim": "2026-12-29T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Brighton",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-tottenham-brighton",
+  "inicio": "2026-12-29T19:30:00Z",
+  "fim": "2026-12-29T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Everton x Manchester City",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-everton-manchester-city",
+  "inicio": "2026-12-29T20:15:00Z",
+  "fim": "2026-12-29T22:15:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Fulham x Arsenal",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-fulham-arsenal",
+  "inicio": "2026-12-30T19:30:00Z",
+  "fim": "2026-12-30T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Coventry x Brentford",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-coventry-brentford",
+  "inicio": "2026-12-30T19:30:00Z",
+  "fim": "2026-12-30T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Nottingham Forest",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-newcastle-nottingham-forest",
+  "inicio": "2026-12-30T19:30:00Z",
+  "fim": "2026-12-30T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Sunderland",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-manchester-united-sunderland",
+  "inicio": "2026-12-30T19:30:00Z",
+  "fim": "2026-12-30T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Bournemouth",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-crystal-palace-bournemouth",
+  "inicio": "2026-12-30T19:30:00Z",
+  "fim": "2026-12-30T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Liverpool",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-aston-villa-liverpool",
+  "inicio": "2026-12-30T20:15:00Z",
+  "fim": "2026-12-30T22:15:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Chelsea",
+  "evento": "Rodada 18",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-ipswich-chelsea",
+  "inicio": "2026-12-30T20:15:00Z",
+  "fim": "2026-12-30T22:15:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Leeds x Everton",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-leeds-everton",
+  "inicio": "2027-01-01T20:00:00Z",
+  "fim": "2027-01-01T22:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Brighton x Manchester United",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-brighton-manchester-united",
+  "inicio": "2027-01-02T12:30:00Z",
+  "fim": "2027-01-02T14:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Brentford x Crystal Palace",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-brentford-crystal-palace",
+  "inicio": "2027-01-02T15:00:00Z",
+  "fim": "2027-01-02T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Ipswich",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-arsenal-ipswich",
+  "inicio": "2027-01-02T15:00:00Z",
+  "fim": "2027-01-02T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Hull City",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-sunderland-hull-city",
+  "inicio": "2027-01-02T15:00:00Z",
+  "fim": "2027-01-02T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Coventry",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-liverpool-coventry",
+  "inicio": "2027-01-02T15:00:00Z",
+  "fim": "2027-01-02T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Fulham",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-fulham",
+  "inicio": "2027-01-02T15:00:00Z",
+  "fim": "2027-01-02T17:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Aston Villa",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-bournemouth-aston-villa",
+  "inicio": "2027-01-02T17:30:00Z",
+  "fim": "2027-01-02T19:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Newcastle",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-chelsea-newcastle",
+  "inicio": "2027-01-03T14:00:00Z",
+  "fim": "2027-01-03T16:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Tottenham",
+  "evento": "Rodada 19",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-manchester-city-tottenham",
+  "inicio": "2027-01-03T16:30:00Z",
+  "fim": "2027-01-03T18:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Brentford",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-arsenal-brentford",
+  "inicio": "2027-01-05T19:30:00Z",
+  "fim": "2027-01-05T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Brighton x Bournemouth",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-brighton-bournemouth",
+  "inicio": "2027-01-05T19:30:00Z",
+  "fim": "2027-01-05T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Hull City",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-hull-city",
+  "inicio": "2027-01-05T19:30:00Z",
+  "fim": "2027-01-05T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Everton x Aston Villa",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-everton-aston-villa",
+  "inicio": "2027-01-05T19:30:00Z",
+  "fim": "2027-01-05T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Liverpool",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-sunderland-liverpool",
+  "inicio": "2027-01-05T20:15:00Z",
+  "fim": "2027-01-05T22:15:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Fulham x Tottenham",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-fulham-tottenham",
+  "inicio": "2027-01-06T19:30:00Z",
+  "fim": "2027-01-06T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Chelsea",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-crystal-palace-chelsea",
+  "inicio": "2027-01-06T19:30:00Z",
+  "fim": "2027-01-06T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Coventry",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-ipswich-coventry",
+  "inicio": "2027-01-06T19:30:00Z",
+  "fim": "2027-01-06T21:30:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Leeds x Manchester City",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-leeds-manchester-city",
+  "inicio": "2027-01-06T20:15:00Z",
+  "fim": "2027-01-06T22:15:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Newcastle",
+  "evento": "Rodada 20",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-manchester-united-newcastle",
+  "inicio": "2027-01-07T20:00:00Z",
+  "fim": "2027-01-07T22:00:00Z",
+  "horario_estimado": false
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Ipswich",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-bournemouth-ipswich",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Nottingham Forest",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-manchester-city-nottingham-forest",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Sunderland",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-chelsea-sunderland",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Brentford x Brighton",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-brentford-brighton",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Manchester United",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-aston-villa-manchester-united",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Leeds",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-tottenham-leeds",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Coventry x Everton",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-coventry-everton",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Crystal Palace",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-liverpool-crystal-palace",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Hull City x Arsenal",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-hull-city-arsenal",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 50,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Fulham",
+  "evento": "Rodada 21",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-newcastle-fulham",
+  "inicio": "2027-01-16T15:00:00Z",
+  "fim": "2027-01-16T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 51,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Hull City",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-ipswich-hull-city",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 52,
+  "tipo": "jogo",
+  "sessao": "Everton x Brentford",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-everton-brentford",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 53,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Coventry",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-sunderland-coventry",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 54,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Bournemouth",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-bournemouth",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 55,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Newcastle",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-arsenal-newcastle",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 56,
+  "tipo": "jogo",
+  "sessao": "Leeds x Chelsea",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-leeds-chelsea",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 57,
+  "tipo": "jogo",
+  "sessao": "Fulham x Aston Villa",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-fulham-aston-villa",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 58,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Liverpool",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-manchester-united-liverpool",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 59,
+  "tipo": "jogo",
+  "sessao": "Brighton x Manchester City",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-brighton-manchester-city",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 60,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Tottenham",
+  "evento": "Rodada 22",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-crystal-palace-tottenham",
+  "inicio": "2027-01-23T15:00:00Z",
+  "fim": "2027-01-23T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 61,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Sunderland",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-tottenham-sunderland",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 62,
+  "tipo": "jogo",
+  "sessao": "Brentford x Manchester United",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-brentford-manchester-united",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 63,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Brighton",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-newcastle-brighton",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 64,
+  "tipo": "jogo",
+  "sessao": "Hull City x Crystal Palace",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-hull-city-crystal-palace",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 65,
+  "tipo": "jogo",
+  "sessao": "Coventry x Leeds",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-coventry-leeds",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 66,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Fulham",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-bournemouth-fulham",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 67,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Nottingham Forest",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-chelsea-nottingham-forest",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 68,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Everton",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-liverpool-everton",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 69,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Arsenal",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-manchester-city-arsenal",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 70,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Ipswich",
+  "evento": "Rodada 23",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-aston-villa-ipswich",
+  "inicio": "2027-01-30T15:00:00Z",
+  "fim": "2027-01-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 71,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Liverpool",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-arsenal-liverpool",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 72,
+  "tipo": "jogo",
+  "sessao": "Brighton x Hull City",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-brighton-hull-city",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 73,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Aston Villa",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-sunderland-aston-villa",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 74,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Coventry",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-crystal-palace-coventry",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 75,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Tottenham",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-ipswich-tottenham",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 76,
+  "tipo": "jogo",
+  "sessao": "Everton x Newcastle",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-everton-newcastle",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 77,
+  "tipo": "jogo",
+  "sessao": "Fulham x Manchester City",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-fulham-manchester-city",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 78,
+  "tipo": "jogo",
+  "sessao": "Leeds x Bournemouth",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-leeds-bournemouth",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 79,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Chelsea",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-manchester-united-chelsea",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 80,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Brentford",
+  "evento": "Rodada 24",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-brentford",
+  "inicio": "2027-02-06T15:00:00Z",
+  "fim": "2027-02-06T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 81,
+  "tipo": "jogo",
+  "sessao": "Everton x Leeds",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-everton-leeds",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 82,
+  "tipo": "jogo",
+  "sessao": "Coventry x Liverpool",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-coventry-liverpool",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 83,
+  "tipo": "jogo",
+  "sessao": "Hull City x Sunderland",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-hull-city-sunderland",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 84,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Bournemouth",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-aston-villa-bournemouth",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 85,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Brentford",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-crystal-palace-brentford",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 86,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Chelsea",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-newcastle-chelsea",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 87,
+  "tipo": "jogo",
+  "sessao": "Fulham x Nottingham Forest",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-fulham-nottingham-forest",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 88,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Manchester City",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-tottenham-manchester-city",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 89,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Brighton",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-manchester-united-brighton",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 90,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Arsenal",
+  "evento": "Rodada 25",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-ipswich-arsenal",
+  "inicio": "2027-02-10T20:00:00Z",
+  "fim": "2027-02-10T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 91,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Newcastle",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-manchester-city-newcastle",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 92,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Crystal Palace",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-bournemouth-crystal-palace",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 93,
+  "tipo": "jogo",
+  "sessao": "Brentford x Coventry",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-brentford-coventry",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 94,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Ipswich",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-chelsea-ipswich",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 95,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Hull City",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-liverpool-hull-city",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 96,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Fulham",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-arsenal-fulham",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 97,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Manchester United",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-manchester-united",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 98,
+  "tipo": "jogo",
+  "sessao": "Brighton x Tottenham",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-brighton-tottenham",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 99,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Everton",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-sunderland-everton",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 100,
+  "tipo": "jogo",
+  "sessao": "Leeds x Aston Villa",
+  "evento": "Rodada 26",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-leeds-aston-villa",
+  "inicio": "2027-02-20T15:00:00Z",
+  "fim": "2027-02-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 101,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Sunderland",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-crystal-palace-sunderland",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 102,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Arsenal",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-manchester-united-arsenal",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 103,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Brighton",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-ipswich-brighton",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 104,
+  "tipo": "jogo",
+  "sessao": "Coventry x Bournemouth",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-coventry-bournemouth",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 105,
+  "tipo": "jogo",
+  "sessao": "Everton x Nottingham Forest",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-everton-nottingham-forest",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 106,
+  "tipo": "jogo",
+  "sessao": "Fulham x Leeds",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-fulham-leeds",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 107,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Chelsea",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-aston-villa-chelsea",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 108,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Liverpool",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-tottenham-liverpool",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 109,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Brentford",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-newcastle-brentford",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 110,
+  "tipo": "jogo",
+  "sessao": "Hull City x Manchester City",
+  "evento": "Rodada 27",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-hull-city-manchester-city",
+  "inicio": "2027-02-27T15:00:00Z",
+  "fim": "2027-02-27T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 111,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Newcastle",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-newcastle",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 112,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Tottenham",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-bournemouth-tottenham",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 113,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Everton",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-manchester-city-everton",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 114,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Crystal Palace",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-arsenal-crystal-palace",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 115,
+  "tipo": "jogo",
+  "sessao": "Leeds x Hull City",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-leeds-hull-city",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 116,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Manchester United",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-sunderland-manchester-united",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 117,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Aston Villa",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-liverpool-aston-villa",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 118,
+  "tipo": "jogo",
+  "sessao": "Brighton x Fulham",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-brighton-fulham",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 119,
+  "tipo": "jogo",
+  "sessao": "Brentford x Ipswich",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-brentford-ipswich",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 120,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Coventry",
+  "evento": "Rodada 28",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-chelsea-coventry",
+  "inicio": "2027-03-03T20:00:00Z",
+  "fim": "2027-03-03T22:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 121,
+  "tipo": "jogo",
+  "sessao": "Leeds x Brighton",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-leeds-brighton",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 122,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Nottingham Forest",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-tottenham-nottingham-forest",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 123,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Fulham",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-crystal-palace-fulham",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 124,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Ipswich",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-liverpool-ipswich",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 125,
+  "tipo": "jogo",
+  "sessao": "Coventry x Manchester City",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-coventry-manchester-city",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 126,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Newcastle",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-bournemouth-newcastle",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 127,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Arsenal",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-chelsea-arsenal",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 128,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Hull City",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-aston-villa-hull-city",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 129,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Everton",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-manchester-united-everton",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 130,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Brentford",
+  "evento": "Rodada 29",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-sunderland-brentford",
+  "inicio": "2027-03-13T15:00:00Z",
+  "fim": "2027-03-13T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 131,
+  "tipo": "jogo",
+  "sessao": "Brentford x Bournemouth",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-brentford-bournemouth",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 132,
+  "tipo": "jogo",
+  "sessao": "Brighton x Coventry",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-brighton-coventry",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 133,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Manchester United",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-manchester-city-manchester-united",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 134,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Crystal Palace",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-ipswich-crystal-palace",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 135,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Sunderland",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-arsenal-sunderland",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 136,
+  "tipo": "jogo",
+  "sessao": "Fulham x Liverpool",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-fulham-liverpool",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 137,
+  "tipo": "jogo",
+  "sessao": "Hull City x Chelsea",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-hull-city-chelsea",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 138,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Aston Villa",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-aston-villa",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 139,
+  "tipo": "jogo",
+  "sessao": "Everton x Tottenham",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-everton-tottenham",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 140,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Leeds",
+  "evento": "Rodada 30",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-newcastle-leeds",
+  "inicio": "2027-03-20T15:00:00Z",
+  "fim": "2027-03-20T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 141,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Ipswich",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-sunderland-ipswich",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 142,
+  "tipo": "jogo",
+  "sessao": "Leeds x Nottingham Forest",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-leeds-nottingham-forest",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 143,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Hull City",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-manchester-united-hull-city",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 144,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Fulham",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-chelsea-fulham",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 145,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Newcastle",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-liverpool-newcastle",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 146,
+  "tipo": "jogo",
+  "sessao": "Coventry x Arsenal",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-coventry-arsenal",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 147,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Manchester City",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-bournemouth-manchester-city",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 148,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Everton",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-crystal-palace-everton",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 149,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Brentford",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-tottenham-brentford",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 150,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Brighton",
+  "evento": "Rodada 31",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-aston-villa-brighton",
+  "inicio": "2027-04-10T14:00:00Z",
+  "fim": "2027-04-10T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 151,
+  "tipo": "jogo",
+  "sessao": "Brighton x Chelsea",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-brighton-chelsea",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 152,
+  "tipo": "jogo",
+  "sessao": "Fulham x Sunderland",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-fulham-sunderland",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 153,
+  "tipo": "jogo",
+  "sessao": "Brentford x Leeds",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-brentford-leeds",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 154,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Liverpool",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-liverpool",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 155,
+  "tipo": "jogo",
+  "sessao": "Hull City x Coventry",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-hull-city-coventry",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 156,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Aston Villa",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-arsenal-aston-villa",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 157,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Manchester United",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-ipswich-manchester-united",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 158,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Crystal Palace",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-manchester-city-crystal-palace",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 159,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Tottenham",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-newcastle-tottenham",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 160,
+  "tipo": "jogo",
+  "sessao": "Everton x Bournemouth",
+  "evento": "Rodada 32",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-everton-bournemouth",
+  "inicio": "2027-04-17T14:00:00Z",
+  "fim": "2027-04-17T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 161,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Manchester City",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-chelsea-manchester-city",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 162,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Arsenal",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-bournemouth-arsenal",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 163,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Hull City",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-tottenham-hull-city",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 164,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Crystal Palace",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-manchester-united-crystal-palace",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 165,
+  "tipo": "jogo",
+  "sessao": "Everton x Brighton",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-everton-brighton",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 166,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Sunderland",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-sunderland",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 167,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Ipswich",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-newcastle-ipswich",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 168,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Coventry",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-aston-villa-coventry",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 169,
+  "tipo": "jogo",
+  "sessao": "Brentford x Fulham",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-brentford-fulham",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 170,
+  "tipo": "jogo",
+  "sessao": "Leeds x Liverpool",
+  "evento": "Rodada 33",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-leeds-liverpool",
+  "inicio": "2027-04-24T14:00:00Z",
+  "fim": "2027-04-24T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 171,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Newcastle",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-sunderland-newcastle",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 172,
+  "tipo": "jogo",
+  "sessao": "Brighton x Nottingham Forest",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-brighton-nottingham-forest",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 173,
+  "tipo": "jogo",
+  "sessao": "Coventry x Manchester United",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-coventry-manchester-united",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 174,
+  "tipo": "jogo",
+  "sessao": "Hull City x Bournemouth",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-hull-city-bournemouth",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 175,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Brentford",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-manchester-city-brentford",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 176,
+  "tipo": "jogo",
+  "sessao": "Fulham x Everton",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-fulham-everton",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 177,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Chelsea",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-liverpool-chelsea",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 178,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Tottenham",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-arsenal-tottenham",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 179,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Aston Villa",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-crystal-palace-aston-villa",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 180,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Leeds",
+  "evento": "Rodada 34",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-ipswich-leeds",
+  "inicio": "2027-05-01T14:00:00Z",
+  "fim": "2027-05-01T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 181,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Liverpool",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-manchester-city-liverpool",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 182,
+  "tipo": "jogo",
+  "sessao": "Leeds x Arsenal",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-leeds-arsenal",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 183,
+  "tipo": "jogo",
+  "sessao": "Fulham x Ipswich",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-fulham-ipswich",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 184,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Crystal Palace",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-crystal-palace",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 185,
+  "tipo": "jogo",
+  "sessao": "Brentford x Aston Villa",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-brentford-aston-villa",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 186,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Coventry",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-newcastle-coventry",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 187,
+  "tipo": "jogo",
+  "sessao": "Brighton x Sunderland",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-brighton-sunderland",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 188,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Chelsea",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-tottenham-chelsea",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 189,
+  "tipo": "jogo",
+  "sessao": "Everton x Hull City",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-everton-hull-city",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 190,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Manchester United",
+  "evento": "Rodada 35",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-bournemouth-manchester-united",
+  "inicio": "2027-05-08T14:00:00Z",
+  "fim": "2027-05-08T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 191,
+  "tipo": "jogo",
+  "sessao": "Hull City x Fulham",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-hull-city-fulham",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 192,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Leeds",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-manchester-united-leeds",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 193,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Brighton",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-crystal-palace-brighton",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 194,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Newcastle",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-aston-villa-newcastle",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 195,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Everton",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-chelsea-everton",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 196,
+  "tipo": "jogo",
+  "sessao": "Coventry x Tottenham",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-coventry-tottenham",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 197,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Bournemouth",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-sunderland-bournemouth",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 198,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Brentford",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-liverpool-brentford",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 199,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Manchester City",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-ipswich-manchester-city",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 200,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Nottingham Forest",
+  "evento": "Rodada 36",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-arsenal-nottingham-forest",
+  "inicio": "2027-05-15T14:00:00Z",
+  "fim": "2027-05-15T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 201,
+  "tipo": "jogo",
+  "sessao": "Brentford x Hull City",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "BRENTFORD",
+   "HULL-CITY"
+  ],
+  "uid": "premier-league-2027-brentford-hull-city",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 202,
+  "tipo": "jogo",
+  "sessao": "Newcastle x Crystal Palace",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "NEWCASTLE",
+   "CRYSTAL-PALACE"
+  ],
+  "uid": "premier-league-2027-newcastle-crystal-palace",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 203,
+  "tipo": "jogo",
+  "sessao": "Tottenham x Manchester United",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "TOTTENHAM",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "premier-league-2027-tottenham-manchester-united",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 204,
+  "tipo": "jogo",
+  "sessao": "Leeds x Sunderland",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "LEEDS",
+   "SUNDERLAND"
+  ],
+  "uid": "premier-league-2027-leeds-sunderland",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 205,
+  "tipo": "jogo",
+  "sessao": "Brighton x Liverpool",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "BRIGHTON",
+   "LIVERPOOL"
+  ],
+  "uid": "premier-league-2027-brighton-liverpool",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 206,
+  "tipo": "jogo",
+  "sessao": "Nottingham Forest x Ipswich",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "NOTTINGHAM-FOREST",
+   "IPSWICH"
+  ],
+  "uid": "premier-league-2027-nottingham-forest-ipswich",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 207,
+  "tipo": "jogo",
+  "sessao": "Bournemouth x Chelsea",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "BOURNEMOUTH",
+   "CHELSEA"
+  ],
+  "uid": "premier-league-2027-bournemouth-chelsea",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 208,
+  "tipo": "jogo",
+  "sessao": "Fulham x Coventry",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "FULHAM",
+   "COVENTRY"
+  ],
+  "uid": "premier-league-2027-fulham-coventry",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 209,
+  "tipo": "jogo",
+  "sessao": "Everton x Arsenal",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "EVERTON",
+   "ARSENAL"
+  ],
+  "uid": "premier-league-2027-everton-arsenal",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 210,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Aston Villa",
+  "evento": "Rodada 37",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-CITY",
+   "ASTON-VILLA"
+  ],
+  "uid": "premier-league-2027-manchester-city-aston-villa",
+  "inicio": "2027-05-23T14:00:00Z",
+  "fim": "2027-05-23T16:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 211,
+  "tipo": "jogo",
+  "sessao": "Ipswich x Everton",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "IPSWICH",
+   "EVERTON"
+  ],
+  "uid": "premier-league-2027-ipswich-everton",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 212,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Brighton",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "ARSENAL",
+   "BRIGHTON"
+  ],
+  "uid": "premier-league-2027-arsenal-brighton",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 213,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Bournemouth",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "LIVERPOOL",
+   "BOURNEMOUTH"
+  ],
+  "uid": "premier-league-2027-liverpool-bournemouth",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 214,
+  "tipo": "jogo",
+  "sessao": "Coventry x Nottingham Forest",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "COVENTRY",
+   "NOTTINGHAM-FOREST"
+  ],
+  "uid": "premier-league-2027-coventry-nottingham-forest",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 215,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Tottenham",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "ASTON-VILLA",
+   "TOTTENHAM"
+  ],
+  "uid": "premier-league-2027-aston-villa-tottenham",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 216,
+  "tipo": "jogo",
+  "sessao": "Hull City x Newcastle",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "HULL-CITY",
+   "NEWCASTLE"
+  ],
+  "uid": "premier-league-2027-hull-city-newcastle",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 217,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Fulham",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "MANCHESTER-UNITED",
+   "FULHAM"
+  ],
+  "uid": "premier-league-2027-manchester-united-fulham",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 218,
+  "tipo": "jogo",
+  "sessao": "Sunderland x Manchester City",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "SUNDERLAND",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "premier-league-2027-sunderland-manchester-city",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 219,
+  "tipo": "jogo",
+  "sessao": "Chelsea x Brentford",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "CHELSEA",
+   "BRENTFORD"
+  ],
+  "uid": "premier-league-2027-chelsea-brentford",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ },
+ {
+  "competicao": "premier-league",
+  "etapa": 220,
+  "tipo": "jogo",
+  "sessao": "Crystal Palace x Leeds",
+  "evento": "Rodada 38",
+  "local": "Inglaterra",
+  "times": [
+   "CRYSTAL-PALACE",
+   "LEEDS"
+  ],
+  "uid": "premier-league-2027-crystal-palace-leeds",
+  "inicio": "2027-05-30T15:00:00Z",
+  "fim": "2027-05-30T17:00:00Z",
+  "horario_estimado": true,
+  "obs": "Data e horário podem mudar por causa da TV."
+ }
+]

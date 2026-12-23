@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "the-open",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Torneio",
+  "evento": "Rodadas 1 a 4",
+  "local": "Old Course, St Andrews (Escócia)",
+  "inicio": "2027-07-15",
+  "fim": "2027-07-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "the-open",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Rodada final",
+  "evento": "Domingo",
+  "local": "Old Course, St Andrews (Escócia)",
+  "inicio": "2027-07-18",
+  "fim": "2027-07-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

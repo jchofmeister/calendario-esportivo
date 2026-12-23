@@ -1,0 +1,3962 @@
+[
+ {
+  "competicao": "serie-a",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Udinese x Atalanta",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-udinese-atalanta",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Como x Lecce",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-como-lecce",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Roma x Frosinone",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-roma-frosinone",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Parma x Napoli",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-parma-napoli",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Genoa",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-cagliari-genoa",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Torino x Venezia",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-torino-venezia",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Monza x Milan",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-monza-milan",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Sassuolo",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-sassuolo",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Bologna x Juventus",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-bologna-juventus",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Lazio",
+  "evento": "Rodada 17",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-fiorentina-lazio",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Bologna",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-frosinone-bologna",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Udinese",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-sassuolo-udinese",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Genoa x Monza",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-genoa-monza",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Venezia x Roma",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-venezia-roma",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Napoli x Cagliari",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-napoli-cagliari",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Milan x Fiorentina",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-milan-fiorentina",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Juventus x Torino",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-juventus-torino",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Como",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-atalanta-como",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Lazio x Inter de Milão",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-lazio-inter-de-milao",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Lecce x Parma",
+  "evento": "Rodada 18",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-lecce-parma",
+  "inicio": "2027-01-06",
+  "fim": "2027-01-07",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Lecce",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-fiorentina-lecce",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Udinese x Napoli",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-udinese-napoli",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Torino x Atalanta",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-torino-atalanta",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Monza x Frosinone",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-monza-frosinone",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Juventus",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-juventus",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Parma x Venezia",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-parma-venezia",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Bologna x Genoa",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-bologna-genoa",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Sassuolo",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-cagliari-sassuolo",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Como x Lazio",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-como-lazio",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Roma x Milan",
+  "evento": "Rodada 19",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-roma-milan",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Milan x Torino",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-milan-torino",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Parma x Inter de Milão",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-parma-inter-de-milao",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Juventus x Genoa",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-juventus-genoa",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Lecce x Udinese",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-lecce-udinese",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Como",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-cagliari-como",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Monza",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-sassuolo-monza",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Napoli x Fiorentina",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-napoli-fiorentina",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Lazio x Bologna",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-lazio-bologna",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Venezia x Frosinone",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-venezia-frosinone",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Roma",
+  "evento": "Rodada 20",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-atalanta-roma",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Lecce x Torino",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-lecce-torino",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Juventus x Cagliari",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-juventus-cagliari",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Venezia",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-venezia",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Sassuolo",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-fiorentina-sassuolo",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Milan",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-frosinone-milan",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Roma x Udinese",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-roma-udinese",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Bologna x Atalanta",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-bologna-atalanta",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Genoa x Parma",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-genoa-parma",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Como x Napoli",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-como-napoli",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 50,
+  "tipo": "jogo",
+  "sessao": "Monza x Lazio",
+  "evento": "Rodada 21",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-monza-lazio",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 51,
+  "tipo": "jogo",
+  "sessao": "Milan x Juventus",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-milan-juventus",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 52,
+  "tipo": "jogo",
+  "sessao": "Monza x Roma",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-monza-roma",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 53,
+  "tipo": "jogo",
+  "sessao": "Torino x Frosinone",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-torino-frosinone",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 54,
+  "tipo": "jogo",
+  "sessao": "Udinese x Bologna",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-udinese-bologna",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 55,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Como",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-sassuolo-como",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 56,
+  "tipo": "jogo",
+  "sessao": "Genoa x Lecce",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-genoa-lecce",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 57,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Parma",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-cagliari-parma",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 58,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Fiorentina",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-atalanta-fiorentina",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 59,
+  "tipo": "jogo",
+  "sessao": "Lazio x Venezia",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-lazio-venezia",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 60,
+  "tipo": "jogo",
+  "sessao": "Napoli x Inter de Milão",
+  "evento": "Rodada 22",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-napoli-inter-de-milao",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 61,
+  "tipo": "jogo",
+  "sessao": "Juventus x Sassuolo",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-juventus-sassuolo",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 62,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Cagliari",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-cagliari",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 63,
+  "tipo": "jogo",
+  "sessao": "Como x Monza",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-como-monza",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 64,
+  "tipo": "jogo",
+  "sessao": "Lecce x Napoli",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-lecce-napoli",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 65,
+  "tipo": "jogo",
+  "sessao": "Venezia x Genoa",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-venezia-genoa",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 66,
+  "tipo": "jogo",
+  "sessao": "Roma x Torino",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-roma-torino",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 67,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Lazio",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-atalanta-lazio",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 68,
+  "tipo": "jogo",
+  "sessao": "Parma x Frosinone",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-parma-frosinone",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 69,
+  "tipo": "jogo",
+  "sessao": "Bologna x Milan",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-bologna-milan",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 70,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Udinese",
+  "evento": "Rodada 23",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-fiorentina-udinese",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 71,
+  "tipo": "jogo",
+  "sessao": "Napoli x Juventus",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-napoli-juventus",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 72,
+  "tipo": "jogo",
+  "sessao": "Monza x Lecce",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-monza-lecce",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 73,
+  "tipo": "jogo",
+  "sessao": "Torino x Sassuolo",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-torino-sassuolo",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 74,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Fiorentina",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-frosinone-fiorentina",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 75,
+  "tipo": "jogo",
+  "sessao": "Bologna x Como",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-bologna-como",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 76,
+  "tipo": "jogo",
+  "sessao": "Roma x Parma",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-roma-parma",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 77,
+  "tipo": "jogo",
+  "sessao": "Udinese x Venezia",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-udinese-venezia",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 78,
+  "tipo": "jogo",
+  "sessao": "Genoa x Atalanta",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-genoa-atalanta",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 79,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Lazio",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-cagliari-lazio",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 80,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Milan",
+  "evento": "Rodada 24",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-milan",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 81,
+  "tipo": "jogo",
+  "sessao": "Como x Torino",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-como-torino",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 82,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Monza",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-atalanta-monza",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 83,
+  "tipo": "jogo",
+  "sessao": "Udinese x Parma",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-udinese-parma",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 84,
+  "tipo": "jogo",
+  "sessao": "Juventus x Bologna",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-juventus-bologna",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 85,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Inter de Milão",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-fiorentina-inter-de-milao",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 86,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Roma",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-sassuolo-roma",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 87,
+  "tipo": "jogo",
+  "sessao": "Milan x Genoa",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-milan-genoa",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 88,
+  "tipo": "jogo",
+  "sessao": "Venezia x Cagliari",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-venezia-cagliari",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 89,
+  "tipo": "jogo",
+  "sessao": "Lecce x Frosinone",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-lecce-frosinone",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 90,
+  "tipo": "jogo",
+  "sessao": "Lazio x Napoli",
+  "evento": "Rodada 25",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-lazio-napoli",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 91,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Atalanta",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-atalanta",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 92,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Udinese",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-cagliari-udinese",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 93,
+  "tipo": "jogo",
+  "sessao": "Parma x Sassuolo",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-parma-sassuolo",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 94,
+  "tipo": "jogo",
+  "sessao": "Genoa x Lazio",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-genoa-lazio",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 95,
+  "tipo": "jogo",
+  "sessao": "Roma x Venezia",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-roma-venezia",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 96,
+  "tipo": "jogo",
+  "sessao": "Como x Milan",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-como-milan",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 97,
+  "tipo": "jogo",
+  "sessao": "Torino x Fiorentina",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-torino-fiorentina",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 98,
+  "tipo": "jogo",
+  "sessao": "Bologna x Lecce",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-bologna-lecce",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 99,
+  "tipo": "jogo",
+  "sessao": "Monza x Juventus",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-monza-juventus",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 100,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Napoli",
+  "evento": "Rodada 26",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-frosinone-napoli",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 101,
+  "tipo": "jogo",
+  "sessao": "Udinese x Inter de Milão",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-udinese-inter-de-milao",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 102,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Torino",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-atalanta-torino",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 103,
+  "tipo": "jogo",
+  "sessao": "Napoli x Parma",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-napoli-parma",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 104,
+  "tipo": "jogo",
+  "sessao": "Lecce x Como",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-lecce-como",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 105,
+  "tipo": "jogo",
+  "sessao": "Lazio x Frosinone",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-lazio-frosinone",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 106,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Bologna",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-sassuolo-bologna",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 107,
+  "tipo": "jogo",
+  "sessao": "Monza x Genoa",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-monza-genoa",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 108,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Venezia",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-fiorentina-venezia",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 109,
+  "tipo": "jogo",
+  "sessao": "Milan x Cagliari",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-milan-cagliari",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 110,
+  "tipo": "jogo",
+  "sessao": "Juventus x Roma",
+  "evento": "Rodada 27",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-juventus-roma",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 111,
+  "tipo": "jogo",
+  "sessao": "Bologna x Napoli",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-bologna-napoli",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 112,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Fiorentina",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-cagliari-fiorentina",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 113,
+  "tipo": "jogo",
+  "sessao": "Milan x Sassuolo",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-milan-sassuolo",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 114,
+  "tipo": "jogo",
+  "sessao": "Genoa x Roma",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-genoa-roma",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 115,
+  "tipo": "jogo",
+  "sessao": "Parma x Lecce",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-parma-lecce",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 116,
+  "tipo": "jogo",
+  "sessao": "Torino x Inter de Milão",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-torino-inter-de-milao",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 117,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Monza",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-frosinone-monza",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 118,
+  "tipo": "jogo",
+  "sessao": "Como x Udinese",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-como-udinese",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 119,
+  "tipo": "jogo",
+  "sessao": "Lazio x Juventus",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-lazio-juventus",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 120,
+  "tipo": "jogo",
+  "sessao": "Venezia x Atalanta",
+  "evento": "Rodada 28",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-venezia-atalanta",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 121,
+  "tipo": "jogo",
+  "sessao": "Napoli x Venezia",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-napoli-venezia",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 122,
+  "tipo": "jogo",
+  "sessao": "Udinese x Torino",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-udinese-torino",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 123,
+  "tipo": "jogo",
+  "sessao": "Juventus x Como",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-juventus-como",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 124,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Genoa",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-fiorentina-genoa",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 125,
+  "tipo": "jogo",
+  "sessao": "Parma x Lazio",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-parma-lazio",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 126,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Cagliari",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-sassuolo-cagliari",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 127,
+  "tipo": "jogo",
+  "sessao": "Monza x Bologna",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-monza-bologna",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 128,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Frosinone",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-frosinone",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 129,
+  "tipo": "jogo",
+  "sessao": "Roma x Lecce",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-roma-lecce",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 130,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Milan",
+  "evento": "Rodada 29",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-atalanta-milan",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 131,
+  "tipo": "jogo",
+  "sessao": "Lecce x Lazio",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-lecce-lazio",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 132,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Napoli",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-cagliari-napoli",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 133,
+  "tipo": "jogo",
+  "sessao": "Como x Fiorentina",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-como-fiorentina",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 134,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Atalanta",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-sassuolo-atalanta",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 135,
+  "tipo": "jogo",
+  "sessao": "Roma x Bologna",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-roma-bologna",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 136,
+  "tipo": "jogo",
+  "sessao": "Milan x Monza",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-milan-monza",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 137,
+  "tipo": "jogo",
+  "sessao": "Genoa x Inter de Milão",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-genoa-inter-de-milao",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 138,
+  "tipo": "jogo",
+  "sessao": "Torino x Juventus",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-torino-juventus",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 139,
+  "tipo": "jogo",
+  "sessao": "Venezia x Parma",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-venezia-parma",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 140,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Udinese",
+  "evento": "Rodada 30",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-frosinone-udinese",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 141,
+  "tipo": "jogo",
+  "sessao": "Juventus x Lecce",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-juventus-lecce",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 142,
+  "tipo": "jogo",
+  "sessao": "Napoli x Sassuolo",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-napoli-sassuolo",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 143,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Milan",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-fiorentina-milan",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 144,
+  "tipo": "jogo",
+  "sessao": "Lazio x Torino",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-lazio-torino",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 145,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Atalanta",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-cagliari-atalanta",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 146,
+  "tipo": "jogo",
+  "sessao": "Parma x Como",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-parma-como",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 147,
+  "tipo": "jogo",
+  "sessao": "Bologna x Venezia",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-bologna-venezia",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 148,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Genoa",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-frosinone-genoa",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 149,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Roma",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-roma",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 150,
+  "tipo": "jogo",
+  "sessao": "Udinese x Monza",
+  "evento": "Rodada 31",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-udinese-monza",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 151,
+  "tipo": "jogo",
+  "sessao": "Monza x Inter de Milão",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-monza-inter-de-milao",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 152,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Parma",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-fiorentina-parma",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 153,
+  "tipo": "jogo",
+  "sessao": "Roma x Lazio",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-roma-lazio",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 154,
+  "tipo": "jogo",
+  "sessao": "Como x Frosinone",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-como-frosinone",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 155,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Lecce",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-sassuolo-lecce",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 156,
+  "tipo": "jogo",
+  "sessao": "Bologna x Cagliari",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-bologna-cagliari",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 157,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Udinese",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-atalanta-udinese",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 158,
+  "tipo": "jogo",
+  "sessao": "Venezia x Juventus",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-venezia-juventus",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 159,
+  "tipo": "jogo",
+  "sessao": "Milan x Napoli",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-milan-napoli",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 160,
+  "tipo": "jogo",
+  "sessao": "Torino x Genoa",
+  "evento": "Rodada 32",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-torino-genoa",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 161,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Roma",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-frosinone-roma",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 162,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Monza",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-cagliari-monza",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 163,
+  "tipo": "jogo",
+  "sessao": "Napoli x Udinese",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-napoli-udinese",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 164,
+  "tipo": "jogo",
+  "sessao": "Parma x Atalanta",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-parma-atalanta",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 165,
+  "tipo": "jogo",
+  "sessao": "Lazio x Como",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-lazio-como",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 166,
+  "tipo": "jogo",
+  "sessao": "Juventus x Fiorentina",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-juventus-fiorentina",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 167,
+  "tipo": "jogo",
+  "sessao": "Genoa x Sassuolo",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-genoa-sassuolo",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 168,
+  "tipo": "jogo",
+  "sessao": "Lecce x Milan",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-lecce-milan",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 169,
+  "tipo": "jogo",
+  "sessao": "Venezia x Torino",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-venezia-torino",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 170,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Bologna",
+  "evento": "Rodada 33",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-bologna",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 171,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Juventus",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-atalanta-juventus",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 172,
+  "tipo": "jogo",
+  "sessao": "Torino x Parma",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-torino-parma",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 173,
+  "tipo": "jogo",
+  "sessao": "Milan x Lazio",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-milan-lazio",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 174,
+  "tipo": "jogo",
+  "sessao": "Udinese x Genoa",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-udinese-genoa",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 175,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Frosinone",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-sassuolo-frosinone",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 176,
+  "tipo": "jogo",
+  "sessao": "Bologna x Fiorentina",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-bologna-fiorentina",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 177,
+  "tipo": "jogo",
+  "sessao": "Como x Inter de Milão",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-como-inter-de-milao",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 178,
+  "tipo": "jogo",
+  "sessao": "Monza x Venezia",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-monza-venezia",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 179,
+  "tipo": "jogo",
+  "sessao": "Lecce x Cagliari",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-lecce-cagliari",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 180,
+  "tipo": "jogo",
+  "sessao": "Roma x Napoli",
+  "evento": "Rodada 34",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-roma-napoli",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 181,
+  "tipo": "jogo",
+  "sessao": "Parma x Milan",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-parma-milan",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 182,
+  "tipo": "jogo",
+  "sessao": "Genoa x Cagliari",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-genoa-cagliari",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 183,
+  "tipo": "jogo",
+  "sessao": "Lazio x Sassuolo",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-lazio-sassuolo",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 184,
+  "tipo": "jogo",
+  "sessao": "Napoli x Monza",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-napoli-monza",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 185,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Lecce",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-lecce",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 186,
+  "tipo": "jogo",
+  "sessao": "Venezia x Como",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-venezia-como",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 187,
+  "tipo": "jogo",
+  "sessao": "Udinese x Juventus",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-udinese-juventus",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 188,
+  "tipo": "jogo",
+  "sessao": "Torino x Bologna",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-torino-bologna",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 189,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Atalanta",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-frosinone-atalanta",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 190,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Roma",
+  "evento": "Rodada 35",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-fiorentina-roma",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 191,
+  "tipo": "jogo",
+  "sessao": "Napoli x Genoa",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-napoli-genoa",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 192,
+  "tipo": "jogo",
+  "sessao": "Lecce x Fiorentina",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-lecce-fiorentina",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 193,
+  "tipo": "jogo",
+  "sessao": "Lazio x Udinese",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-lazio-udinese",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 194,
+  "tipo": "jogo",
+  "sessao": "Bologna x Frosinone",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-bologna-frosinone",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 195,
+  "tipo": "jogo",
+  "sessao": "Como x Atalanta",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-como-atalanta",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 196,
+  "tipo": "jogo",
+  "sessao": "Juventus x Inter de Milão",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-juventus-inter-de-milao",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 197,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Venezia",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-sassuolo-venezia",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 198,
+  "tipo": "jogo",
+  "sessao": "Monza x Parma",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-monza-parma",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 199,
+  "tipo": "jogo",
+  "sessao": "Milan x Roma",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-milan-roma",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 200,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Torino",
+  "evento": "Rodada 36",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-cagliari-torino",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 201,
+  "tipo": "jogo",
+  "sessao": "Roma x Como",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "ROMA",
+   "COMO"
+  ],
+  "uid": "serie-a-2027-roma-como",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 202,
+  "tipo": "jogo",
+  "sessao": "Parma x Juventus",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "PARMA",
+   "JUVENTUS"
+  ],
+  "uid": "serie-a-2027-parma-juventus",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 203,
+  "tipo": "jogo",
+  "sessao": "Torino x Napoli",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "TORINO",
+   "NAPOLI"
+  ],
+  "uid": "serie-a-2027-torino-napoli",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 204,
+  "tipo": "jogo",
+  "sessao": "Atalanta x Lecce",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "ATALANTA",
+   "LECCE"
+  ],
+  "uid": "serie-a-2027-atalanta-lecce",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 205,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Lazio",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "INTER-DE-MILAO",
+   "LAZIO"
+  ],
+  "uid": "serie-a-2027-inter-de-milao-lazio",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 206,
+  "tipo": "jogo",
+  "sessao": "Udinese x Sassuolo",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "UDINESE",
+   "SASSUOLO"
+  ],
+  "uid": "serie-a-2027-udinese-sassuolo",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 207,
+  "tipo": "jogo",
+  "sessao": "Frosinone x Cagliari",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "FROSINONE",
+   "CAGLIARI"
+  ],
+  "uid": "serie-a-2027-frosinone-cagliari",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 208,
+  "tipo": "jogo",
+  "sessao": "Fiorentina x Monza",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "FIORENTINA",
+   "MONZA"
+  ],
+  "uid": "serie-a-2027-fiorentina-monza",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 209,
+  "tipo": "jogo",
+  "sessao": "Venezia x Milan",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "VENEZIA",
+   "MILAN"
+  ],
+  "uid": "serie-a-2027-venezia-milan",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 210,
+  "tipo": "jogo",
+  "sessao": "Genoa x Bologna",
+  "evento": "Rodada 37",
+  "local": "Itália",
+  "times": [
+   "GENOA",
+   "BOLOGNA"
+  ],
+  "uid": "serie-a-2027-genoa-bologna",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 211,
+  "tipo": "jogo",
+  "sessao": "Milan x Udinese",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "MILAN",
+   "UDINESE"
+  ],
+  "uid": "serie-a-2027-milan-udinese",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 212,
+  "tipo": "jogo",
+  "sessao": "Juventus x Frosinone",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "JUVENTUS",
+   "FROSINONE"
+  ],
+  "uid": "serie-a-2027-juventus-frosinone",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 213,
+  "tipo": "jogo",
+  "sessao": "Monza x Torino",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "MONZA",
+   "TORINO"
+  ],
+  "uid": "serie-a-2027-monza-torino",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 214,
+  "tipo": "jogo",
+  "sessao": "Sassuolo x Inter de Milão",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "SASSUOLO",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "serie-a-2027-sassuolo-inter-de-milao",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 215,
+  "tipo": "jogo",
+  "sessao": "Cagliari x Roma",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "CAGLIARI",
+   "ROMA"
+  ],
+  "uid": "serie-a-2027-cagliari-roma",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 216,
+  "tipo": "jogo",
+  "sessao": "Lazio x Fiorentina",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "LAZIO",
+   "FIORENTINA"
+  ],
+  "uid": "serie-a-2027-lazio-fiorentina",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 217,
+  "tipo": "jogo",
+  "sessao": "Como x Genoa",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "COMO",
+   "GENOA"
+  ],
+  "uid": "serie-a-2027-como-genoa",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 218,
+  "tipo": "jogo",
+  "sessao": "Napoli x Atalanta",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "NAPOLI",
+   "ATALANTA"
+  ],
+  "uid": "serie-a-2027-napoli-atalanta",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 219,
+  "tipo": "jogo",
+  "sessao": "Lecce x Venezia",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "LECCE",
+   "VENEZIA"
+  ],
+  "uid": "serie-a-2027-lecce-venezia",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "serie-a",
+  "etapa": 220,
+  "tipo": "jogo",
+  "sessao": "Bologna x Parma",
+  "evento": "Rodada 38",
+  "local": "Itália",
+  "times": [
+   "BOLOGNA",
+   "PARMA"
+  ],
+  "uid": "serie-a-2027-bologna-parma",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ }
+]

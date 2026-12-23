@@ -1,0 +1,251 @@
+[
+  {
+    "id": "automobilismo",
+    "nome": "Automobilismo",
+    "categoria": "motor",
+    "icone": "🏎️",
+    "descricao": "Corridas de carros: fórmulas, turismo e stock, endurance e GT, rali e caminhões.",
+    "subcategorias": [
+      "Fórmulas",
+      "Turismo / Stock",
+      "Endurance / GT",
+      "Rali / rally-raid",
+      "Off-road / caminhões"
+    ],
+    "noticias": [
+      {
+        "titulo": "Relembre como foi 2026 na F1 e o que vem por aí em 2027",
+        "fonte": "O Povo",
+        "data": "09/12/2026",
+        "url": "https://mais.opovo.com.br/colunistas/julia-duarte/2026/12/09/relembre-como-foi-2026-na-f1-e-o-que-vem-por-ai-em-2027.html"
+      },
+      {
+        "titulo": "Motores V8 voltam à Fórmula 1 em 2030",
+        "fonte": "A Bola",
+        "data": "10/12/2026",
+        "url": "https://www.abola.pt/formula-1"
+      },
+      {
+        "titulo": "Acidentes que custam milhões: os pilotos de F1 que deram maiores despesas",
+        "fonte": "A Bola",
+        "data": "11/12/2026",
+        "url": "https://www.abola.pt/formula-1"
+      }
+    ],
+    "busca_noticias": "Fórmula 1 OR Stock Car OR automobilismo"
+  },
+  {
+    "id": "motociclismo",
+    "nome": "Motociclismo",
+    "categoria": "motor",
+    "icone": "🏍️",
+    "descricao": "Corridas de motos: o Mundial de MotoGP e as corridas de estrada da Ilha de Man.",
+    "subcategorias": [
+      "Mundial de velocidade",
+      "Corridas de estrada"
+    ],
+    "noticias": [
+      {
+        "titulo": "A temporada 2027 da MotoGP começará na Tailândia",
+        "fonte": "MotoGP.com",
+        "data": "2026",
+        "url": "https://www.motogp.com/pt/news/2024"
+      },
+      {
+        "titulo": "Datas da pré-temporada 2027: testes em Sepang e Buriram e lançamento no Rio em 21/02",
+        "fonte": "MotoGP.com",
+        "data": "02/09/2026",
+        "url": "https://www.motogp.com/en/news/2026/09/02/2027-motogp-pre-season-dates-confirmed/1088122"
+      },
+      {
+        "titulo": "Pilotos confirmados para o grid da MotoGP em 2027",
+        "fonte": "MotoGP.com",
+        "data": "2026",
+        "url": "https://www.motogp.com/pt/news/2026/07/06/2027-motogp-grid/1075037"
+      }
+    ],
+    "busca_noticias": "MotoGP"
+  },
+  {
+    "id": "corrida-aerea",
+    "nome": "Corrida aérea",
+    "categoria": "motor",
+    "icone": "✈️",
+    "descricao": "Corridas de avião contra o relógio.",
+    "subcategorias": [
+      "Corrida aérea"
+    ],
+    "noticias": [],
+    "busca_noticias": "\"Air Race X\""
+  },
+  {
+    "id": "basquete",
+    "nome": "Basquete",
+    "categoria": "bola",
+    "icone": "🏀",
+    "descricao": "A NBA e, nas próximas fases, outras ligas e seleções.",
+    "subcategorias": [
+      "Liga profissional"
+    ],
+    "noticias": [
+      {
+        "titulo": "NBA: resultados da rodada de 16/12, com 16 pontos de Gui Santos",
+        "fonte": "Revista Oeste",
+        "data": "17/12/2026",
+        "url": "https://revistaoeste.com/esporte/resultados-nba-ontem-16-12-2026/"
+      },
+      {
+        "titulo": "All-Star 2027 terá de novo o formato EUA x Mundo, em Phoenix",
+        "fonte": "NBC",
+        "data": "12/2026",
+        "url": "https://www.nbcdfw.com/nba/2027-nba-all-star-game-format-usa-vs-world-rising-stars/4118536/"
+      },
+      {
+        "titulo": "NBA: Gui Santos sobe no ranking de brasileiros com mais pontos na liga",
+        "fonte": "CNN Brasil",
+        "data": "08/12/2026",
+        "url": "https://www.cnnbrasil.com.br/esportes/basquete/"
+      },
+      {
+        "titulo": "Brasil vence o México e confirma vaga na Copa do Mundo de Basquete",
+        "fonte": "CNN Brasil",
+        "data": "30/11/2026",
+        "url": "https://www.cnnbrasil.com.br/esportes/basquete/"
+      }
+    ],
+    "busca_noticias": "NBA basquete"
+  },
+  {
+    "id": "futebol-americano",
+    "nome": "Futebol americano",
+    "categoria": "bola",
+    "icone": "🏈",
+    "descricao": "A NFL: reta final da temporada 2026, playoffs e Super Bowl LXI.",
+    "subcategorias": [
+      "Liga profissional"
+    ],
+    "noticias": [
+      {
+        "titulo": "Rumo ao Super Bowl LXI: o quadro dos playoffs, com 49ers imparáveis",
+        "fonte": "CNN en Español",
+        "data": "15/12/2026",
+        "url": "https://keyt.com/latino/cnn-spanish/2026/12/15/rumbo-al-super-bowl-lxi-asi-esta-el-cuadro-de-los-playoffs-con-unos-49ers-imparables/"
+      },
+      {
+        "titulo": "Playoff picture: as seeds da AFC e da NFC na reta final",
+        "fonte": "FOX Sports",
+        "data": "07/12/2026",
+        "url": "https://foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-heading-final-month"
+      },
+      {
+        "titulo": "Cenários de classificação para os playoffs 2026-27 (semana 14)",
+        "fonte": "Bleacher Report",
+        "data": "08/12/2026",
+        "url": "https://bleacherreport.com/articles/25543006-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-14"
+      },
+      {
+        "titulo": "Onde assistir à NFL na temporada 2026/2027",
+        "fonte": "Máquina do Esporte",
+        "data": "2026",
+        "url": "https://maquinadoesporte.com.br/nfl/nfl-veja-onde-assistir-aos-jogos-da-temporada-2026-2027/"
+      }
+    ],
+    "busca_noticias": "NFL futebol americano"
+  },
+  {
+    "id": "futebol",
+    "nome": "Futebol",
+    "categoria": "bola",
+    "icone": "⚽",
+    "descricao": "Brasileirão, Copa do Brasil, Libertadores, Sul-Americana, Seleção, Champions League e as cinco grandes ligas europeias.",
+    "subcategorias": [
+      "Clubes – Brasil",
+      "Clubes – América do Sul",
+      "Ligas europeias",
+      "Clubes – Europa",
+      "Seleções"
+    ],
+    "noticias": [],
+    "busca_noticias": "Brasileirão OR Libertadores OR \"Seleção Brasileira\""
+  },
+  {
+    "id": "tenis",
+    "nome": "Tênis",
+    "categoria": "raquete",
+    "icone": "🎾",
+    "descricao": "Os quatro Grand Slams.",
+    "subcategorias": [
+      "Grand Slams"
+    ],
+    "noticias": [],
+    "busca_noticias": "tênis Grand Slam"
+  },
+  {
+    "id": "ciclismo",
+    "nome": "Ciclismo de estrada",
+    "categoria": "resistencia",
+    "icone": "🚴",
+    "descricao": "As três grandes voltas: Giro, Tour e Vuelta.",
+    "subcategorias": [
+      "Grandes voltas"
+    ],
+    "noticias": [],
+    "busca_noticias": "ciclismo Tour de France OR Giro OR Vuelta"
+  },
+  {
+    "id": "golfe",
+    "nome": "Golfe",
+    "categoria": "precisao",
+    "icone": "⛳",
+    "descricao": "Os quatro majors masculinos.",
+    "subcategorias": [
+      "Majors masculinos"
+    ],
+    "noticias": [],
+    "busca_noticias": "golfe major Masters"
+  },
+  {
+    "id": "radicais",
+    "nome": "Esportes radicais",
+    "categoria": "radicais",
+    "icone": "🪂",
+    "descricao": "X Games, paraquedismo e wingsuit.",
+    "subcategorias": [
+      "Esportes de neve",
+      "Paraquedismo"
+    ],
+    "noticias": [],
+    "busca_noticias": "X Games OR paraquedismo OR wingsuit"
+  },
+  {
+    "id": "esports",
+    "nome": "eSports e simuladores",
+    "categoria": "eletronicos",
+    "icone": "🎮",
+    "descricao": "Sim racing e corridas de drones.",
+    "subcategorias": [
+      "Sim racing",
+      "Drones"
+    ],
+    "noticias": [],
+    "busca_noticias": "sim racing OR \"Gran Turismo World Series\" OR \"drone racing\""
+  },
+  {
+    "id": "multiesportivos",
+    "nome": "Multiesportivos",
+    "categoria": "multi",
+    "icone": "🏅",
+    "descricao": "Pan-Americano de Lima 2027, Jogos Mundiais Militares e a contagem para Los Angeles 2028.",
+    "subcategorias": [
+      "Jogos continentais",
+      "Jogos mundiais"
+    ],
+    "noticias": [],
+    "busca_noticias": "Pan-Americano Lima 2027 OR \"Los Angeles 2028\"",
+    "contagem": {
+      "titulo": "Jogos Olímpicos Los Angeles 2028",
+      "data": "2028-07-14",
+      "texto": "Cerimônia de abertura em 14/07/2028"
+    }
+  }
+]

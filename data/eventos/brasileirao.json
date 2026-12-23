@@ -1,0 +1,50 @@
+[
+ {
+  "competicao": "brasileirao",
+  "etapa": 1,
+  "tipo": "playoff",
+  "sessao": "Supercopa Rei",
+  "evento": "Campeão do Brasileirão x campeão da Copa do Brasil 2026",
+  "local": "A definir",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "1ª rodada",
+  "evento": "Abertura do Brasileirão 2027",
+  "local": "",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-28",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 3,
+  "tipo": "evento",
+  "sessao": "Pausa",
+  "evento": "Copa do Mundo Feminina (sem jogos)",
+  "local": "",
+  "inicio": "2027-06-24",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "evento",
+  "sessao": "38ª rodada",
+  "evento": "Última rodada",
+  "local": "",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "competicao": "sul-americana",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Fase 1 – ida",
+  "evento": "Primeira fase",
+  "local": "",
+  "inicio": "2027-03-03",
+  "fim": "2027-03-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "sul-americana",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "Fase 1 – volta",
+  "evento": "Primeira fase",
+  "local": "",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "sul-americana",
+  "etapa": 3,
+  "tipo": "evento",
+  "sessao": "Fase de grupos",
+  "evento": "Seis rodadas",
+  "local": "",
+  "inicio": "2027-04-07",
+  "fim": "2027-05-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "sul-americana",
+  "etapa": 4,
+  "tipo": "playoff",
+  "sessao": "Playoffs das oitavas",
+  "evento": "Ida e volta",
+  "local": "",
+  "inicio": "2027-07-21",
+  "fim": "2027-07-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "sul-americana",
+  "etapa": 5,
+  "tipo": "playoff",
+  "sessao": "Final",
+  "evento": "Final em jogo único",
+  "local": "Santa Cruz de la Sierra (Bolívia)",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-21",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 1,
+  "evento": "Semana de treinos/qualificação",
+  "sessao": "Treinos e qualificação",
+  "tipo": "treino",
+  "inicio": "2027-05-31",
+  "fim": "2027-06-05",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 2,
+  "evento": "Superbike TT (6 voltas)",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-06",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 3,
+  "evento": "Supersport TT – corrida 1",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-06",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 4,
+  "evento": "Superstock TT + Sidecar TT 1",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-08",
+  "fim": "2027-06-09",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 5,
+  "evento": "Supersport TT 2 + Sportbike TT 1",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-09",
+  "fim": "2027-06-10",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 6,
+  "evento": "100º Senior TT",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-11",
+  "fim": "2027-06-12",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "isle-of-man-tt",
+  "etapa": 7,
+  "evento": "Sidecar TT 2 + Sportbike TT 2",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-06-12",
+  "fim": "2027-06-13",
+  "dia_inteiro": true,
+  "local": "Snaefell Mountain Course, Ilha de Man",
+  "horario_estimado": true
+ }
+]

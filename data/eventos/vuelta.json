@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "vuelta",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Grande volta",
+  "evento": "21 etapas",
+  "local": "Espanha (largada em Santiago de Compostela)",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "vuelta",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Última etapa",
+  "evento": "Chegada final",
+  "local": "Espanha (largada em Santiago de Compostela)",
+  "inicio": "2027-09-26",
+  "fim": "2027-09-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

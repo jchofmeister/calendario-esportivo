@@ -1,0 +1,14 @@
+[
+ {
+  "competicao": "24h-nurburgring",
+  "etapa": 1,
+  "evento": "ADAC RAVENOL 24h Nürburgring (centenário da pista)",
+  "sessao": "Corrida de 24 horas",
+  "tipo": "corrida",
+  "inicio": "2027-05-29",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "local": "Nordschleife, Nürburg (Alemanha)",
+  "horario_estimado": true
+ }
+]

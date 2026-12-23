@@ -1,0 +1,50 @@
+[
+ {
+  "competicao": "selecao",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Data FIFA",
+  "evento": "Dois amistosos (adversários a definir)",
+  "local": "",
+  "inicio": "2027-03-22",
+  "fim": "2027-03-31",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "selecao",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "Data FIFA",
+  "evento": "Janela de junho (adversários a definir)",
+  "local": "",
+  "inicio": "2027-06-07",
+  "fim": "2027-06-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "selecao",
+  "etapa": 3,
+  "tipo": "evento",
+  "sessao": "Data FIFA",
+  "evento": "Janela de setembro/outubro",
+  "local": "",
+  "inicio": "2027-09-20",
+  "fim": "2027-10-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "selecao",
+  "etapa": 4,
+  "tipo": "evento",
+  "sessao": "Data FIFA",
+  "evento": "Janela de novembro",
+  "local": "",
+  "inicio": "2027-11-08",
+  "fim": "2027-11-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

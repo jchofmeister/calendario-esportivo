@@ -1,0 +1,14 @@
+[
+ {
+  "competicao": "dakar",
+  "etapa": 1,
+  "evento": "49º Rally Dakar – Loulé (Portugal) a Marrakech (Marrocos)",
+  "sessao": "Rali",
+  "tipo": "corrida",
+  "inicio": "2027-01-09",
+  "fim": "2027-01-24",
+  "dia_inteiro": true,
+  "local": "Portugal e Marrocos",
+  "horario_estimado": true
+ }
+]

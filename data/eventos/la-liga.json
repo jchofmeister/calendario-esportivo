@@ -1,0 +1,3782 @@
+[
+ {
+  "competicao": "la-liga",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Getafe",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-real-madrid-getafe",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Osasuna",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-real-sociedad-osasuna",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Levante x Valencia",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-levante-valencia",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Athletic Club",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-racing-santander-athletic-club",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Málaga x Elche",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-malaga-elche",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Alavés",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-real-betis-alaves",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Celta x Deportivo La Coruña",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-celta-deportivo-la-coruna",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Barcelona",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-espanyol-barcelona",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Sevilla",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-villarreal-sevilla",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Atlético de Madrid",
+  "evento": "Rodada 18",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-atletico-de-madrid",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Villarreal",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-athletic-club-villarreal",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Elche x Getafe",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-elche-getafe",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Levante",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-real-madrid-levante",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Barcelona",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-osasuna-barcelona",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Rayo Vallecano",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-rayo-vallecano",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Racing Santander",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-racing-santander",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Alavés x Real Sociedad",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-alaves-real-sociedad",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Celta",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-sevilla-celta",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Real Betis",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-espanyol-real-betis",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Valencia x Málaga",
+  "evento": "Rodada 19",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-valencia-malaga",
+  "inicio": "2027-01-10",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Málaga x Real Madrid",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-malaga-real-madrid",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Elche",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-barcelona-elche",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Alavés",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-villarreal-alaves",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Osasuna",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-racing-santander-osasuna",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Levante x Espanyol",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-levante-espanyol",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Celta x Valencia",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-celta-valencia",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Getafe x Athletic Club",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-getafe-athletic-club",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Sevilla",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-sevilla",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Deportivo La Coruña",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-real-betis-deportivo-la-coruna",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Real Sociedad",
+  "evento": "Rodada 20",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-real-sociedad",
+  "inicio": "2027-01-17",
+  "fim": "2027-01-18",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Real Betis",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-real-madrid-real-betis",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Getafe x Osasuna",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-getafe-osasuna",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Valencia x Sevilla",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-valencia-sevilla",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Elche x Rayo Vallecano",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-elche-rayo-vallecano",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Alavés x Barcelona",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-alaves-barcelona",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Málaga",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-real-sociedad-malaga",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Celta",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-racing-santander-celta",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Levante",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-athletic-club-levante",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Villarreal",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-espanyol-villarreal",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Atlético de Madrid",
+  "evento": "Rodada 21",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-atletico-de-madrid",
+  "inicio": "2027-01-24",
+  "fim": "2027-01-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Elche",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-real-betis-elche",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Real Madrid",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-real-madrid",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Espanyol",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-espanyol",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Celta x Getafe",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-celta-getafe",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Racing Santander",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-villarreal-racing-santander",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Levante x Real Sociedad",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-levante-real-sociedad",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Valencia",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-barcelona-valencia",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Athletic Club",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-sevilla-athletic-club",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Deportivo La Coruña",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-osasuna-deportivo-la-coruna",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 50,
+  "tipo": "jogo",
+  "sessao": "Málaga x Alavés",
+  "evento": "Rodada 22",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-malaga-alaves",
+  "inicio": "2027-01-31",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 51,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Osasuna",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-athletic-club-osasuna",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 52,
+  "tipo": "jogo",
+  "sessao": "Alavés x Celta",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-alaves-celta",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 53,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Sevilla",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-real-betis-sevilla",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 54,
+  "tipo": "jogo",
+  "sessao": "Elche x Levante",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-elche-levante",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 55,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Rayo Vallecano",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-espanyol-rayo-vallecano",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 56,
+  "tipo": "jogo",
+  "sessao": "Getafe x Villarreal",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-getafe-villarreal",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 57,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Málaga",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-malaga",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 58,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Real Madrid",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-real-sociedad-real-madrid",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 59,
+  "tipo": "jogo",
+  "sessao": "Valencia x Racing Santander",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-valencia-racing-santander",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 60,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Atlético de Madrid",
+  "evento": "Rodada 23",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-barcelona-atletico-de-madrid",
+  "inicio": "2027-02-07",
+  "fim": "2027-02-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 61,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Espanyol",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-sevilla-espanyol",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 62,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Atlético de Madrid",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-osasuna-atletico-de-madrid",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 63,
+  "tipo": "jogo",
+  "sessao": "Celta x Rayo Vallecano",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-celta-rayo-vallecano",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 64,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Barcelona",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-villarreal-barcelona",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 65,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Real Betis",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-real-sociedad-real-betis",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 66,
+  "tipo": "jogo",
+  "sessao": "Elche x Deportivo La Coruña",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-elche-deportivo-la-coruna",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 67,
+  "tipo": "jogo",
+  "sessao": "Valencia x Alavés",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-valencia-alaves",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 68,
+  "tipo": "jogo",
+  "sessao": "Levante x Málaga",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-levante-malaga",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 69,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Getafe",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-racing-santander-getafe",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 70,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Athletic Club",
+  "evento": "Rodada 24",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-real-madrid-athletic-club",
+  "inicio": "2027-02-14",
+  "fim": "2027-02-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 71,
+  "tipo": "jogo",
+  "sessao": "Alavés x Racing Santander",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-alaves-racing-santander",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 72,
+  "tipo": "jogo",
+  "sessao": "Málaga x Real Betis",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-malaga-real-betis",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 73,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Valencia",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-villarreal-valencia",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 74,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Levante",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-barcelona-levante",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 75,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Celta",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-athletic-club-celta",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 76,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Osasuna",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-espanyol-osasuna",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 77,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Real Madrid",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-sevilla-real-madrid",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 78,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Elche",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-elche",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 79,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Real Sociedad",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-real-sociedad",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 80,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Getafe",
+  "evento": "Rodada 25",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-getafe",
+  "inicio": "2027-02-21",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 81,
+  "tipo": "jogo",
+  "sessao": "Celta x Espanyol",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-celta-espanyol",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 82,
+  "tipo": "jogo",
+  "sessao": "Levante x Deportivo La Coruña",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-levante-deportivo-la-coruna",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 83,
+  "tipo": "jogo",
+  "sessao": "Málaga x Atlético de Madrid",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-malaga-atletico-de-madrid",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 84,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Sevilla",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-osasuna-sevilla",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 85,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Valencia",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-real-madrid-valencia",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 86,
+  "tipo": "jogo",
+  "sessao": "Getafe x Alavés",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-getafe-alaves",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 87,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Barcelona",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-athletic-club-barcelona",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 88,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Rayo Vallecano",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-racing-santander-rayo-vallecano",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 89,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Villarreal",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-real-betis-villarreal",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 90,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Elche",
+  "evento": "Rodada 26",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-real-sociedad-elche",
+  "inicio": "2027-02-28",
+  "fim": "2027-03-01",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 91,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Real Betis",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-barcelona-real-betis",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 92,
+  "tipo": "jogo",
+  "sessao": "Elche x Málaga",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-elche-malaga",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 93,
+  "tipo": "jogo",
+  "sessao": "Alavés x Athletic Club",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-alaves-athletic-club",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 94,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Osasuna",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-osasuna",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 95,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Real Sociedad",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-sevilla-real-sociedad",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 96,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Celta",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-celta",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 97,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Real Madrid",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-villarreal-real-madrid",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 98,
+  "tipo": "jogo",
+  "sessao": "Valencia x Levante",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-valencia-levante",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 99,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Getafe",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-getafe",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 100,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Racing Santander",
+  "evento": "Rodada 27",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-espanyol-racing-santander",
+  "inicio": "2027-03-07",
+  "fim": "2027-03-08",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 101,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Celta",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-osasuna-celta",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 102,
+  "tipo": "jogo",
+  "sessao": "Elche x Villarreal",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-elche-villarreal",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 103,
+  "tipo": "jogo",
+  "sessao": "Alavés x Sevilla",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-alaves-sevilla",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 104,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Valencia",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-athletic-club-valencia",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 105,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Levante",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-real-betis-levante",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 106,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Atlético de Madrid",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-racing-santander-atletico-de-madrid",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 107,
+  "tipo": "jogo",
+  "sessao": "Málaga x Rayo Vallecano",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-malaga-rayo-vallecano",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 108,
+  "tipo": "jogo",
+  "sessao": "Getafe x Real Sociedad",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-getafe-real-sociedad",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 109,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Deportivo La Coruña",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-barcelona-deportivo-la-coruna",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 110,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Espanyol",
+  "evento": "Rodada 28",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-real-madrid-espanyol",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 111,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Málaga",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-villarreal-malaga",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 112,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Elche",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-sevilla-elche",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 113,
+  "tipo": "jogo",
+  "sessao": "Levante x Osasuna",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-levante-osasuna",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 114,
+  "tipo": "jogo",
+  "sessao": "Celta x Real Madrid",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-celta-real-madrid",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 115,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Barcelona",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-barcelona",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 116,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Alavés",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-real-sociedad-alaves",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 117,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Athletic Club",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-espanyol-athletic-club",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 118,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Real Betis",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-racing-santander-real-betis",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 119,
+  "tipo": "jogo",
+  "sessao": "Valencia x Deportivo La Coruña",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-valencia-deportivo-la-coruna",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 120,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Getafe",
+  "evento": "Rodada 29",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-getafe",
+  "inicio": "2027-03-21",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 121,
+  "tipo": "jogo",
+  "sessao": "Levante x Rayo Vallecano",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-levante-rayo-vallecano",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 122,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Sevilla",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-barcelona-sevilla",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 123,
+  "tipo": "jogo",
+  "sessao": "Málaga x Osasuna",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-malaga-osasuna",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 124,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Racing Santander",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-athletic-club-racing-santander",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 125,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Villarreal",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-villarreal",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 126,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Valencia",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-real-sociedad-valencia",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 127,
+  "tipo": "jogo",
+  "sessao": "Elche x Alavés",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-elche-alaves",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 128,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Atlético de Madrid",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-real-madrid-atletico-de-madrid",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 129,
+  "tipo": "jogo",
+  "sessao": "Getafe x Espanyol",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-getafe-espanyol",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 130,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Celta",
+  "evento": "Rodada 30",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-real-betis-celta",
+  "inicio": "2027-04-04",
+  "fim": "2027-04-05",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 131,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Real Sociedad",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-real-sociedad",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 132,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Málaga",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-espanyol-malaga",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 133,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Athletic Club",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-villarreal-athletic-club",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 134,
+  "tipo": "jogo",
+  "sessao": "Alavés x Real Betis",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-alaves-real-betis",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 135,
+  "tipo": "jogo",
+  "sessao": "Valencia x Getafe",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-valencia-getafe",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 136,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Deportivo La Coruña",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-sevilla-deportivo-la-coruna",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 137,
+  "tipo": "jogo",
+  "sessao": "Celta x Elche",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-celta-elche",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 138,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Barcelona",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-racing-santander-barcelona",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 139,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Real Madrid",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-osasuna-real-madrid",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 140,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Levante",
+  "evento": "Rodada 31",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-levante",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 141,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Sevilla",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-sevilla",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 142,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Espanyol",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-barcelona-espanyol",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 143,
+  "tipo": "jogo",
+  "sessao": "Levante x Villarreal",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-levante-villarreal",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 144,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Racing Santander",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-real-sociedad-racing-santander",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 145,
+  "tipo": "jogo",
+  "sessao": "Málaga x Valencia",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-malaga-valencia",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 146,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Celta",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-celta",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 147,
+  "tipo": "jogo",
+  "sessao": "Elche x Osasuna",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-elche-osasuna",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 148,
+  "tipo": "jogo",
+  "sessao": "Alavés x Rayo Vallecano",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-alaves-rayo-vallecano",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 149,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Athletic Club",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-real-betis-athletic-club",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 150,
+  "tipo": "jogo",
+  "sessao": "Getafe x Real Madrid",
+  "evento": "Rodada 32",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-getafe-real-madrid",
+  "inicio": "2027-04-18",
+  "fim": "2027-04-19",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 151,
+  "tipo": "jogo",
+  "sessao": "Getafe x Real Betis",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-getafe-real-betis",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 152,
+  "tipo": "jogo",
+  "sessao": "Valencia x Rayo Vallecano",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-valencia-rayo-vallecano",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 153,
+  "tipo": "jogo",
+  "sessao": "Celta x Barcelona",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-celta-barcelona",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 154,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Alavés",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-osasuna-alaves",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 155,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Elche",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-real-madrid-elche",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 156,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Deportivo La Coruña",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-athletic-club-deportivo-la-coruna",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 157,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Málaga",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-racing-santander-malaga",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 158,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Atlético de Madrid",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-villarreal-atletico-de-madrid",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 159,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Levante",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-sevilla-levante",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 160,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Real Sociedad",
+  "evento": "Rodada 33",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-espanyol-real-sociedad",
+  "inicio": "2027-04-21",
+  "fim": "2027-04-22",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 161,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Racing Santander",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-racing-santander",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 162,
+  "tipo": "jogo",
+  "sessao": "Celta x Sevilla",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-celta-sevilla",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 163,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Athletic Club",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-real-sociedad-athletic-club",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 164,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Osasuna",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-barcelona-osasuna",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 165,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Villarreal",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-villarreal",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 166,
+  "tipo": "jogo",
+  "sessao": "Málaga x Getafe",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-malaga-getafe",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 167,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Valencia",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-real-betis-valencia",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 168,
+  "tipo": "jogo",
+  "sessao": "Elche x Espanyol",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-elche-espanyol",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 169,
+  "tipo": "jogo",
+  "sessao": "Levante x Real Madrid",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-levante-real-madrid",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 170,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Alavés",
+  "evento": "Rodada 34",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-alaves",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 171,
+  "tipo": "jogo",
+  "sessao": "Valencia x Atlético de Madrid",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-valencia-atletico-de-madrid",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 172,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Real Sociedad",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-osasuna-real-sociedad",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 173,
+  "tipo": "jogo",
+  "sessao": "Alavés x Levante",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-alaves-levante",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 174,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Málaga",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-athletic-club-malaga",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 175,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Sevilla",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-racing-santander-sevilla",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 176,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Deportivo La Coruña",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-deportivo-la-coruna",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 177,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Espanyol",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-real-betis-espanyol",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 178,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Barcelona",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-real-madrid-barcelona",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 179,
+  "tipo": "jogo",
+  "sessao": "Getafe x Elche",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-getafe-elche",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 180,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Celta",
+  "evento": "Rodada 35",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-villarreal-celta",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 181,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Rayo Vallecano",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-rayo-vallecano",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 182,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Villarreal",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-sevilla-villarreal",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 183,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Barcelona",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-real-sociedad-barcelona",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 184,
+  "tipo": "jogo",
+  "sessao": "Elche x Athletic Club",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-elche-athletic-club",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 185,
+  "tipo": "jogo",
+  "sessao": "Málaga x Celta",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-malaga-celta",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 186,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Alavés",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-alaves",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 187,
+  "tipo": "jogo",
+  "sessao": "Levante x Getafe",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-levante-getafe",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 188,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Valencia",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-espanyol-valencia",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 189,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Racing Santander",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-real-madrid-racing-santander",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 190,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Real Betis",
+  "evento": "Rodada 36",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-osasuna-real-betis",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 191,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Athletic Club",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "ATHLETIC-CLUB"
+  ],
+  "uid": "la-liga-2027-atletico-de-madrid-athletic-club",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 192,
+  "tipo": "jogo",
+  "sessao": "Alavés x Real Madrid",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "ALAVES",
+   "REAL-MADRID"
+  ],
+  "uid": "la-liga-2027-alaves-real-madrid",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 193,
+  "tipo": "jogo",
+  "sessao": "Sevilla x Getafe",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "SEVILLA",
+   "GETAFE"
+  ],
+  "uid": "la-liga-2027-sevilla-getafe",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 194,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Osasuna",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "VILLARREAL",
+   "OSASUNA"
+  ],
+  "uid": "la-liga-2027-villarreal-osasuna",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 195,
+  "tipo": "jogo",
+  "sessao": "Racing Santander x Levante",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "RACING-SANTANDER",
+   "LEVANTE"
+  ],
+  "uid": "la-liga-2027-racing-santander-levante",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 196,
+  "tipo": "jogo",
+  "sessao": "Deportivo La Coruña x Espanyol",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "DEPORTIVO-LA-CORUNA",
+   "ESPANYOL"
+  ],
+  "uid": "la-liga-2027-deportivo-la-coruna-espanyol",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 197,
+  "tipo": "jogo",
+  "sessao": "Rayo Vallecano x Real Betis",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "RAYO-VALLECANO",
+   "REAL-BETIS"
+  ],
+  "uid": "la-liga-2027-rayo-vallecano-real-betis",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 198,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Málaga",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "BARCELONA",
+   "MALAGA"
+  ],
+  "uid": "la-liga-2027-barcelona-malaga",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 199,
+  "tipo": "jogo",
+  "sessao": "Valencia x Elche",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "VALENCIA",
+   "ELCHE"
+  ],
+  "uid": "la-liga-2027-valencia-elche",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 200,
+  "tipo": "jogo",
+  "sessao": "Celta x Real Sociedad",
+  "evento": "Rodada 37",
+  "local": "Espanha",
+  "times": [
+   "CELTA",
+   "REAL-SOCIEDAD"
+  ],
+  "uid": "la-liga-2027-celta-real-sociedad",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 201,
+  "tipo": "jogo",
+  "sessao": "Levante x Celta",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "LEVANTE",
+   "CELTA"
+  ],
+  "uid": "la-liga-2027-levante-celta",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 202,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x Deportivo La Coruña",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "REAL-MADRID",
+   "DEPORTIVO-LA-CORUNA"
+  ],
+  "uid": "la-liga-2027-real-madrid-deportivo-la-coruna",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 203,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Atlético de Madrid",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "REAL-BETIS",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "la-liga-2027-real-betis-atletico-de-madrid",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 204,
+  "tipo": "jogo",
+  "sessao": "Real Sociedad x Villarreal",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "REAL-SOCIEDAD",
+   "VILLARREAL"
+  ],
+  "uid": "la-liga-2027-real-sociedad-villarreal",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 205,
+  "tipo": "jogo",
+  "sessao": "Málaga x Sevilla",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "MALAGA",
+   "SEVILLA"
+  ],
+  "uid": "la-liga-2027-malaga-sevilla",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 206,
+  "tipo": "jogo",
+  "sessao": "Elche x Racing Santander",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "ELCHE",
+   "RACING-SANTANDER"
+  ],
+  "uid": "la-liga-2027-elche-racing-santander",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 207,
+  "tipo": "jogo",
+  "sessao": "Athletic Club x Rayo Vallecano",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "ATHLETIC-CLUB",
+   "RAYO-VALLECANO"
+  ],
+  "uid": "la-liga-2027-athletic-club-rayo-vallecano",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 208,
+  "tipo": "jogo",
+  "sessao": "Espanyol x Alavés",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "ESPANYOL",
+   "ALAVES"
+  ],
+  "uid": "la-liga-2027-espanyol-alaves",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 209,
+  "tipo": "jogo",
+  "sessao": "Getafe x Barcelona",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "GETAFE",
+   "BARCELONA"
+  ],
+  "uid": "la-liga-2027-getafe-barcelona",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ },
+ {
+  "competicao": "la-liga",
+  "etapa": 210,
+  "tipo": "jogo",
+  "sessao": "Osasuna x Valencia",
+  "evento": "Rodada 38",
+  "local": "Espanha",
+  "times": [
+   "OSASUNA",
+   "VALENCIA"
+  ],
+  "uid": "la-liga-2027-osasuna-valencia",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Data prevista da rodada; o dia e o horário de cada jogo saem algumas semanas antes."
+ }
+]

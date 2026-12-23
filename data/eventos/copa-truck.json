@@ -1,0 +1,110 @@
+[
+ {
+  "competicao": "copa-truck",
+  "etapa": 1,
+  "evento": "Etapa Santa Cruz do Sul (RS)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-03-14",
+  "fim": "2027-03-15",
+  "dia_inteiro": true,
+  "local": "Santa Cruz do Sul (RS)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 2,
+  "evento": "Etapa Cascavel (PR)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "local": "Cascavel (PR)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 3,
+  "evento": "Etapa Chapecó (SC)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-05-16",
+  "fim": "2027-05-17",
+  "dia_inteiro": true,
+  "local": "Chapecó (SC)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 4,
+  "evento": "Etapa Interlagos (SP)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-06-06",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "local": "Interlagos (SP)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 5,
+  "evento": "Etapa Cuiabá (MT)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-07-04",
+  "fim": "2027-07-05",
+  "dia_inteiro": true,
+  "local": "Cuiabá (MT)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 6,
+  "evento": "Etapa Tarumã, Viamão (RS)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-08-22",
+  "fim": "2027-08-23",
+  "dia_inteiro": true,
+  "local": "Tarumã, Viamão (RS)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 7,
+  "evento": "Etapa Curvelo (MG)",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-09-19",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "local": "Curvelo (MG)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 8,
+  "evento": "Etapa Londrina (PR) – a confirmar",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-10-24",
+  "fim": "2027-10-25",
+  "dia_inteiro": true,
+  "local": "Londrina (PR)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-truck",
+  "etapa": 9,
+  "evento": "Etapa Goiânia (GO) – Grande Final",
+  "sessao": "Corridas",
+  "tipo": "corrida",
+  "inicio": "2027-12-12",
+  "fim": "2027-12-13",
+  "dia_inteiro": true,
+  "local": "Goiânia (GO)",
+  "horario_estimado": true
+ }
+]

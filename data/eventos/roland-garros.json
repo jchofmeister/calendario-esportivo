@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "roland-garros",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Chave principal",
+  "evento": "Torneio (1ª rodada à final)",
+  "local": "Stade Roland-Garros, Paris (França)",
+  "inicio": "2027-05-23",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "roland-garros",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Final feminina",
+  "evento": "Final de simples",
+  "local": "Stade Roland-Garros, Paris (França)",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "roland-garros",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Final masculina",
+  "evento": "Final de simples",
+  "local": "Stade Roland-Garros, Paris (França)",
+  "inicio": "2027-06-06",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

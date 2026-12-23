@@ -1,0 +1,38 @@
+[
+ {
+  "competicao": "x-games",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "X Games Aspen",
+  "evento": "Etapa 1",
+  "local": "Buttermilk, Aspen (EUA)",
+  "inicio": "2027-01-29",
+  "fim": "2027-02-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "x-games",
+  "etapa": 2,
+  "tipo": "evento",
+  "sessao": "X Games Calgary",
+  "evento": "Etapa 2",
+  "local": "WinSport, Calgary (Canadá)",
+  "inicio": "2027-02-19",
+  "fim": "2027-02-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "x-games",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "X Games Ruka",
+  "evento": "Final da temporada",
+  "local": "Ruka (Finlândia)",
+  "inicio": "2027-04-09",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

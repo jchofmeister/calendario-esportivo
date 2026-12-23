@@ -1,0 +1,110 @@
+[
+ {
+  "competicao": "wec",
+  "etapa": 1,
+  "evento": "Qatar 1812 km",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-03-27",
+  "fim": "2027-03-28",
+  "dia_inteiro": true,
+  "local": "Lusail (Catar)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 2,
+  "evento": "6 Horas de Ímola",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-04-11",
+  "fim": "2027-04-12",
+  "dia_inteiro": true,
+  "local": "Ímola (Itália)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 3,
+  "evento": "6 Horas de Silverstone",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-04-25",
+  "fim": "2027-04-26",
+  "dia_inteiro": true,
+  "local": "Silverstone (Reino Unido)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 4,
+  "evento": "6 Horas de Spa-Francorchamps",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "dia_inteiro": true,
+  "local": "Spa (Bélgica)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 5,
+  "evento": "95ª 24 Horas de Le Mans",
+  "sessao": "Corrida de 24 horas",
+  "tipo": "corrida",
+  "inicio": "2027-06-12",
+  "fim": "2027-06-14",
+  "dia_inteiro": true,
+  "local": "Le Mans (França)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 6,
+  "evento": "6 Horas de São Paulo",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-07-11",
+  "fim": "2027-07-12",
+  "dia_inteiro": true,
+  "local": "Interlagos, São Paulo",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 7,
+  "evento": "Lone Star Le Mans",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-09-12",
+  "fim": "2027-09-13",
+  "dia_inteiro": true,
+  "local": "Austin (EUA)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 8,
+  "evento": "6 Horas de Fuji",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-09-26",
+  "fim": "2027-09-27",
+  "dia_inteiro": true,
+  "local": "Fuji (Japão)",
+  "horario_estimado": true
+ },
+ {
+  "competicao": "wec",
+  "etapa": 9,
+  "evento": "8 Horas do Bahrein – final",
+  "sessao": "Corrida",
+  "tipo": "corrida",
+  "inicio": "2027-11-06",
+  "fim": "2027-11-07",
+  "dia_inteiro": true,
+  "local": "Sakhir (Bahrein)",
+  "horario_estimado": true
+ }
+]

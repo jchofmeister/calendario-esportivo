@@ -1,0 +1,44 @@
+[
+ {
+  "competicao": "copa-feminina",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Copa do Mundo Feminina",
+  "evento": "Torneio (64 jogos em 8 sedes)",
+  "local": "Brasil",
+  "inicio": "2027-06-24",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "copa-feminina",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Brasil x Nova Zelândia",
+  "evento": "Abertura · Grupo A",
+  "local": "Maracanã, Rio de Janeiro",
+  "inicio": "2027-06-24",
+  "fim": "2027-06-25",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "times": [
+   "BRA",
+   "NZL"
+  ],
+  "obs": "Horário a confirmar."
+ },
+ {
+  "competicao": "copa-feminina",
+  "etapa": 3,
+  "tipo": "playoff",
+  "sessao": "Final",
+  "evento": "Final da Copa do Mundo Feminina",
+  "local": "Maracanã, Rio de Janeiro",
+  "inicio": "2027-07-25",
+  "fim": "2027-07-26",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Horário a confirmar."
+ }
+]

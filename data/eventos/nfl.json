@@ -1,0 +1,1004 @@
+[
+ {
+  "competicao": "nfl",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Patriots @ Chiefs",
+  "evento": "Temporada regular · Semana 15",
+  "local": "Kansas City Chiefs (casa)",
+  "inicio": "2026-12-22T01:15:00Z",
+  "fim": "2026-12-22T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NE",
+   "KC"
+  ],
+  "uid": "nfl-20261222-ne-kc",
+  "obs": "TV nos EUA: ESPN/ABC"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Texans @ Eagles",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Philadelphia Eagles (casa)",
+  "inicio": "2026-12-25T01:15:00Z",
+  "fim": "2026-12-25T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "HOU",
+   "PHI"
+  ],
+  "uid": "nfl-20261225-hou-phi",
+  "obs": "TV nos EUA: Prime Video"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Packers @ Bears",
+  "evento": "Temporada regular · Semana 16 · Natal",
+  "local": "Chicago Bears (casa)",
+  "inicio": "2026-12-25T18:00:00Z",
+  "fim": "2026-12-25T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "GB",
+   "CHI"
+  ],
+  "uid": "nfl-20261225-gb-chi",
+  "obs": "TV nos EUA: Netflix"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Bills @ Broncos",
+  "evento": "Temporada regular · Semana 16 · Natal",
+  "local": "Denver Broncos (casa)",
+  "inicio": "2026-12-25T21:30:00Z",
+  "fim": "2026-12-26T01:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BUF",
+   "DEN"
+  ],
+  "uid": "nfl-20261225-buf-den",
+  "obs": "TV nos EUA: Netflix"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Rams @ Seahawks",
+  "evento": "Temporada regular · Semana 16 · Natal",
+  "local": "Seattle Seahawks (casa)",
+  "inicio": "2026-12-26T01:15:00Z",
+  "fim": "2026-12-26T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LAR",
+   "SEA"
+  ],
+  "uid": "nfl-20261226-lar-sea",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Bengals @ Colts",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Indianapolis Colts (casa)",
+  "inicio": "2026-12-26T21:30:00Z",
+  "fim": "2026-12-27T01:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CIN",
+   "IND"
+  ],
+  "uid": "nfl-20261226-cin-ind",
+  "obs": "TV nos EUA: NFL Network"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Commanders @ Vikings",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Minnesota Vikings (casa)",
+  "inicio": "2026-12-27T01:00:00Z",
+  "fim": "2026-12-27T04:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "WSH",
+   "MIN"
+  ],
+  "uid": "nfl-20261227-wsh-min",
+  "obs": "TV nos EUA: NFL Network"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Buccaneers @ Falcons",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Atlanta Falcons (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "TB",
+   "ATL"
+  ],
+  "uid": "nfl-20261227-tb-atl",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Chargers @ Dolphins",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Miami Dolphins (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LAC",
+   "MIA"
+  ],
+  "uid": "nfl-20261227-lac-mia",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Cardinals @ Saints",
+  "evento": "Temporada regular · Semana 16",
+  "local": "New Orleans Saints (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ARI",
+   "NO"
+  ],
+  "uid": "nfl-20261227-ari-no",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Patriots @ Jets",
+  "evento": "Temporada regular · Semana 16",
+  "local": "New York Jets (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NE",
+   "NYJ"
+  ],
+  "uid": "nfl-20261227-ne-nyj",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Panthers @ Steelers",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Pittsburgh Steelers (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CAR",
+   "PIT"
+  ],
+  "uid": "nfl-20261227-car-pit",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Browns @ Ravens",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Baltimore Ravens (casa)",
+  "inicio": "2026-12-27T18:00:00Z",
+  "fim": "2026-12-27T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CLE",
+   "BAL"
+  ],
+  "uid": "nfl-20261227-cle-bal",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Titans @ Raiders",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Las Vegas Raiders (casa)",
+  "inicio": "2026-12-27T21:05:00Z",
+  "fim": "2026-12-28T00:35:00Z",
+  "horario_estimado": false,
+  "times": [
+   "TEN",
+   "LV"
+  ],
+  "uid": "nfl-20261227-ten-lv",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "49ers @ Chiefs",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Kansas City Chiefs (casa)",
+  "inicio": "2026-12-27T21:25:00Z",
+  "fim": "2026-12-28T00:55:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SF",
+   "KC"
+  ],
+  "uid": "nfl-20261227-sf-kc",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Jaguars @ Cowboys",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Dallas Cowboys (casa)",
+  "inicio": "2026-12-28T01:20:00Z",
+  "fim": "2026-12-28T04:50:00Z",
+  "horario_estimado": false,
+  "times": [
+   "JAX",
+   "DAL"
+  ],
+  "uid": "nfl-20261228-jax-dal",
+  "obs": "TV nos EUA: NBC"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Giants @ Lions",
+  "evento": "Temporada regular · Semana 16",
+  "local": "Detroit Lions (casa)",
+  "inicio": "2026-12-29T01:15:00Z",
+  "fim": "2026-12-29T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NYG",
+   "DET"
+  ],
+  "uid": "nfl-20261229-nyg-det",
+  "obs": "TV nos EUA: ESPN"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Ravens @ Bengals",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Cincinnati Bengals (casa)",
+  "inicio": "2027-01-01T01:15:00Z",
+  "fim": "2027-01-01T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BAL",
+   "CIN"
+  ],
+  "uid": "nfl-20261231-bal-cin",
+  "obs": "TV nos EUA: Prime Video"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Saints @ Falcons",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Atlanta Falcons (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NO",
+   "ATL"
+  ],
+  "uid": "nfl-20270103-no-atl",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Colts @ Browns",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Cleveland Browns (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "IND",
+   "CLE"
+  ],
+  "uid": "nfl-20270103-ind-cle",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Giants @ Cowboys",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Dallas Cowboys (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NYG",
+   "DAL"
+  ],
+  "uid": "nfl-20270103-nyg-dal",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Steelers @ Titans",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Tennessee Titans (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PIT",
+   "TEN"
+  ],
+  "uid": "nfl-20270103-pit-ten",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Bills @ Dolphins",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Miami Dolphins (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BUF",
+   "MIA"
+  ],
+  "uid": "nfl-20270103-buf-mia",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Vikings @ Jets",
+  "evento": "Temporada regular · Semana 17",
+  "local": "New York Jets (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "MIN",
+   "NYJ"
+  ],
+  "uid": "nfl-20270103-min-nyj",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Seahawks @ Panthers",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Carolina Panthers (casa)",
+  "inicio": "2027-01-03T18:00:00Z",
+  "fim": "2027-01-03T21:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SEA",
+   "CAR"
+  ],
+  "uid": "nfl-20270103-sea-car",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Raiders @ Cardinals",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Arizona Cardinals (casa)",
+  "inicio": "2027-01-03T21:05:00Z",
+  "fim": "2027-01-04T00:35:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LV",
+   "ARI"
+  ],
+  "uid": "nfl-20270103-lv-ari",
+  "obs": "TV nos EUA: CBS"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Lions @ Bears",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Chicago Bears (casa)",
+  "inicio": "2027-01-03T21:25:00Z",
+  "fim": "2027-01-04T00:55:00Z",
+  "horario_estimado": false,
+  "times": [
+   "DET",
+   "CHI"
+  ],
+  "uid": "nfl-20270103-det-chi",
+  "obs": "TV nos EUA: FOX"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Eagles @ 49ers",
+  "evento": "Temporada regular · Semana 17",
+  "local": "San Francisco 49ers (casa)",
+  "inicio": "2027-01-04T01:20:00Z",
+  "fim": "2027-01-04T04:50:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PHI",
+   "SF"
+  ],
+  "uid": "nfl-20270103-phi-sf",
+  "obs": "TV nos EUA: NBC"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Texans @ Packers",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Green Bay Packers (casa)",
+  "inicio": "2027-01-05T01:15:00Z",
+  "fim": "2027-01-05T04:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "HOU",
+   "GB"
+  ],
+  "uid": "nfl-20270104-hou-gb",
+  "obs": "TV nos EUA: ESPN"
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Broncos @ Patriots",
+  "evento": "Temporada regular · Semana 17",
+  "local": "New England Patriots (casa)",
+  "horario_estimado": true,
+  "times": [
+   "DEN",
+   "NE"
+  ],
+  "inicio": "2027-01-02",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "obs": "Jogo flexível: sábado 02/01 ou domingo 03/01, horário a definir pela NFL."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Chiefs @ Chargers",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Los Angeles Chargers (casa)",
+  "horario_estimado": true,
+  "times": [
+   "KC",
+   "LAC"
+  ],
+  "inicio": "2027-01-02",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "obs": "Jogo flexível: sábado 02/01 ou domingo 03/01, horário a definir pela NFL."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Rams @ Buccaneers",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Tampa Bay Buccaneers (casa)",
+  "horario_estimado": true,
+  "times": [
+   "LAR",
+   "TB"
+  ],
+  "inicio": "2027-01-02",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "obs": "Jogo flexível: sábado 02/01 ou domingo 03/01, horário a definir pela NFL."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Commanders @ Jaguars",
+  "evento": "Temporada regular · Semana 17",
+  "local": "Jacksonville Jaguars (casa)",
+  "horario_estimado": true,
+  "times": [
+   "WSH",
+   "JAX"
+  ],
+  "inicio": "2027-01-02",
+  "fim": "2027-01-04",
+  "dia_inteiro": true,
+  "obs": "Jogo flexível: sábado 02/01 ou domingo 03/01, horário a definir pela NFL."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Jets @ Bills",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Buffalo Bills (casa)",
+  "horario_estimado": true,
+  "times": [
+   "NYJ",
+   "BUF"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Browns @ Bengals",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Cincinnati Bengals (casa)",
+  "horario_estimado": true,
+  "times": [
+   "CLE",
+   "CIN"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Chargers @ Broncos",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Denver Broncos (casa)",
+  "horario_estimado": true,
+  "times": [
+   "LAC",
+   "DEN"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Lions @ Packers",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Green Bay Packers (casa)",
+  "horario_estimado": true,
+  "times": [
+   "DET",
+   "GB"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Jaguars @ Colts",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Indianapolis Colts (casa)",
+  "horario_estimado": true,
+  "times": [
+   "JAX",
+   "IND"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Raiders @ Chiefs",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Kansas City Chiefs (casa)",
+  "horario_estimado": true,
+  "times": [
+   "LV",
+   "KC"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Seahawks @ Rams",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Los Angeles Rams (casa)",
+  "horario_estimado": true,
+  "times": [
+   "SEA",
+   "LAR"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Bears @ Vikings",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Minnesota Vikings (casa)",
+  "horario_estimado": true,
+  "times": [
+   "CHI",
+   "MIN"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 42,
+  "tipo": "jogo",
+  "sessao": "Dolphins @ Patriots",
+  "evento": "Temporada regular · Semana 18",
+  "local": "New England Patriots (casa)",
+  "horario_estimado": true,
+  "times": [
+   "MIA",
+   "NE"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 43,
+  "tipo": "jogo",
+  "sessao": "Buccaneers @ Saints",
+  "evento": "Temporada regular · Semana 18",
+  "local": "New Orleans Saints (casa)",
+  "horario_estimado": true,
+  "times": [
+   "TB",
+   "NO"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 44,
+  "tipo": "jogo",
+  "sessao": "Eagles @ Giants",
+  "evento": "Temporada regular · Semana 18",
+  "local": "New York Giants (casa)",
+  "horario_estimado": true,
+  "times": [
+   "PHI",
+   "NYG"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 45,
+  "tipo": "jogo",
+  "sessao": "49ers @ Cardinals",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Arizona Cardinals (casa)",
+  "horario_estimado": true,
+  "times": [
+   "SF",
+   "ARI"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 46,
+  "tipo": "jogo",
+  "sessao": "Cowboys @ Commanders",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Washington Commanders (casa)",
+  "horario_estimado": true,
+  "times": [
+   "DAL",
+   "WSH"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 47,
+  "tipo": "jogo",
+  "sessao": "Falcons @ Panthers",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Carolina Panthers (casa)",
+  "horario_estimado": true,
+  "times": [
+   "ATL",
+   "CAR"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 48,
+  "tipo": "jogo",
+  "sessao": "Steelers @ Ravens",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Baltimore Ravens (casa)",
+  "horario_estimado": true,
+  "times": [
+   "PIT",
+   "BAL"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 49,
+  "tipo": "jogo",
+  "sessao": "Titans @ Texans",
+  "evento": "Temporada regular · Semana 18",
+  "local": "Houston Texans (casa)",
+  "horario_estimado": true,
+  "times": [
+   "TEN",
+   "HOU"
+  ],
+  "inicio": "2027-01-09",
+  "fim": "2027-01-11",
+  "dia_inteiro": true,
+  "obs": "A NFL define dia (sábado 09 ou domingo 10/01) e horário após a semana 17."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 50,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 1",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-16T21:30:00Z",
+  "fim": "2027-01-17T01:00:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 51,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 2",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-17T01:00:00Z",
+  "fim": "2027-01-17T04:30:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 52,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 3",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-17T18:00:00Z",
+  "fim": "2027-01-17T21:30:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 53,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 4",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-17T21:30:00Z",
+  "fim": "2027-01-18T01:00:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 54,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 5",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-18T01:15:00Z",
+  "fim": "2027-01-18T04:45:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 55,
+  "tipo": "playoff",
+  "sessao": "Wild Card Jogo 6",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-19T01:15:00Z",
+  "fim": "2027-01-19T04:45:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 56,
+  "tipo": "playoff",
+  "sessao": "Divisional Jogo 1",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-23T21:30:00Z",
+  "fim": "2027-01-24T01:00:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 57,
+  "tipo": "playoff",
+  "sessao": "Divisional Jogo 2",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-24T01:15:00Z",
+  "fim": "2027-01-24T04:45:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 58,
+  "tipo": "playoff",
+  "sessao": "Divisional Jogo 3",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-24T20:00:00Z",
+  "fim": "2027-01-24T23:30:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 59,
+  "tipo": "playoff",
+  "sessao": "Divisional Jogo 4",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-24T23:30:00Z",
+  "fim": "2027-01-25T03:00:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 60,
+  "tipo": "playoff",
+  "sessao": "Final da NFC",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-31T20:00:00Z",
+  "fim": "2027-01-31T23:30:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 61,
+  "tipo": "playoff",
+  "sessao": "Final da AFC",
+  "evento": "Playoffs · confronto a definir",
+  "local": "Casa do time de melhor campanha",
+  "horario_estimado": true,
+  "times": [],
+  "inicio": "2027-01-31T23:30:00Z",
+  "fim": "2027-02-01T03:00:00Z",
+  "obs": "Janela habitual; a NFL confirma confronto e horário após a rodada anterior."
+ },
+ {
+  "competicao": "nfl",
+  "etapa": 62,
+  "tipo": "playoff",
+  "sessao": "Super Bowl LXI",
+  "evento": "Campeão da AFC x campeão da NFC",
+  "local": "SoFi Stadium, Inglewood (EUA)",
+  "horario_estimado": false,
+  "times": [],
+  "inicio": "2027-02-14T23:30:00Z",
+  "fim": "2027-02-15T03:30:00Z",
+  "obs": "TV nos EUA: ESPN/ABC."
+ }
+]

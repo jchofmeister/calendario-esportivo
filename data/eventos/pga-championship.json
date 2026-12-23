@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "pga-championship",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "Torneio",
+  "evento": "Rodadas 1 a 4",
+  "local": "PGA Frisco, Texas (EUA)",
+  "inicio": "2027-05-20",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "pga-championship",
+  "etapa": 2,
+  "tipo": "playoff",
+  "sessao": "Rodada final",
+  "evento": "Domingo",
+  "local": "PGA Frisco, Texas (EUA)",
+  "inicio": "2027-05-23",
+  "fim": "2027-05-24",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

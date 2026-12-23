@@ -1,0 +1,686 @@
+[
+ {
+  "competicao": "champions",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "Bodø/Glimt x Atlético de Madrid",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T17:45:00Z",
+  "fim": "2027-01-19T19:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BOD-GLIMT",
+   "ATLETICO-DE-MADRID"
+  ],
+  "uid": "ucl-2027-r7-bod-glimt-atletico-de-madrid"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Galatasaray x Feyenoord",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T17:45:00Z",
+  "fim": "2027-01-19T19:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "GALATASARAY",
+   "FEYENOORD"
+  ],
+  "uid": "ucl-2027-r7-galatasaray-feyenoord"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "AEK Atenas x Roma",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "AEK-ATENAS",
+   "ROMA"
+  ],
+  "uid": "ucl-2027-r7-aek-atenas-roma"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Aston Villa x Borussia Dortmund",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ASTON-VILLA",
+   "BORUSSIA-DORTMUND"
+  ],
+  "uid": "ucl-2027-r7-aston-villa-borussia-dortmund"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Inter de Milão x Liverpool",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "INTER-DE-MILAO",
+   "LIVERPOOL"
+  ],
+  "uid": "ucl-2027-r7-inter-de-milao-liverpool"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Porto x Slavia Praga",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PORTO",
+   "SLAVIA-PRAGA"
+  ],
+  "uid": "ucl-2027-r7-porto-slavia-praga"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Lille x Slovan Bratislava",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LILLE",
+   "SLOVAN-BRATISLAVA"
+  ],
+  "uid": "ucl-2027-r7-lille-slovan-bratislava"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Real Madrid x LASK",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "REAL-MADRID",
+   "LASK"
+  ],
+  "uid": "ucl-2027-r7-real-madrid-lask"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Stuttgart x Club Brugge",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-19T20:00:00Z",
+  "fim": "2027-01-19T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "STUTTGART",
+   "CLUB-BRUGGE"
+  ],
+  "uid": "ucl-2027-r7-stuttgart-club-brugge"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Fenerbahçe x Villarreal",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T17:45:00Z",
+  "fim": "2027-01-20T19:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "FENERBAHCE",
+   "VILLARREAL"
+  ],
+  "uid": "ucl-2027-r7-fenerbahce-villarreal"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Sabah x Napoli",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T17:45:00Z",
+  "fim": "2027-01-20T19:45:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SABAH",
+   "NAPOLI"
+  ],
+  "uid": "ucl-2027-r7-sabah-napoli"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Como x Paris Saint-Germain",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "COMO",
+   "PARIS-SAINT-GERMAIN"
+  ],
+  "uid": "ucl-2027-r7-como-paris-saint-germain"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Manchester United x Bayern de Munique",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "MANCHESTER-UNITED",
+   "BAYERN-DE-MUNIQUE"
+  ],
+  "uid": "ucl-2027-r7-manchester-united-bayern-de-munique"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "RB Leipzig x Shakhtar Donetsk",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "RB-LEIPZIG",
+   "SHAKHTAR-DONETSK"
+  ],
+  "uid": "ucl-2027-r7-rb-leipzig-shakhtar-donetsk"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Lens x Manchester City",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LENS",
+   "MANCHESTER-CITY"
+  ],
+  "uid": "ucl-2027-r7-lens-manchester-city"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Real Betis x Arsenal",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "REAL-BETIS",
+   "ARSENAL"
+  ],
+  "uid": "ucl-2027-r7-real-betis-arsenal"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Sporting x Barcelona",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SPORTING",
+   "BARCELONA"
+  ],
+  "uid": "ucl-2027-r7-sporting-barcelona"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Viking x PSV",
+  "evento": "Fase de liga · Rodada 7",
+  "local": "",
+  "inicio": "2027-01-20T20:00:00Z",
+  "fim": "2027-01-20T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "VIKING",
+   "PSV"
+  ],
+  "uid": "ucl-2027-r7-viking-psv"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Arsenal x Sabah",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ARSENAL",
+   "SABAH"
+  ],
+  "uid": "ucl-2027-r8-arsenal-sabah"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Roma x Lille",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ROMA",
+   "LILLE"
+  ],
+  "uid": "ucl-2027-r8-roma-lille"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Atlético de Madrid x Fenerbahçe",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ATLETICO-DE-MADRID",
+   "FENERBAHCE"
+  ],
+  "uid": "ucl-2027-r8-atletico-de-madrid-fenerbahce"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Borussia Dortmund x AEK Atenas",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BORUSSIA-DORTMUND",
+   "AEK-ATENAS"
+  ],
+  "uid": "ucl-2027-r8-borussia-dortmund-aek-atenas"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Club Brugge x Bodø/Glimt",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CLUB-BRUGGE",
+   "BOD-GLIMT"
+  ],
+  "uid": "ucl-2027-r8-club-brugge-bod-glimt"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Bayern de Munique x Real Betis",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BAYERN-DE-MUNIQUE",
+   "REAL-BETIS"
+  ],
+  "uid": "ucl-2027-r8-bayern-de-munique-real-betis"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Barcelona x Como",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BARCELONA",
+   "COMO"
+  ],
+  "uid": "ucl-2027-r8-barcelona-como"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Shakhtar Donetsk x Real Madrid",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SHAKHTAR-DONETSK",
+   "REAL-MADRID"
+  ],
+  "uid": "ucl-2027-r8-shakhtar-donetsk-real-madrid"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Feyenoord x RB Leipzig",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "FEYENOORD",
+   "RB-LEIPZIG"
+  ],
+  "uid": "ucl-2027-r8-feyenoord-rb-leipzig"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "LASK x Porto",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LASK",
+   "PORTO"
+  ],
+  "uid": "ucl-2027-r8-lask-porto"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Liverpool x Lens",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LIVERPOOL",
+   "LENS"
+  ],
+  "uid": "ucl-2027-r8-liverpool-lens"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Manchester City x Sporting",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "MANCHESTER-CITY",
+   "SPORTING"
+  ],
+  "uid": "ucl-2027-r8-manchester-city-sporting"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Paris Saint-Germain x Galatasaray",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PARIS-SAINT-GERMAIN",
+   "GALATASARAY"
+  ],
+  "uid": "ucl-2027-r8-paris-saint-germain-galatasaray"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "PSV x Stuttgart",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PSV",
+   "STUTTGART"
+  ],
+  "uid": "ucl-2027-r8-psv-stuttgart"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Slavia Praga x Aston Villa",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SLAVIA-PRAGA",
+   "ASTON-VILLA"
+  ],
+  "uid": "ucl-2027-r8-slavia-praga-aston-villa"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Napoli x Viking",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NAPOLI",
+   "VIKING"
+  ],
+  "uid": "ucl-2027-r8-napoli-viking"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Villarreal x Manchester United",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "VILLARREAL",
+   "MANCHESTER-UNITED"
+  ],
+  "uid": "ucl-2027-r8-villarreal-manchester-united"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Slovan Bratislava x Inter de Milão",
+  "evento": "Fase de liga · Rodada 8 (18 jogos simultâneos)",
+  "local": "",
+  "inicio": "2027-01-27T20:00:00Z",
+  "fim": "2027-01-27T22:00:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SLOVAN-BRATISLAVA",
+   "INTER-DE-MILAO"
+  ],
+  "uid": "ucl-2027-r8-slovan-bratislava-inter-de-milao"
+ },
+ {
+  "competicao": "champions",
+  "etapa": 37,
+  "tipo": "playoff",
+  "sessao": "Playoffs – ida",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-02-16",
+  "fim": "2027-02-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 38,
+  "tipo": "playoff",
+  "sessao": "Playoffs – volta",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-02-23",
+  "fim": "2027-02-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 39,
+  "tipo": "playoff",
+  "sessao": "Oitavas – ida",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-03-09",
+  "fim": "2027-03-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 40,
+  "tipo": "playoff",
+  "sessao": "Oitavas – volta",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-03-16",
+  "fim": "2027-03-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 41,
+  "tipo": "playoff",
+  "sessao": "Quartas – ida",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-04-06",
+  "fim": "2027-04-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 42,
+  "tipo": "playoff",
+  "sessao": "Quartas – volta",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-04-13",
+  "fim": "2027-04-15",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 43,
+  "tipo": "playoff",
+  "sessao": "Semifinal – ida",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-04-27",
+  "fim": "2027-04-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 44,
+  "tipo": "playoff",
+  "sessao": "Semifinal – volta",
+  "evento": "Mata-mata",
+  "local": "",
+  "inicio": "2027-05-04",
+  "fim": "2027-05-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "champions",
+  "etapa": 45,
+  "tipo": "playoff",
+  "sessao": "Final",
+  "evento": "Final",
+  "local": "Estádio Metropolitano, Madri (Espanha)",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

@@ -1,0 +1,416 @@
+[
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 1,
+  "tipo": "jogo",
+  "sessao": "União-TO x Sport Sinop-MT",
+  "evento": "1ª fase · Jogo 1 (jogo único)",
+  "local": "Mirandão, Araguaína-TO",
+  "inicio": "2027-01-05T22:30:00Z",
+  "fim": "2027-01-06T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "UNIAO-TO",
+   "SPORT-SINOP-MT"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-uniao-to-sport-sinop-mt"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 2,
+  "tipo": "jogo",
+  "sessao": "Capitão Poço-PA x Atlético-PI",
+  "evento": "1ª fase · Jogo 2 (jogo único)",
+  "local": "Modelão, Castanhal-PA",
+  "inicio": "2027-01-05T22:30:00Z",
+  "fim": "2027-01-06T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CAPITAO-POCO-PA",
+   "ATLETICO-PI"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-capitao-poco-pa-atletico-pi"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 3,
+  "tipo": "jogo",
+  "sessao": "Madureira-RJ x Serra-ES",
+  "evento": "1ª fase · Jogo 3 (jogo único)",
+  "local": "Aniceto Moscoso, Rio de Janeiro-RJ",
+  "inicio": "2027-01-05T22:30:00Z",
+  "fim": "2027-01-06T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "MADUREIRA-RJ",
+   "SERRA-ES"
+  ],
+  "tv": [
+   "SporTV",
+   "Premiere"
+  ],
+  "uid": "cdb-2027-f1-madureira-rj-serra-es",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Marcílio Dias-SC x Primavera-SP",
+  "evento": "1ª fase · Jogo 4 (jogo único)",
+  "local": "Hercílio Luz, Itajaí-SC",
+  "inicio": "2027-01-05T22:30:00Z",
+  "fim": "2027-01-06T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "MARCILIO-DIAS-SC",
+   "PRIMAVERA-SP"
+  ],
+  "tv": [
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-marcilio-dias-sc-primavera-sp",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Capivariano-SP x Bataguassu-MS",
+  "evento": "1ª fase · Jogo 5 (jogo único)",
+  "local": "Carlos Colnaghi, Capivari-SP",
+  "inicio": "2027-01-06T00:30:00Z",
+  "fim": "2027-01-06T02:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CAPIVARIANO-SP",
+   "BATAGUASSU-MS"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-capivariano-sp-bataguassu-ms",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Vitória-ES x Porto-BA",
+  "evento": "1ª fase · Jogo 6 (jogo único)",
+  "local": "Salvador Costa, Vitória-ES",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "VITORIA-ES",
+   "PORTO-BA"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-vitoria-es-porto-ba",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Rondoniense-RO x Rio Branco-AC",
+  "evento": "1ª fase · Jogo 7 (jogo único)",
+  "local": "Cassolão, Rolim de Moura-RO",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "RONDONIENSE-RO",
+   "RIO-BRANCO-AC"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-rondoniense-ro-rio-branco-ac",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Castanhal-PA x São José-AP",
+  "evento": "1ª fase · Jogo 8 (jogo único)",
+  "local": "Modelão, Castanhal-PA",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CASTANHAL-PA",
+   "SAO-JOSE-AP"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-castanhal-pa-sao-jose-ap"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Icasa-CE x Decisão-PE",
+  "evento": "1ª fase · Jogo 9 (jogo único)",
+  "local": "Mauro Sampaio, Juazeiro do Norte-CE",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "ICASA-CE",
+   "DECISAO-PE"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-icasa-ce-decisao-pe"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "CSE-AL x Potiguar-RN",
+  "evento": "1ª fase · Jogo 10 (jogo único)",
+  "local": "Juca Sampaio, Palmeira dos Índios-AL",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CSE-AL",
+   "POTIGUAR-RN"
+  ],
+  "tv": [
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-cse-al-potiguar-rn",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Agro-GO x Baré-RR",
+  "evento": "1ª fase · Jogo 11 (jogo único)",
+  "local": "Luiz Benedito, Ouvidor-GO",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "AGRO-GO",
+   "BARE-RR"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-agro-go-bare-rr",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Paraná-PR x Novo Hamburgo-RS",
+  "evento": "1ª fase · Jogo 12 (jogo único)",
+  "local": "Vila Capanema, Curitiba-PR",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "PARANA-PR",
+   "NOVO-HAMBURGO-RS"
+  ],
+  "tv": [
+   "SporTV",
+   "Premiere",
+   "GeTV (YouTube)"
+  ],
+  "uid": "cdb-2027-f1-parana-pr-novo-hamburgo-rs"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Jequié-BA x North-MG",
+  "evento": "1ª fase · Jogo 13 (jogo único)",
+  "local": "Waldomiro Borges, Jequié-BA",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "JEQUIE-BA",
+   "NORTH-MG"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-jequie-ba-north-mg",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Naviraiense-MS x São Joseense-PR",
+  "evento": "1ª fase · Jogo 14 (jogo único)",
+  "local": "Virotão, Naviraí-MS",
+  "inicio": "2027-01-06T22:30:00Z",
+  "fim": "2027-01-07T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "NAVIRAIENSE-MS",
+   "SAO-JOSEENSE-PR"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-naviraiense-ms-sao-joseense-pr"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Bangu-RJ x União São João-SP",
+  "evento": "1ª fase · Jogo 15 (jogo único)",
+  "local": "Moça Bonita, Rio de Janeiro-RJ",
+  "inicio": "2027-01-07T00:30:00Z",
+  "fim": "2027-01-07T02:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "BANGU-RJ",
+   "UNIAO-SAO-JOAO-SP"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-bangu-rj-uniao-sao-joao-sp"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Cametá-PA x Oratório-AP",
+  "evento": "1ª fase · Jogo 16 (jogo único)",
+  "local": "Parque do Bacurau, Cametá-PA",
+  "inicio": "2027-01-07T22:30:00Z",
+  "fim": "2027-01-08T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "CAMETA-PA",
+   "ORATORIO-AP"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-cameta-pa-oratorio-ap",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Sobradinho-DF x Anapolina-GO",
+  "evento": "1ª fase · Jogo 17 (jogo único)",
+  "local": "Augustinho Lima, Sobradinho-DF",
+  "inicio": "2027-01-07T22:30:00Z",
+  "fim": "2027-01-08T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "SOBRADINHO-DF",
+   "ANAPOLINA-GO"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-sobradinho-df-anapolina-go",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "URT-MG x Boavista-RJ",
+  "evento": "1ª fase · Jogo 18 (jogo único)",
+  "local": "Arena DB, Patos de Minas-MG",
+  "inicio": "2027-01-07T22:30:00Z",
+  "fim": "2027-01-08T00:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "URT-MG",
+   "BOAVISTA-RJ"
+  ],
+  "tv": [
+   "SporTV",
+   "Premiere"
+  ],
+  "uid": "cdb-2027-f1-urt-mg-boavista-rj"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Ji-Paraná-RO x Galvez-AC",
+  "evento": "1ª fase · Jogo 19 (jogo único)",
+  "local": "Biancão, Ji-Paraná-RO",
+  "inicio": "2027-01-08T00:30:00Z",
+  "fim": "2027-01-08T02:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "JI-PARANA-RO",
+   "GALVEZ-AC"
+  ],
+  "tv": [
+   "CBFTV"
+  ],
+  "uid": "cdb-2027-f1-ji-parana-ro-galvez-ac"
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Luverdense-MT x Gurupi-TO",
+  "evento": "1ª fase · Jogo 20 (jogo único)",
+  "local": "Passo das Emas, Lucas do Rio Verde-MT",
+  "inicio": "2027-01-08T00:30:00Z",
+  "fim": "2027-01-08T02:30:00Z",
+  "horario_estimado": false,
+  "times": [
+   "LUVERDENSE-MT",
+   "GURUPI-TO"
+  ],
+  "tv": [
+   "ESPN",
+   "Disney+"
+  ],
+  "uid": "cdb-2027-f1-luverdense-mt-gurupi-to",
+  "obs": "Local sujeito a alteração."
+ },
+ {
+  "competicao": "copa-do-brasil",
+  "etapa": 21,
+  "tipo": "playoff",
+  "sessao": "Final",
+  "evento": "Final em jogo único (local a definir)",
+  "local": "",
+  "inicio": "2027-12-05",
+  "fim": "2027-12-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]
