@@ -1,0 +1,812 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Atlanta Hawks
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261224-det-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T000000Z
+DTEND:20261224T023000Z
+SUMMARY:NBA Pistons @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261226-cha-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261226T203000Z
+DTEND:20261226T230000Z
+SUMMARY:NBA Hornets @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261228-atl-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261228T000000Z
+DTEND:20261228T023000Z
+SUMMARY:NBA Hawks @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261230-chi-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261230T000000Z
+DTEND:20261230T023000Z
+SUMMARY:NBA Bulls @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261231-mil-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261231T200000Z
+DTEND:20261231T223000Z
+SUMMARY:NBA Bucks @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270103-dal-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270103T003000Z
+DTEND:20270103T030000Z
+SUMMARY:NBA Mavericks @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270105-atl-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T000000Z
+DTEND:20270105T023000Z
+SUMMARY:NBA Hawks @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270106-atl-cha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T000000Z
+DTEND:20270106T023000Z
+SUMMARY:NBA Hawks @ Hornets – Temporada regular
+LOCATION:Charlotte (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270108-ind-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+SUMMARY:NBA Pacers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-sas-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T200000Z
+DTEND:20270110T223000Z
+SUMMARY:NBA Spurs @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270112-atl-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270112T000000Z
+DTEND:20270112T023000Z
+SUMMARY:NBA Hawks @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270114-cle-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270114T000000Z
+DTEND:20270114T023000Z
+SUMMARY:NBA Cavaliers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270116-gsw-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:NBA Warriors @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270118-phi-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270118T193000Z
+DTEND:20270118T220000Z
+SUMMARY:NBA 76ers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-por-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T000000Z
+DTEND:20270121T023000Z
+SUMMARY:NBA Trail Blazers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-nyk-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T000000Z
+DTEND:20270123T023000Z
+SUMMARY:NBA Knicks @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270124-atl-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270124T010000Z
+DTEND:20270124T033000Z
+SUMMARY:NBA Hawks @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270127-atl-det@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270127T000000Z
+DTEND:20270127T023000Z
+SUMMARY:NBA Hawks @ Pistons – Temporada regular
+LOCATION:Detroit (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270129-atl-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270129T000000Z
+DTEND:20270129T023000Z
+SUMMARY:NBA Hawks @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270131-atl-mil@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270131T010000Z
+DTEND:20270131T033000Z
+SUMMARY:NBA Hawks @ Bucks – Temporada regular
+LOCATION:Milwaukee (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270202-was-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270202T000000Z
+DTEND:20270202T023000Z
+SUMMARY:NBA Wizards @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270204-atl-ind@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270204T000000Z
+DTEND:20270204T023000Z
+SUMMARY:NBA Hawks @ Pacers – Temporada regular
+LOCATION:Indiana (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-bos-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:NBA Celtics @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270207-den-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270207T200000Z
+DTEND:20270207T223000Z
+SUMMARY:NBA Nuggets @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270209-mia-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270209T000000Z
+DTEND:20270209T023000Z
+SUMMARY:NBA Heat @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270211-nop-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:NBA Pelicans @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-phx-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T000000Z
+DTEND:20270213T023000Z
+SUMMARY:NBA Suns @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270214-sac-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270214T180000Z
+DTEND:20270214T203000Z
+SUMMARY:NBA Kings @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270217-tor-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270217T010000Z
+DTEND:20270217T033000Z
+SUMMARY:NBA Raptors @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270218-atl-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270218T003000Z
+DTEND:20270218T030000Z
+SUMMARY:NBA Hawks @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270226-atl-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270226T010000Z
+DTEND:20270226T033000Z
+SUMMARY:NBA Hawks @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-atl-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T003000Z
+DTEND:20270227T030000Z
+SUMMARY:NBA Hawks @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270228-atl-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270228T213000Z
+DTEND:20270301T000000Z
+SUMMARY:NBA Hawks @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270304-chi-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270304T000000Z
+DTEND:20270304T023000Z
+SUMMARY:NBA Bulls @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270305-mem-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270305T003000Z
+DTEND:20270305T030000Z
+SUMMARY:NBA Grizzlies @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270306-atl-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270306T223000Z
+DTEND:20270307T010000Z
+SUMMARY:NBA Hawks @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270309-atl-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270309T010000Z
+DTEND:20270309T033000Z
+SUMMARY:NBA Hawks @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270311-atl-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270311T023000Z
+DTEND:20270311T050000Z
+SUMMARY:NBA Hawks @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270312-bkn-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270312T010000Z
+DTEND:20270312T033000Z
+SUMMARY:NBA Nets @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270313-orl-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270313T200000Z
+DTEND:20270313T223000Z
+SUMMARY:NBA Magic @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270316-atl-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270316T013000Z
+DTEND:20270316T040000Z
+SUMMARY:NBA Hawks @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-atl-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T010000Z
+DTEND:20270318T033000Z
+SUMMARY:NBA Hawks @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270320-atl-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:NBA Hawks @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-atl-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T023000Z
+DTEND:20270321T050000Z
+SUMMARY:NBA Hawks @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270323-atl-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270323T020000Z
+DTEND:20270323T043000Z
+SUMMARY:NBA Hawks @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270325-atl-sac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:NBA Hawks @ Kings – Temporada regular
+LOCATION:Sacramento (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270327-uta-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270327T230000Z
+DTEND:20270328T013000Z
+SUMMARY:NBA Jazz @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270329-min-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270329T230000Z
+DTEND:20270330T013000Z
+SUMMARY:NBA Timberwolves @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-lac-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T230000Z
+DTEND:20270401T013000Z
+SUMMARY:NBA Clippers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270403-atl-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T003000Z
+DTEND:20270403T030000Z
+SUMMARY:NBA Hawks @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-atl-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T170000Z
+DTEND:20270404T193000Z
+SUMMARY:NBA Hawks @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270407-nyk-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270407T000000Z
+DTEND:20270407T023000Z
+SUMMARY:NBA Knicks @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270409-bos-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:NBA Celtics @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270411-atl-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:NBA Hawks @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

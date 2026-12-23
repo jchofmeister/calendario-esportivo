@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ligue 1 2027 – Le Havre
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ligue-1-2027-paris-fc-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ligue 1 Paris FC x Le Havre – Rodada 15
+LOCATION:França
+DESCRIPTION:Rodada 15 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-nice-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Ligue 1 Nice x Le Havre – Rodada 16
+LOCATION:França
+DESCRIPTION:Rodada 16 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-rennes@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Ligue 1 Le Havre x Rennes – Rodada 17
+LOCATION:França
+DESCRIPTION:Rodada 17 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-angers-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ligue 1 Angers x Le Havre – Rodada 18
+LOCATION:França
+DESCRIPTION:Rodada 18 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-toulouse@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ligue 1 Le Havre x Toulouse – Rodada 19
+LOCATION:França
+DESCRIPTION:Rodada 19 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lorient-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Ligue 1 Lorient x Le Havre – Rodada 20
+LOCATION:França
+DESCRIPTION:Rodada 20 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-lyon@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Ligue 1 Le Havre x Lyon – Rodada 21
+LOCATION:França
+DESCRIPTION:Rodada 21 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-strasbourg-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Ligue 1 Strasbourg x Le Havre – Rodada 22
+LOCATION:França
+DESCRIPTION:Rodada 22 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-nice@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Ligue 1 Le Havre x Nice – Rodada 23
+LOCATION:França
+DESCRIPTION:Rodada 23 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-lens@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ligue 1 Le Havre x Lens – Rodada 24
+LOCATION:França
+DESCRIPTION:Rodada 24 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-monaco-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Ligue 1 Monaco x Le Havre – Rodada 25
+LOCATION:França
+DESCRIPTION:Rodada 25 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-troyes@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Ligue 1 Le Havre x Troyes – Rodada 26
+LOCATION:França
+DESCRIPTION:Rodada 26 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-paris-saint-germain-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Ligue 1 Paris Saint-Germain x Le Havre – Rodada 27
+LOCATION:França
+DESCRIPTION:Rodada 27 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-olympique-de-marselha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Ligue 1 Le Havre x Olympique de Marselha – Rodada 28
+LOCATION:França
+DESCRIPTION:Rodada 28 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-mans-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Ligue 1 Le Mans x Le Havre – Rodada 29
+LOCATION:França
+DESCRIPTION:Rodada 29 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-paris-fc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ligue 1 Le Havre x Paris FC – Rodada 30
+LOCATION:França
+DESCRIPTION:Rodada 30 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-rennes-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Ligue 1 Rennes x Le Havre – Rodada 31
+LOCATION:França
+DESCRIPTION:Rodada 31 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-brest-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Ligue 1 Brest x Le Havre – Rodada 32
+LOCATION:França
+DESCRIPTION:Rodada 32 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-lille@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Ligue 1 Le Havre x Lille – Rodada 33
+LOCATION:França
+DESCRIPTION:Rodada 33 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-auxerre-le-havre@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Ligue 1 Auxerre x Le Havre – Rodada 34
+LOCATION:França
+DESCRIPTION:Rodada 34 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

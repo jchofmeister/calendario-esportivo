@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa do Brasil 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cdb-2027-f1-uniao-to-sport-sinop-mt@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T223000Z
+DTEND:20270106T003000Z
+SUMMARY:Copa do Brasil União-TO x Sport Sinop-MT – 1ª fase · Jogo 1 (j
+ ogo único)
+LOCATION:Mirandão\, Araguaína-TO
+DESCRIPTION:1ª fase · Jogo 1 (jogo único) – Copa do Brasil.\nHorário 
+ oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-capitao-poco-pa-atletico-pi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T223000Z
+DTEND:20270106T003000Z
+SUMMARY:Copa do Brasil Capitão Poço-PA x Atlético-PI – 1ª fase · Jog
+ o 2 (jogo único)
+LOCATION:Modelão\, Castanhal-PA
+DESCRIPTION:1ª fase · Jogo 2 (jogo único) – Copa do Brasil.\nHorário 
+ oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-madureira-rj-serra-es@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T223000Z
+DTEND:20270106T003000Z
+SUMMARY:Copa do Brasil Madureira-RJ x Serra-ES – 1ª fase · Jogo 3 (jogo
+  único)
+LOCATION:Aniceto Moscoso\, Rio de Janeiro-RJ
+DESCRIPTION:1ª fase · Jogo 3 (jogo único) – Copa do Brasil.\nLocal suj
+ eito a alteração.\nHorário oficial.\nOnde assistir: SporTV\; Premiere.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-marcilio-dias-sc-primavera-sp@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T223000Z
+DTEND:20270106T003000Z
+SUMMARY:Copa do Brasil Marcílio Dias-SC x Primavera-SP – 1ª fase · Jog
+ o 4 (jogo único)
+LOCATION:Hercílio Luz\, Itajaí-SC
+DESCRIPTION:1ª fase · Jogo 4 (jogo único) – Copa do Brasil.\nLocal suj
+ eito a alteração.\nHorário oficial.\nOnde assistir: Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-capivariano-sp-bataguassu-ms@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T003000Z
+DTEND:20270106T023000Z
+SUMMARY:Copa do Brasil Capivariano-SP x Bataguassu-MS – 1ª fase · Jogo 
+ 5 (jogo único)
+LOCATION:Carlos Colnaghi\, Capivari-SP
+DESCRIPTION:1ª fase · Jogo 5 (jogo único) – Copa do Brasil.\nLocal suj
+ eito a alteração.\nHorário oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-vitoria-es-porto-ba@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Vitória-ES x Porto-BA – 1ª fase · Jogo 6 (jogo 
+ único)
+LOCATION:Salvador Costa\, Vitória-ES
+DESCRIPTION:1ª fase · Jogo 6 (jogo único) – Copa do Brasil.\nLocal suj
+ eito a alteração.\nHorário oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-rondoniense-ro-rio-branco-ac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Rondoniense-RO x Rio Branco-AC – 1ª fase · Jogo 
+ 7 (jogo único)
+LOCATION:Cassolão\, Rolim de Moura-RO
+DESCRIPTION:1ª fase · Jogo 7 (jogo único) – Copa do Brasil.\nLocal suj
+ eito a alteração.\nHorário oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-castanhal-pa-sao-jose-ap@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Castanhal-PA x São José-AP – 1ª fase · Jogo 8 
+ (jogo único)
+LOCATION:Modelão\, Castanhal-PA
+DESCRIPTION:1ª fase · Jogo 8 (jogo único) – Copa do Brasil.\nHorário 
+ oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-icasa-ce-decisao-pe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Icasa-CE x Decisão-PE – 1ª fase · Jogo 9 (jogo 
+ único)
+LOCATION:Mauro Sampaio\, Juazeiro do Norte-CE
+DESCRIPTION:1ª fase · Jogo 9 (jogo único) – Copa do Brasil.\nHorário 
+ oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-cse-al-potiguar-rn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil CSE-AL x Potiguar-RN – 1ª fase · Jogo 10 (jogo 
+ único)
+LOCATION:Juca Sampaio\, Palmeira dos Índios-AL
+DESCRIPTION:1ª fase · Jogo 10 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-agro-go-bare-rr@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Agro-GO x Baré-RR – 1ª fase · Jogo 11 (jogo ún
+ ico)
+LOCATION:Luiz Benedito\, Ouvidor-GO
+DESCRIPTION:1ª fase · Jogo 11 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-parana-pr-novo-hamburgo-rs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Paraná-PR x Novo Hamburgo-RS – 1ª fase · Jogo 1
+ 2 (jogo único)
+LOCATION:Vila Capanema\, Curitiba-PR
+DESCRIPTION:1ª fase · Jogo 12 (jogo único) – Copa do Brasil.\nHorário
+  oficial.\nOnde assistir: SporTV\; Premiere\; GeTV (YouTube).
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-jequie-ba-north-mg@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Jequié-BA x North-MG – 1ª fase · Jogo 13 (jogo 
+ único)
+LOCATION:Waldomiro Borges\, Jequié-BA
+DESCRIPTION:1ª fase · Jogo 13 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-naviraiense-ms-sao-joseense-pr@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+SUMMARY:Copa do Brasil Naviraiense-MS x São Joseense-PR – 1ª fase · Jo
+ go 14 (jogo único)
+LOCATION:Virotão\, Naviraí-MS
+DESCRIPTION:1ª fase · Jogo 14 (jogo único) – Copa do Brasil.\nHorário
+  oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-bangu-rj-uniao-sao-joao-sp@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T003000Z
+DTEND:20270107T023000Z
+SUMMARY:Copa do Brasil Bangu-RJ x União São João-SP – 1ª fase · Jogo
+  15 (jogo único)
+LOCATION:Moça Bonita\, Rio de Janeiro-RJ
+DESCRIPTION:1ª fase · Jogo 15 (jogo único) – Copa do Brasil.\nHorário
+  oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-cameta-pa-oratorio-ap@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T223000Z
+DTEND:20270108T003000Z
+SUMMARY:Copa do Brasil Cametá-PA x Oratório-AP – 1ª fase · Jogo 16 (j
+ ogo único)
+LOCATION:Parque do Bacurau\, Cametá-PA
+DESCRIPTION:1ª fase · Jogo 16 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-sobradinho-df-anapolina-go@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T223000Z
+DTEND:20270108T003000Z
+SUMMARY:Copa do Brasil Sobradinho-DF x Anapolina-GO – 1ª fase · Jogo 17
+  (jogo único)
+LOCATION:Augustinho Lima\, Sobradinho-DF
+DESCRIPTION:1ª fase · Jogo 17 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-urt-mg-boavista-rj@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T223000Z
+DTEND:20270108T003000Z
+SUMMARY:Copa do Brasil URT-MG x Boavista-RJ – 1ª fase · Jogo 18 (jogo 
+ único)
+LOCATION:Arena DB\, Patos de Minas-MG
+DESCRIPTION:1ª fase · Jogo 18 (jogo único) – Copa do Brasil.\nHorário
+  oficial.\nOnde assistir: SporTV\; Premiere.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-ji-parana-ro-galvez-ac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Copa do Brasil Ji-Paraná-RO x Galvez-AC – 1ª fase · Jogo 19 (j
+ ogo único)
+LOCATION:Biancão\, Ji-Paraná-RO
+DESCRIPTION:1ª fase · Jogo 19 (jogo único) – Copa do Brasil.\nHorário
+  oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb-2027-f1-luverdense-mt-gurupi-to@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Copa do Brasil Luverdense-MT x Gurupi-TO – 1ª fase · Jogo 20 (j
+ ogo único)
+LOCATION:Passo das Emas\, Lucas do Rio Verde-MT
+DESCRIPTION:1ª fase · Jogo 20 (jogo único) – Copa do Brasil.\nLocal su
+ jeito a alteração.\nHorário oficial.\nOnde assistir: ESPN\; Disney+.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-do-brasil-2027-21-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Copa do Brasil Final – Final em jogo único (local a definir)
+LOCATION:
+DESCRIPTION:Final em jogo único (local a definir) – Copa do Brasil.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: CBFTV (Y
+ ouTube)\; ESPN e Disney+\; SporTV e Premiere\; GeTV (YouTube)\; TV Globo e
+  Globoplay (fases finais).
+CATEGORIES:Copa do Brasil
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

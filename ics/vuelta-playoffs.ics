@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vuelta 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:vuelta-2027-02-ultima-etapa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Vuelta Última etapa – Chegada final
+LOCATION:Espanha (largada em Santiago de Compostela)
+DESCRIPTION:Chegada final – La Vuelta a España.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar 
+ para 2027).
+CATEGORIES:La Vuelta a España
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

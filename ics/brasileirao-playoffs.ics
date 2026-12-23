@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:brasileirao-2027-01-supercopa-rei@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Brasileirão Supercopa Rei – Campeão do Brasileirão x campeão 
+ da Copa do Brasil 2026
+LOCATION:A definir
+DESCRIPTION:Campeão do Brasileirão x campeão da Copa do Brasil 2026 – 
+ Brasileirão Série A.\nHorário ainda não divulgado: o evento marca o di
+ a.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; Caz
+ éTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

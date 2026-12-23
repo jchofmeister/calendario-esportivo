@@ -1,0 +1,509 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grandes eventos 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dakar-2027-01-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270124
+SUMMARY:Dakar Rali – 49º Rally Dakar – Loulé (Portugal) a Marrakech (
+ Marrocos)
+LOCATION:Portugal e Marrocos
+DESCRIPTION:Etapa 1 – Rally Dakar 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: Brasil: a confirmar.
+CATEGORIES:Rally Dakar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-01-supercopa-rei@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Brasileirão Supercopa Rei – Campeão do Brasileirão x campeão 
+ da Copa do Brasil 2026
+LOCATION:A definir
+DESCRIPTION:Campeão do Brasileirão x campeão da Copa do Brasil 2026 – 
+ Brasileirão Série A.\nHorário ainda não divulgado: o evento marca o di
+ a.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; Caz
+ éTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-02-1a-rodada@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Brasileirão 1ª rodada – Abertura do Brasileirão 2027
+LOCATION:
+DESCRIPTION:Abertura do Brasileirão 2027 – Brasileirão Série A.\nHorá
+ rio ainda não divulgado: o evento marca o dia.\nOnde assistir: TV Globo e
+  Globoplay\; SporTV e Premiere\; Record\; CazéTV\; Prime Video\; GeTV (Yo
+ uTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-01-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:IMSA Corrida de 24 horas – 65ª Rolex 24 de Daytona
+LOCATION:Daytona (EUA)
+DESCRIPTION:Etapa 1 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AO Final feminina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:AO Final masculina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-2027-62-super-bowl-lxi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270214T233000Z
+DTEND:20270215T033000Z
+SUMMARY:NFL Super Bowl LXI – Campeão da AFC x campeão da NFC
+LOCATION:SoFi Stadium\, Inglewood (EUA)
+DESCRIPTION:Campeão da AFC x campeão da NFC – NFL.\nTV nos EUA: ESPN/AB
+ C.\nHorário oficial.\nOnde assistir: ESPN e Disney+\; SporTV\, GeTV (YouT
+ ube) e Globoplay\; NFL Game Pass (DAZN).
+CATEGORIES:NFL
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-02-classificacao@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:NASCAR Cup Classificação – Daytona 500 – classificação
+LOCATION:Daytona (EUA)
+DESCRIPTION:Etapa 2 – NASCAR Cup Series 2027.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: PicTV (PicPay)\; ESPN / Disney+
+ .
+CATEGORIES:NASCAR Cup Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-802-all-star-game@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:NBA All-Star Game – 76º All-Star Game · EUA x Mundo
+LOCATION:Mortgage Matchup Center\, Phoenix (EUA)
+DESCRIPTION:76º All-Star Game · EUA x Mundo – NBA.\nFim de semana All-S
+ tar: 19 a 21/02. Horário ainda não divulgado.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\;
+  NBA League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-01-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270313T120000Z
+DTEND:20270313T130000Z
+SUMMARY:F1 Corrida Sprint – GP do Bahrein
+LOCATION:Sakhir
+DESCRIPTION:Etapa 1 – Fórmula 1 2027.\nHorário oficial.\nOnde assistir:
+  SporTV 3 (todas as sessões)\; Globoplay\; TV Globo (parte dos GPs\, list
+ a de 2027 a confirmar)\; F1 TV Pro.
+CATEGORIES:Fórmula 1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-03-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T190000Z
+DTEND:20270403T194500Z
+SUMMARY:MotoGP Corrida Sprint – GP do Brasil
+LOCATION:Goiânia
+DESCRIPTION:Etapa 3 – MotoGP 2027.\nHorário oficial.\nOnde assistir: Bra
+ sil: a confirmar\; MotoGP VideoPass.
+CATEGORIES:MotoGP
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:masters-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Masters Rodada final – Domingo
+LOCATION:Augusta National\, Geórgia (EUA)
+DESCRIPTION:Domingo – The Masters.\nHorário ainda não divulgado: o even
+ to marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:The Masters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IndyCar Corrida – 111ª 500 Milhas de Indianápolis
+LOCATION:Indianapolis Motor Speedway (EUA)
+DESCRIPTION:Etapa 8 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-45-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Champions Final – Final
+LOCATION:Estádio Metropolitano\, Madri (Espanha)
+DESCRIPTION:Final – UEFA Champions League.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confirmar 
+ para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-garros-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:RG Final feminina – Final de simples
+LOCATION:Stade Roland-Garros\, Paris (França)
+DESCRIPTION:Final de simples – Roland-Garros.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Roland-Garros
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-08-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270605T100000Z
+DTEND:20270605T110000Z
+SUMMARY:F1 Corrida Sprint – GP de Mônaco
+LOCATION:Monte Carlo
+DESCRIPTION:Etapa 8 – Fórmula 1 2027.\nHorário oficial.\nOnde assistir:
+  SporTV 3 (todas as sessões)\; Globoplay\; TV Globo (parte dos GPs\, list
+ a de 2027 a confirmar)\; F1 TV Pro.
+CATEGORIES:Fórmula 1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-garros-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:RG Final masculina – Final de simples
+LOCATION:Stade Roland-Garros\, Paris (França)
+DESCRIPTION:Final de simples – Roland-Garros.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Roland-Garros
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:IOM TT Corrida – 100º Senior TT
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 6 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-05-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:WEC Corrida de 24 horas – 95ª 24 Horas de Le Mans
+LOCATION:Le Mans (França)
+DESCRIPTION:Etapa 5 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-feminina-2027-02-brasil-x-nova-zelandia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Copa Feminina Brasil x Nova Zelândia – Abertura · Grupo A
+LOCATION:Maracanã\, Rio de Janeiro
+DESCRIPTION:Abertura · Grupo A – Copa do Mundo Feminina 2027.\nHorário 
+ a confirmar.\nHorário ainda não divulgado: o evento marca o dia.\nOnde a
+ ssistir: TV Globo e Globoplay\; SporTV\; CazéTV.
+CATEGORIES:Copa do Mundo Feminina 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-01-grande-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270726
+SUMMARY:Tour Grande volta – 21 etapas
+LOCATION:Edimburgo (Escócia) a Paris
+DESCRIPTION:21 etapas – Tour de France.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027
+ ).
+CATEGORIES:Tour de France
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Wimbledon Final feminina – Final de simples
+LOCATION:All England Club\, Londres (Inglaterra)
+DESCRIPTION:Final de simples – Wimbledon.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Wimbledon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wimbledon Final masculina – Final de simples
+LOCATION:All England Club\, Londres (Inglaterra)
+DESCRIPTION:Final de simples – Wimbledon.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Wimbledon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-open-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Open Rodada final – Domingo
+LOCATION:Old Course\, St Andrews (Escócia)
+DESCRIPTION:Domingo – The Open.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:The Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pan-lima-2027-02-cerimonia-de-abertura@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Pan 2027 Cerimônia de abertura – Abertura
+LOCATION:Lima (Peru)
+DESCRIPTION:Abertura – Jogos Pan-Americanos Lima 2027.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: A confirmar para 2027
+ .
+CATEGORIES:Jogos Pan-Americanos Lima 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-feminina-2027-03-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Copa Feminina Final – Final da Copa do Mundo Feminina
+LOCATION:Maracanã\, Rio de Janeiro
+DESCRIPTION:Final da Copa do Mundo Feminina – Copa do Mundo Feminina 2027
+ .\nHorário a confirmar.\nHorário ainda não divulgado: o evento marca o 
+ dia.\nOnde assistir: TV Globo e Globoplay\; SporTV\; CazéTV.
+CATEGORIES:Copa do Mundo Feminina 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:US Open Final feminina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:US Open Final masculina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-21-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271106T140000Z
+DTEND:20271106T150000Z
+SUMMARY:F1 Corrida Sprint – GP de São Paulo
+LOCATION:Interlagos\, São Paulo
+DESCRIPTION:Etapa 21 – Fórmula 1 2027.\nHorário oficial.\nOnde assistir
+ : SporTV 3 (todas as sessões)\; Globoplay\; TV Globo (parte dos GPs\, lis
+ ta de 2027 a confirmar)\; F1 TV Pro.
+CATEGORIES:Fórmula 1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sul-americana-2027-05-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Sul-Americana Final – Final em jogo único
+LOCATION:Santa Cruz de la Sierra (Bolívia)
+DESCRIPTION:Final em jogo único – Copa Sul-Americana.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: A confirmar para 2027
+ .
+CATEGORIES:Copa Sul-Americana
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-2027-07-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Libertadores Final – Final em jogo único (sede a definir)
+LOCATION:
+DESCRIPTION:Final em jogo único (sede a definir) – Copa Libertadores.\nH
+ orário ainda não divulgado: o evento marca o dia.\nOnde assistir: TV Glo
+ bo e Globoplay (a confirmar para 2027)\; ESPN e Disney+ (a confirmar para 
+ 2027).
+CATEGORIES:Copa Libertadores
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-04-38a-rodada@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Brasileirão 38ª rodada – Última rodada
+LOCATION:
+DESCRIPTION:Última rodada – Brasileirão Série A.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: TV Globo e Globoplay\; Sp
+ orTV e Premiere\; Record\; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stock-car-2027-12-classificacao@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271204T114500Z
+DTEND:20271204T123000Z
+SUMMARY:Stock Car Classificação – Etapa Interlagos (SP) – Super Final
+LOCATION:Autódromo José Carlos Pace
+DESCRIPTION:Etapa 12 – Stock Car Pro Series 2027.\nHorário ESTIMADO: con
+ firme na programação oficial da etapa.\nOnde assistir: Band (TV aberta)\
+ ; BandSports\; YouTube Esporte na Band\; Bandplay / Band.com.br.
+CATEGORIES:Stock Car Pro Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-do-brasil-2027-21-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Copa do Brasil Final – Final em jogo único (local a definir)
+LOCATION:
+DESCRIPTION:Final em jogo único (local a definir) – Copa do Brasil.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: CBFTV (Y
+ ouTube)\; ESPN e Disney+\; SporTV e Premiere\; GeTV (YouTube)\; TV Globo e
+  Globoplay (fases finais).
+CATEGORIES:Copa do Brasil
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-24-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271211T100000Z
+DTEND:20271211T110000Z
+SUMMARY:F1 Corrida Sprint – GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 – Fórmula 1 2027.\nHorário oficial.\nOnde assistir
+ : SporTV 3 (todas as sessões)\; Globoplay\; TV Globo (parte dos GPs\, lis
+ ta de 2027 a confirmar)\; F1 TV Pro.
+CATEGORIES:Fórmula 1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

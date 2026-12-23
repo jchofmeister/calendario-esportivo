@@ -1,0 +1,2951 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Liga 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Real Madrid x Getafe – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Real Sociedad x Osasuna – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Levante x Valencia – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Racing Santander x Athletic Club – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Málaga x Elche – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Real Betis x Alavés – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Celta x Deportivo La Coruña – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Espanyol x Barcelona – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Villarreal x Sevilla – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Rayo Vallecano x Atlético de Madrid – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Athletic Club x Villarreal – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Elche x Getafe – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Real Madrid x Levante – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Osasuna x Barcelona – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Deportivo La Coruña x Rayo Vallecano – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Atlético de Madrid x Racing Santander – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Alavés x Real Sociedad – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Sevilla x Celta – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Espanyol x Real Betis – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Valencia x Málaga – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Málaga x Real Madrid – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Barcelona x Elche – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Villarreal x Alavés – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Racing Santander x Osasuna – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Levante x Espanyol – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Celta x Valencia – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Getafe x Athletic Club – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Rayo Vallecano x Sevilla – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Real Betis x Deportivo La Coruña – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Atlético de Madrid x Real Sociedad – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Real Madrid x Real Betis – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Getafe x Osasuna – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Valencia x Sevilla – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Elche x Rayo Vallecano – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Alavés x Barcelona – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Real Sociedad x Málaga – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Racing Santander x Celta – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Athletic Club x Levante – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Espanyol x Villarreal – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-atletico-de-madrid@calendario-esportiv
+ o
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Deportivo La Coruña x Atlético de Madrid – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Real Betis x Elche – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Rayo Vallecano x Real Madrid – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Atlético de Madrid x Espanyol – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Celta x Getafe – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Villarreal x Racing Santander – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Levante x Real Sociedad – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Barcelona x Valencia – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Sevilla x Athletic Club – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Osasuna x Deportivo La Coruña – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Málaga x Alavés – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Athletic Club x Osasuna – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Alavés x Celta – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Real Betis x Sevilla – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Elche x Levante – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Espanyol x Rayo Vallecano – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Getafe x Villarreal – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Deportivo La Coruña x Málaga – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Real Sociedad x Real Madrid – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Valencia x Racing Santander – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Barcelona x Atlético de Madrid – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Sevilla x Espanyol – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Osasuna x Atlético de Madrid – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Celta x Rayo Vallecano – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Villarreal x Barcelona – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Real Sociedad x Real Betis – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Elche x Deportivo La Coruña – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Valencia x Alavés – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Levante x Málaga – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Racing Santander x Getafe – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Real Madrid x Athletic Club – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Alavés x Racing Santander – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Málaga x Real Betis – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Villarreal x Valencia – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Barcelona x Levante – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Athletic Club x Celta – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Espanyol x Osasuna – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Sevilla x Real Madrid – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Atlético de Madrid x Elche – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Deportivo La Coruña x Real Sociedad – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Rayo Vallecano x Getafe – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Celta x Espanyol – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Levante x Deportivo La Coruña – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Málaga x Atlético de Madrid – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Osasuna x Sevilla – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Real Madrid x Valencia – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Getafe x Alavés – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Athletic Club x Barcelona – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Racing Santander x Rayo Vallecano – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Real Betis x Villarreal – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Real Sociedad x Elche – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Barcelona x Real Betis – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Elche x Málaga – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Alavés x Athletic Club – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Rayo Vallecano x Osasuna – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Sevilla x Real Sociedad – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Atlético de Madrid x Celta – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Villarreal x Real Madrid – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Valencia x Levante – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Deportivo La Coruña x Getafe – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Espanyol x Racing Santander – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Osasuna x Celta – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Elche x Villarreal – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Alavés x Sevilla – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Athletic Club x Valencia – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Real Betis x Levante – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Racing Santander x Atlético de Madrid – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Málaga x Rayo Vallecano – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Getafe x Real Sociedad – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Barcelona x Deportivo La Coruña – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Real Madrid x Espanyol – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Villarreal x Málaga – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Sevilla x Elche – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Levante x Osasuna – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Celta x Real Madrid – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Rayo Vallecano x Barcelona – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Real Sociedad x Alavés – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Espanyol x Athletic Club – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Racing Santander x Real Betis – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Valencia x Deportivo La Coruña – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Atlético de Madrid x Getafe – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Levante x Rayo Vallecano – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Barcelona x Sevilla – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Málaga x Osasuna – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Athletic Club x Racing Santander – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Deportivo La Coruña x Villarreal – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Real Sociedad x Valencia – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Elche x Alavés – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Real Madrid x Atlético de Madrid – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Getafe x Espanyol – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Real Betis x Celta – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Rayo Vallecano x Real Sociedad – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Espanyol x Málaga – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Villarreal x Athletic Club – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Alavés x Real Betis – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Valencia x Getafe – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Sevilla x Deportivo La Coruña – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Celta x Elche – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Racing Santander x Barcelona – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Osasuna x Real Madrid – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Atlético de Madrid x Levante – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Atlético de Madrid x Sevilla – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Barcelona x Espanyol – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Levante x Villarreal – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Real Sociedad x Racing Santander – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Málaga x Valencia – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Deportivo La Coruña x Celta – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Elche x Osasuna – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Alavés x Rayo Vallecano – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Real Betis x Athletic Club – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Getafe x Real Madrid – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Getafe x Real Betis – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Valencia x Rayo Vallecano – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Celta x Barcelona – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Osasuna x Alavés – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Real Madrid x Elche – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Athletic Club x Deportivo La Coruña – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Racing Santander x Málaga – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Villarreal x Atlético de Madrid – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Sevilla x Levante – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Espanyol x Real Sociedad – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Deportivo La Coruña x Racing Santander – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Celta x Sevilla – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Real Sociedad x Athletic Club – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Barcelona x Osasuna – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Rayo Vallecano x Villarreal – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Málaga x Getafe – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Real Betis x Valencia – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Elche x Espanyol – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Levante x Real Madrid – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Atlético de Madrid x Alavés – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Valencia x Atlético de Madrid – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Osasuna x Real Sociedad – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Alavés x Levante – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Athletic Club x Málaga – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Racing Santander x Sevilla – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Rayo Vallecano x Deportivo La Coruña – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Real Betis x Espanyol – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Real Madrid x Barcelona – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Getafe x Elche – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Villarreal x Celta – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Atlético de Madrid x Rayo Vallecano – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Sevilla x Villarreal – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Real Sociedad x Barcelona – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Elche x Athletic Club – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Málaga x Celta – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Deportivo La Coruña x Alavés – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Levante x Getafe – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Espanyol x Valencia – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Real Madrid x Racing Santander – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Osasuna x Real Betis – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-athletic-club@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Atlético de Madrid x Athletic Club – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Alavés x Real Madrid – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Sevilla x Getafe – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-villarreal-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Villarreal x Osasuna – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Racing Santander x Levante – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-deportivo-la-coruna-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Deportivo La Coruña x Espanyol – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-rayo-vallecano-real-betis@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Rayo Vallecano x Real Betis – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Barcelona x Málaga – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-elche@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Valencia x Elche – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-celta-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Celta x Real Sociedad – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Levante x Celta – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Real Madrid x Deportivo La Coruña – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-atletico-de-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Real Betis x Atlético de Madrid – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-sociedad-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Real Sociedad x Villarreal – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-malaga-sevilla@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Málaga x Sevilla – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-racing-santander@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Elche x Racing Santander – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Athletic Club x Rayo Vallecano – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-espanyol-alaves@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Espanyol x Alavés – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-getafe-barcelona@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Getafe x Barcelona – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-osasuna-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Osasuna x Valencia – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

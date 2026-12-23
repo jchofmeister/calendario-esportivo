@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NASCAR Brasil 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nascar-brasil-2027-01-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270314T130000Z
+DTEND:20270314T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Santa Cruz do Sul (RS) – Opening
+LOCATION:Autódromo de Santa Cruz do Sul
+DESCRIPTION:Etapa 1 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-02-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270411T180000Z
+DTEND:20270411T213000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Cascavel (PR) – Sunset Race
+LOCATION:Autódromo Zilmar Beux
+DESCRIPTION:Etapa 2 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-03-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270516T130000Z
+DTEND:20270516T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Chapecó (SC) – Estreia no anel 
+ externo
+LOCATION:Anel externo do Autódromo de Chapecó
+DESCRIPTION:Etapa 3 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-04-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270606T130000Z
+DTEND:20270606T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Interlagos (SP)
+LOCATION:Autódromo José Carlos Pace
+DESCRIPTION:Etapa 4 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-05-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270704T200000Z
+DTEND:20270704T220000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Cuiabá (MT) – Night Challenge
+LOCATION:Oval do Autódromo de Mato Grosso
+DESCRIPTION:Etapa 5 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-06-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270801T130000Z
+DTEND:20270801T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Mogi Guaçu (SP)
+LOCATION:Autódromo Velocitta
+DESCRIPTION:Etapa 6 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-07-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270919T130000Z
+DTEND:20270919T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Curvelo (MG)
+LOCATION:Oval do Circuito dos Cristais
+DESCRIPTION:Etapa 7 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-08-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271024T130000Z
+DTEND:20271024T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Londrina (PR)
+LOCATION:Autódromo de Londrina
+DESCRIPTION:Etapa 8 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-brasil-2027-09-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271212T130000Z
+DTEND:20271212T180000Z
+SUMMARY:NASCAR Brasil Corridas – Etapa Goiânia (GO) – Final
+LOCATION:Autódromo Internacional Ayrton Senna
+DESCRIPTION:Etapa 9 – NASCAR Brasil Series 2027.\nHorário ESTIMADO: conf
+ irme na programação oficial da etapa.\nOnde assistir: ESPN (TV por assin
+ atura)\; Disney+\; SBT (domingo de manhã)\; N Sports\; YouTube @nascarbra
+ sil.
+CATEGORIES:NASCAR Brasil Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

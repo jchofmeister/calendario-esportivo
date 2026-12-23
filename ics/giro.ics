@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Giro 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:giro-2027-01-grande-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270531
+SUMMARY:Giro Grande volta – 21 etapas
+LOCATION:Itália
+DESCRIPTION:21 etapas – Giro d'Italia.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027)
+ .
+CATEGORIES:Giro d'Italia
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-2027-02-ultima-etapa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Giro Última etapa – Chegada final
+LOCATION:Itália
+DESCRIPTION:Chegada final – Giro d'Italia.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2
+ 027).
+CATEGORIES:Giro d'Italia
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

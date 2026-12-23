@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa Feminina 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:copa-feminina-2027-01-copa-do-mundo-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270726
+SUMMARY:Copa Feminina Copa do Mundo Feminina – Torneio (64 jogos em 8 sed
+ es)
+LOCATION:Brasil
+DESCRIPTION:Torneio (64 jogos em 8 sedes) – Copa do Mundo Feminina 2027.\
+ nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: TV G
+ lobo e Globoplay\; SporTV\; CazéTV.
+CATEGORIES:Copa do Mundo Feminina 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-feminina-2027-02-brasil-x-nova-zelandia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Copa Feminina Brasil x Nova Zelândia – Abertura · Grupo A
+LOCATION:Maracanã\, Rio de Janeiro
+DESCRIPTION:Abertura · Grupo A – Copa do Mundo Feminina 2027.\nHorário 
+ a confirmar.\nHorário ainda não divulgado: o evento marca o dia.\nOnde a
+ ssistir: TV Globo e Globoplay\; SporTV\; CazéTV.
+CATEGORIES:Copa do Mundo Feminina 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-feminina-2027-03-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Copa Feminina Final – Final da Copa do Mundo Feminina
+LOCATION:Maracanã\, Rio de Janeiro
+DESCRIPTION:Final da Copa do Mundo Feminina – Copa do Mundo Feminina 2027
+ .\nHorário a confirmar.\nHorário ainda não divulgado: o evento marca o 
+ dia.\nOnde assistir: TV Globo e Globoplay\; SporTV\; CazéTV.
+CATEGORIES:Copa do Mundo Feminina 2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

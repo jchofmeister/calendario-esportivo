@@ -1,0 +1,784 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Utah Jazz
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261224-uta-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA Jazz @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261226-ind-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261226T220000Z
+DTEND:20261227T003000Z
+SUMMARY:NBA Pacers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261227-uta-sac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261227T230000Z
+DTEND:20261228T013000Z
+SUMMARY:NBA Jazz @ Kings – Temporada regular
+LOCATION:Sacramento (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261231-nyk-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261231T020000Z
+DTEND:20261231T043000Z
+SUMMARY:NBA Knicks @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270102-bos-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270102T023000Z
+DTEND:20270102T050000Z
+SUMMARY:NBA Celtics @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270103-uta-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270103T010000Z
+DTEND:20270103T033000Z
+SUMMARY:NBA Jazz @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270105-bkn-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T020000Z
+DTEND:20270105T043000Z
+SUMMARY:NBA Nets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270107-uta-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T003000Z
+DTEND:20270107T030000Z
+SUMMARY:NBA Jazz @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270109-uta-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270109T003000Z
+DTEND:20270109T030000Z
+SUMMARY:NBA Jazz @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-uta-det@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:NBA Jazz @ Pistons – Temporada regular
+LOCATION:Detroit (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270113-chi-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270113T020000Z
+DTEND:20270113T043000Z
+SUMMARY:NBA Bulls @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270115-cha-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270115T020000Z
+DTEND:20270115T043000Z
+SUMMARY:NBA Hornets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270116-uta-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270116T010000Z
+DTEND:20270116T033000Z
+SUMMARY:NBA Jazz @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270117-sac-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270117T220000Z
+DTEND:20270118T003000Z
+SUMMARY:NBA Kings @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270120-uta-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270120T030000Z
+DTEND:20270120T053000Z
+SUMMARY:NBA Jazz @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-lac-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T020000Z
+DTEND:20270121T043000Z
+SUMMARY:NBA Clippers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-uta-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T020000Z
+DTEND:20270123T043000Z
+SUMMARY:NBA Jazz @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270124-uta-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:NBA Jazz @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270127-mil-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270127T020000Z
+DTEND:20270127T043000Z
+SUMMARY:NBA Bucks @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270129-gsw-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270129T020000Z
+DTEND:20270129T043000Z
+SUMMARY:NBA Warriors @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270131-mem-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270131T023000Z
+DTEND:20270131T050000Z
+SUMMARY:NBA Grizzlies @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270202-cle-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270202T020000Z
+DTEND:20270202T043000Z
+SUMMARY:NBA Cavaliers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270204-uta-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270204T023000Z
+DTEND:20270204T050000Z
+SUMMARY:NBA Jazz @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-uta-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T200000Z
+DTEND:20270206T223000Z
+SUMMARY:NBA Jazz @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270207-uta-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270207T203000Z
+DTEND:20270207T230000Z
+SUMMARY:NBA Jazz @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270210-hou-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270210T030000Z
+DTEND:20270210T053000Z
+SUMMARY:NBA Rockets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270212-uta-ind@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270212T000000Z
+DTEND:20270212T023000Z
+SUMMARY:NBA Jazz @ Pacers – Temporada regular
+LOCATION:Indiana (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270216-det-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270216T020000Z
+DTEND:20270216T043000Z
+SUMMARY:NBA Pistons @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270218-uta-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270218T020000Z
+DTEND:20270218T043000Z
+SUMMARY:NBA Jazz @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270226-uta-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270226T033000Z
+DTEND:20270226T060000Z
+SUMMARY:NBA Jazz @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-was-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T200000Z
+DTEND:20270227T223000Z
+SUMMARY:NBA Wizards @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270302-uta-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270302T010000Z
+DTEND:20270302T033000Z
+SUMMARY:NBA Jazz @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270304-uta-mil@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270304T010000Z
+DTEND:20270304T033000Z
+SUMMARY:NBA Jazz @ Bucks – Temporada regular
+LOCATION:Milwaukee (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270306-uta-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270306T000000Z
+DTEND:20270306T023000Z
+SUMMARY:NBA Jazz @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270307-uta-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:NBA Jazz @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270309-uta-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270309T000000Z
+DTEND:20270309T023000Z
+SUMMARY:NBA Jazz @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270311-hou-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270311T020000Z
+DTEND:20270311T043000Z
+SUMMARY:NBA Rockets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270313-sac-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270313T023000Z
+DTEND:20270313T050000Z
+SUMMARY:NBA Kings @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-atl-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T010000Z
+DTEND:20270318T033000Z
+SUMMARY:NBA Hawks @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270319-min-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270319T010000Z
+DTEND:20270319T033000Z
+SUMMARY:NBA Timberwolves @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-tor-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T210000Z
+DTEND:20270321T233000Z
+SUMMARY:NBA Raptors @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-phi-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T010000Z
+DTEND:20270324T033000Z
+SUMMARY:NBA 76ers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270325-uta-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270325T233000Z
+DTEND:20270326T020000Z
+SUMMARY:NBA Jazz @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270327-uta-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270327T230000Z
+DTEND:20270328T013000Z
+SUMMARY:NBA Jazz @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-uta-cha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+SUMMARY:NBA Jazz @ Hornets – Temporada regular
+LOCATION:Charlotte (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-okc-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T010000Z
+DTEND:20270331T033000Z
+SUMMARY:NBA Thunder @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270403-uta-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T020000Z
+DTEND:20270403T043000Z
+SUMMARY:NBA Jazz @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-por-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:NBA Trail Blazers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270407-okc-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270407T010000Z
+DTEND:20270407T033000Z
+SUMMARY:NBA Thunder @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270409-nop-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270409T010000Z
+DTEND:20270409T033000Z
+SUMMARY:NBA Pelicans @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270410-lac-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270410T013000Z
+DTEND:20270410T040000Z
+SUMMARY:NBA Clippers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270412-uta-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:NBA Jazz @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

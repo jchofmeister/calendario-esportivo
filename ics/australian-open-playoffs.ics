@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AO 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:australian-open-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AO Final feminina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:AO Final masculina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,340 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serie A 2027 – Roma
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:serie-a-2027-roma-frosinone@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Serie A Roma x Frosinone – Rodada 17
+LOCATION:Itália
+DESCRIPTION:Rodada 17 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-venezia-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Serie A Venezia x Roma – Rodada 18
+LOCATION:Itália
+DESCRIPTION:Rodada 18 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-milan@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Serie A Roma x Milan – Rodada 19
+LOCATION:Itália
+DESCRIPTION:Rodada 19 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-atalanta-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Serie A Atalanta x Roma – Rodada 20
+LOCATION:Itália
+DESCRIPTION:Rodada 20 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-udinese@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Serie A Roma x Udinese – Rodada 21
+LOCATION:Itália
+DESCRIPTION:Rodada 21 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-monza-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Serie A Monza x Roma – Rodada 22
+LOCATION:Itália
+DESCRIPTION:Rodada 22 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-torino@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Serie A Roma x Torino – Rodada 23
+LOCATION:Itália
+DESCRIPTION:Rodada 23 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-parma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Serie A Roma x Parma – Rodada 24
+LOCATION:Itália
+DESCRIPTION:Rodada 24 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-sassuolo-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Serie A Sassuolo x Roma – Rodada 25
+LOCATION:Itália
+DESCRIPTION:Rodada 25 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-venezia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Serie A Roma x Venezia – Rodada 26
+LOCATION:Itália
+DESCRIPTION:Rodada 26 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-juventus-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Serie A Juventus x Roma – Rodada 27
+LOCATION:Itália
+DESCRIPTION:Rodada 27 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Serie A Genoa x Roma – Rodada 28
+LOCATION:Itália
+DESCRIPTION:Rodada 28 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-lecce@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Serie A Roma x Lecce – Rodada 29
+LOCATION:Itália
+DESCRIPTION:Rodada 29 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-bologna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Serie A Roma x Bologna – Rodada 30
+LOCATION:Itália
+DESCRIPTION:Rodada 30 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-inter-de-milao-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Serie A Inter de Milão x Roma – Rodada 31
+LOCATION:Itália
+DESCRIPTION:Rodada 31 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-lazio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Serie A Roma x Lazio – Rodada 32
+LOCATION:Itália
+DESCRIPTION:Rodada 32 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-frosinone-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Serie A Frosinone x Roma – Rodada 33
+LOCATION:Itália
+DESCRIPTION:Rodada 33 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-napoli@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Serie A Roma x Napoli – Rodada 34
+LOCATION:Itália
+DESCRIPTION:Rodada 34 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-fiorentina-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Serie A Fiorentina x Roma – Rodada 35
+LOCATION:Itália
+DESCRIPTION:Rodada 35 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-milan-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Serie A Milan x Roma – Rodada 36
+LOCATION:Itália
+DESCRIPTION:Rodada 36 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-como@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Serie A Roma x Como – Rodada 37
+LOCATION:Itália
+DESCRIPTION:Rodada 37 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-cagliari-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Serie A Cagliari x Roma – Rodada 38
+LOCATION:Itália
+DESCRIPTION:Rodada 38 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,798 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Boston Celtics
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261224-por-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA Trail Blazers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261225-mia-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261225T193000Z
+DTEND:20261225T220000Z
+SUMMARY:NBA Heat @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\, ESPN\nHorário of
+ icial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Yo
+ uTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261229-cle-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261229T010000Z
+DTEND:20261229T033000Z
+SUMMARY:NBA Cavaliers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261231-bos-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261231T010000Z
+DTEND:20261231T033000Z
+SUMMARY:NBA Celtics @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270102-bos-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270102T023000Z
+DTEND:20270102T050000Z
+SUMMARY:NBA Celtics @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270103-bos-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270103T030000Z
+DTEND:20270103T053000Z
+SUMMARY:NBA Celtics @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270105-bos-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T020000Z
+DTEND:20270105T043000Z
+SUMMARY:NBA Celtics @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270108-bos-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:NBA Celtics @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-bos-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T033000Z
+DTEND:20270110T060000Z
+SUMMARY:NBA Celtics @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270112-hou-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270112T003000Z
+DTEND:20270112T030000Z
+SUMMARY:NBA Rockets @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270114-nyk-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270114T000000Z
+DTEND:20270114T023000Z
+SUMMARY:NBA Knicks @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270117-bkn-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:NBA Nets @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270118-bos-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270118T200000Z
+DTEND:20270118T223000Z
+SUMMARY:NBA Celtics @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-ind-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T003000Z
+DTEND:20270121T030000Z
+SUMMARY:NBA Pacers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270122-phi-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270122T003000Z
+DTEND:20270122T030000Z
+SUMMARY:NBA 76ers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270124-cha-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:NBA Hornets @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270126-tor-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270126T000000Z
+DTEND:20270126T023000Z
+SUMMARY:NBA Raptors @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270128-lac-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270128T003000Z
+DTEND:20270128T030000Z
+SUMMARY:NBA Clippers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270130-phx-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270130T003000Z
+DTEND:20270130T030000Z
+SUMMARY:NBA Suns @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270131-bos-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:NBA Celtics @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270203-lal-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270203T010000Z
+DTEND:20270203T033000Z
+SUMMARY:NBA Lakers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270205-bos-cha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:NBA Celtics @ Hornets – Temporada regular
+LOCATION:Charlotte (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-bos-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:NBA Celtics @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270208-bos-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270208T000000Z
+DTEND:20270208T023000Z
+SUMMARY:NBA Celtics @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270210-den-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SUMMARY:NBA Nuggets @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270211-gsw-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270211T003000Z
+DTEND:20270211T030000Z
+SUMMARY:NBA Warriors @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-min-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:NBA Timberwolves @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270214-tor-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270214T180000Z
+DTEND:20270214T203000Z
+SUMMARY:NBA Raptors @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270218-bos-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270218T023000Z
+DTEND:20270218T050000Z
+SUMMARY:NBA Celtics @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270219-bos-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270219T010000Z
+DTEND:20270219T033000Z
+SUMMARY:NBA Celtics @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-cle-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T003000Z
+DTEND:20270227T030000Z
+SUMMARY:NBA Cavaliers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270301-bos-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270301T000000Z
+DTEND:20270301T023000Z
+SUMMARY:NBA Celtics @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270303-bos-ind@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270303T000000Z
+DTEND:20270303T023000Z
+SUMMARY:NBA Celtics @ Pacers – Temporada regular
+LOCATION:Indiana (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270306-bos-det@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270306T000000Z
+DTEND:20270306T023000Z
+SUMMARY:NBA Celtics @ Pistons – Temporada regular
+LOCATION:Detroit (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270307-phi-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T180000Z
+DTEND:20270307T203000Z
+SUMMARY:NBA 76ers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270310-bos-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270310T010000Z
+DTEND:20270310T033000Z
+SUMMARY:NBA Celtics @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270312-mem-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270312T003000Z
+DTEND:20270312T030000Z
+SUMMARY:NBA Grizzlies @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270313-okc-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270313T003000Z
+DTEND:20270313T030000Z
+SUMMARY:NBA Thunder @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270314-bos-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270314T160000Z
+DTEND:20270314T183000Z
+SUMMARY:NBA Celtics @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270316-sac-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270316T233000Z
+DTEND:20270317T020000Z
+SUMMARY:NBA Kings @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-orl-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T233000Z
+DTEND:20270319T020000Z
+SUMMARY:NBA Magic @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-nop-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+SUMMARY:NBA Pelicans @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270323-bos-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270323T233000Z
+DTEND:20270324T020000Z
+SUMMARY:NBA Celtics @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-sas-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T233000Z
+DTEND:20270325T020000Z
+SUMMARY:NBA Spurs @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-bos-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T000000Z
+DTEND:20270328T023000Z
+SUMMARY:NBA Celtics @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-bos-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T230000Z
+DTEND:20270329T013000Z
+SUMMARY:NBA Celtics @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-bos-ind@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T000000Z
+DTEND:20270331T023000Z
+SUMMARY:NBA Celtics @ Pacers – Temporada regular
+LOCATION:Indiana (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270401-bos-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270401T230000Z
+DTEND:20270402T013000Z
+SUMMARY:NBA Celtics @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270402-mia-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270402T233000Z
+DTEND:20270403T020000Z
+SUMMARY:NBA Heat @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-bos-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T233000Z
+DTEND:20270405T020000Z
+SUMMARY:NBA Celtics @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270407-bos-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270407T230000Z
+DTEND:20270408T013000Z
+SUMMARY:NBA Celtics @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270409-bos-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:NBA Celtics @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270411-mil-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:NBA Bucks @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

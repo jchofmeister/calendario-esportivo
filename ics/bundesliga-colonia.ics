@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bundesliga 2027 – Colônia
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-freiburg@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bundesliga Colônia x Freiburg – Rodada 15
+LOCATION:Alemanha
+DESCRIPTION:Rodada 15 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-borussia-dortmund@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Bundesliga Colônia x Borussia Dortmund – Rodada 16
+LOCATION:Alemanha
+DESCRIPTION:Rodada 16 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-paderborn-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Bundesliga Paderborn x Colônia – Rodada 17
+LOCATION:Alemanha
+DESCRIPTION:Rodada 17 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-hoffenheim-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Bundesliga Hoffenheim x Colônia – Rodada 18
+LOCATION:Alemanha
+DESCRIPTION:Rodada 18 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-stuttgart@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Bundesliga Colônia x Stuttgart – Rodada 19
+LOCATION:Alemanha
+DESCRIPTION:Rodada 19 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-werder-bremen-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Bundesliga Werder Bremen x Colônia – Rodada 20
+LOCATION:Alemanha
+DESCRIPTION:Rodada 20 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-hamburgo@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bundesliga Colônia x Hamburgo – Rodada 21
+LOCATION:Alemanha
+DESCRIPTION:Rodada 21 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-borussia-m-gladbach-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bundesliga Borussia M'gladbach x Colônia – Rodada 22
+LOCATION:Alemanha
+DESCRIPTION:Rodada 22 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-eintracht-frankfurt@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bundesliga Colônia x Eintracht Frankfurt – Rodada 23
+LOCATION:Alemanha
+DESCRIPTION:Rodada 23 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-schalke-04-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Bundesliga Schalke 04 x Colônia – Rodada 24
+LOCATION:Alemanha
+DESCRIPTION:Rodada 24 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-union-berlin@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bundesliga Colônia x Union Berlin – Rodada 25
+LOCATION:Alemanha
+DESCRIPTION:Rodada 25 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-bayer-leverkusen-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Bundesliga Bayer Leverkusen x Colônia – Rodada 26
+LOCATION:Alemanha
+DESCRIPTION:Rodada 26 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-bayern-de-munique@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Bundesliga Colônia x Bayern de Munique – Rodada 27
+LOCATION:Alemanha
+DESCRIPTION:Rodada 27 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-elversberg-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bundesliga Elversberg x Colônia – Rodada 28
+LOCATION:Alemanha
+DESCRIPTION:Rodada 28 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-augsburg@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bundesliga Colônia x Augsburg – Rodada 29
+LOCATION:Alemanha
+DESCRIPTION:Rodada 29 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-rb-leipzig-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bundesliga RB Leipzig x Colônia – Rodada 30
+LOCATION:Alemanha
+DESCRIPTION:Rodada 30 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-mainz@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Bundesliga Colônia x Mainz – Rodada 31
+LOCATION:Alemanha
+DESCRIPTION:Rodada 31 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-freiburg-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bundesliga Freiburg x Colônia – Rodada 32
+LOCATION:Alemanha
+DESCRIPTION:Rodada 32 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-borussia-dortmund-colonia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bundesliga Borussia Dortmund x Colônia – Rodada 33
+LOCATION:Alemanha
+DESCRIPTION:Rodada 33 – Bundesliga.\nData prevista da rodada\; o dia e o 
+ horário de cada jogo saem algumas semanas antes.\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2027-colonia-paderborn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Bundesliga Colônia x Paderborn – Rodada 34
+LOCATION:Alemanha
+DESCRIPTION:Rodada 34 – Bundesliga.\nData e horário podem mudar por caus
+ a da TV.\nHorário ESTIMADO: confirme na programação oficial da etapa.\n
+ Onde assistir: CazéTV\; OneFootball.
+CATEGORIES:Bundesliga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

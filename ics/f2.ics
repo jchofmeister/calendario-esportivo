@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F2 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f2-2027-01-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:F2 Corrida Sprint – GP do Bahrein
+LOCATION:Sakhir
+DESCRIPTION:Etapa 1 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-01-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:F2 Corrida principal – GP do Bahrein
+LOCATION:Sakhir
+DESCRIPTION:Etapa 1 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-02-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:F2 Corrida Sprint – GP da Arábia Saudita
+LOCATION:Jeddah
+DESCRIPTION:Etapa 2 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-02-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:F2 Corrida principal – GP da Arábia Saudita
+LOCATION:Jeddah
+DESCRIPTION:Etapa 2 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-03-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:F2 Corrida Sprint – GP da Austrália
+LOCATION:Melbourne
+DESCRIPTION:Etapa 3 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-03-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:F2 Corrida principal – GP da Austrália
+LOCATION:Melbourne
+DESCRIPTION:Etapa 3 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-04-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:F2 Corrida Sprint – GP do Canadá
+LOCATION:Montreal
+DESCRIPTION:Etapa 4 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-04-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F2 Corrida principal – GP do Canadá
+LOCATION:Montreal
+DESCRIPTION:Etapa 4 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:F2 Corrida Sprint – GP de Mônaco
+LOCATION:Monte Carlo
+DESCRIPTION:Etapa 5 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:F2 Corrida principal – GP de Mônaco
+LOCATION:Monte Carlo
+DESCRIPTION:Etapa 5 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-06-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:F2 Corrida Sprint – GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 6 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-06-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:F2 Corrida principal – GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 6 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:F2 Corrida Sprint – GP da Áustria
+LOCATION:Spielberg
+DESCRIPTION:Etapa 7 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:F2 Corrida principal – GP da Áustria
+LOCATION:Spielberg
+DESCRIPTION:Etapa 7 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-08-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:F2 Corrida Sprint – GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 8 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-08-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:F2 Corrida principal – GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 8 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-09-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:F2 Corrida Sprint – GP da Espanha
+LOCATION:Madri
+DESCRIPTION:Etapa 9 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-09-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:F2 Corrida principal – GP da Espanha
+LOCATION:Madri
+DESCRIPTION:Etapa 9 – Fórmula 2 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-10-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:F2 Corrida Sprint – GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 10 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-10-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:F2 Corrida principal – GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 10 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-11-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:F2 Corrida Sprint – GP da Turquia
+LOCATION:Istambul
+DESCRIPTION:Etapa 11 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-11-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:F2 Corrida principal – GP da Turquia
+LOCATION:Istambul
+DESCRIPTION:Etapa 11 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-12-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:F2 Corrida Sprint – GP da Cidade do México
+LOCATION:Cidade do México
+DESCRIPTION:Etapa 12 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-12-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:F2 Corrida principal – GP da Cidade do México
+LOCATION:Cidade do México
+DESCRIPTION:Etapa 12 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-13-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:F2 Corrida Sprint – GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 13 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-13-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:F2 Corrida principal – GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 13 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-14-corrida-sprint@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:F2 Corrida Sprint – GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 14 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-14-corrida-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:F2 Corrida principal – GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 14 – Fórmula 2 2027.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: SporTV / Globoplay\; F1 TV Pro.
+CATEGORIES:Fórmula 2
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

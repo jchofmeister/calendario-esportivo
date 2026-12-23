@@ -1,0 +1,812 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Philadelphia 76ers
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261222-phi-cha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261222T000000Z
+DTEND:20261222T023000Z
+SUMMARY:NBA 76ers @ Hornets – Temporada regular
+LOCATION:Charlotte (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261224-hou-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA Rockets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261225-phi-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+SUMMARY:NBA 76ers @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\, ESPN\nHorário of
+ icial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Yo
+ uTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261228-phi-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261228T020000Z
+DTEND:20261228T043000Z
+SUMMARY:NBA 76ers @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261230-phi-sac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261230T030000Z
+DTEND:20261230T053000Z
+SUMMARY:NBA 76ers @ Kings – Temporada regular
+LOCATION:Sacramento (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261231-phi-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261231T020000Z
+DTEND:20261231T043000Z
+SUMMARY:NBA 76ers @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270102-phi-mil@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270102T010000Z
+DTEND:20270102T033000Z
+SUMMARY:NBA 76ers @ Bucks – Temporada regular
+LOCATION:Milwaukee (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270105-atl-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T000000Z
+DTEND:20270105T023000Z
+SUMMARY:NBA Hawks @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270107-okc-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T003000Z
+DTEND:20270107T030000Z
+SUMMARY:NBA Thunder @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270109-mia-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270109T000000Z
+DTEND:20270109T023000Z
+SUMMARY:NBA Heat @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-phi-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:NBA 76ers @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270113-was-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270113T010000Z
+DTEND:20270113T033000Z
+SUMMARY:NBA Wizards @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270115-bkn-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270115T000000Z
+DTEND:20270115T023000Z
+SUMMARY:NBA Nets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270116-min-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270116T173000Z
+DTEND:20270116T200000Z
+SUMMARY:NBA Timberwolves @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270118-phi-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270118T193000Z
+DTEND:20270118T220000Z
+SUMMARY:NBA 76ers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270120-ind-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270120T000000Z
+DTEND:20270120T023000Z
+SUMMARY:NBA Pacers @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270122-phi-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270122T003000Z
+DTEND:20270122T030000Z
+SUMMARY:NBA 76ers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-phi-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T220000Z
+DTEND:20270124T003000Z
+SUMMARY:NBA 76ers @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270126-lac-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270126T000000Z
+DTEND:20270126T023000Z
+SUMMARY:NBA Clippers @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270128-sac-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270128T000000Z
+DTEND:20270128T023000Z
+SUMMARY:NBA Kings @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270129-phi-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270129T010000Z
+DTEND:20270129T033000Z
+SUMMARY:NBA 76ers @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270130-phi-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270130T173000Z
+DTEND:20270130T200000Z
+SUMMARY:NBA 76ers @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270202-nop-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270202T000000Z
+DTEND:20270202T023000Z
+SUMMARY:NBA Pelicans @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270204-phi-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270204T010000Z
+DTEND:20270204T033000Z
+SUMMARY:NBA 76ers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-det-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:NBA Pistons @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270208-bos-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270208T000000Z
+DTEND:20270208T023000Z
+SUMMARY:NBA Celtics @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270209-bkn-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270209T000000Z
+DTEND:20270209T023000Z
+SUMMARY:NBA Nets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270212-nyk-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270212T000000Z
+DTEND:20270212T023000Z
+SUMMARY:NBA Knicks @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-phi-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T223000Z
+DTEND:20270214T010000Z
+SUMMARY:NBA 76ers @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270215-phi-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270215T193000Z
+DTEND:20270215T220000Z
+SUMMARY:NBA 76ers @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270218-phx-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+SUMMARY:NBA Suns @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270226-phi-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270226T003000Z
+DTEND:20270226T030000Z
+SUMMARY:NBA 76ers @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270228-phi-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270228T013000Z
+DTEND:20270228T040000Z
+SUMMARY:NBA 76ers @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270302-phi-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270302T000000Z
+DTEND:20270302T023000Z
+SUMMARY:NBA 76ers @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270304-cha-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270304T000000Z
+DTEND:20270304T023000Z
+SUMMARY:NBA Hornets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270305-lal-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:NBA Lakers @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270307-phi-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T180000Z
+DTEND:20270307T203000Z
+SUMMARY:NBA 76ers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270309-uta-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270309T000000Z
+DTEND:20270309T023000Z
+SUMMARY:NBA Jazz @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270312-phi-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270312T003000Z
+DTEND:20270312T030000Z
+SUMMARY:NBA 76ers @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270314-phi-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270314T013000Z
+DTEND:20270314T040000Z
+SUMMARY:NBA 76ers @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270315-tor-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270315T230000Z
+DTEND:20270316T013000Z
+SUMMARY:NBA Raptors @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270317-chi-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270317T230000Z
+DTEND:20270318T013000Z
+SUMMARY:NBA Bulls @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-phi-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T230000Z
+DTEND:20270319T013000Z
+SUMMARY:NBA 76ers @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-sas-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T233000Z
+DTEND:20270322T020000Z
+SUMMARY:NBA Spurs @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-phi-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T010000Z
+DTEND:20270324T033000Z
+SUMMARY:NBA 76ers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270325-phi-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:NBA 76ers @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270327-phi-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270327T020000Z
+DTEND:20270327T043000Z
+SUMMARY:NBA 76ers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270329-phi-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270329T020000Z
+DTEND:20270329T043000Z
+SUMMARY:NBA 76ers @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-gsw-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T230000Z
+DTEND:20270401T013000Z
+SUMMARY:NBA Warriors @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270402-phi-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270402T230000Z
+DTEND:20270403T013000Z
+SUMMARY:NBA 76ers @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-atl-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T170000Z
+DTEND:20270404T193000Z
+SUMMARY:NBA Hawks @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270406-phi-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270406T233000Z
+DTEND:20270407T020000Z
+SUMMARY:NBA 76ers @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270408-phi-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270408T230000Z
+DTEND:20270409T013000Z
+SUMMARY:NBA 76ers @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270411-cha-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:NBA Hornets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

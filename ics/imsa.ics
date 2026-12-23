@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMSA 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:imsa-2027-01-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:IMSA Corrida de 24 horas – 65ª Rolex 24 de Daytona
+LOCATION:Daytona (EUA)
+DESCRIPTION:Etapa 1 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:IMSA Corrida – 75ª 12 Horas de Sebring
+LOCATION:Sebring (EUA)
+DESCRIPTION:Etapa 2 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:IMSA Corrida – Long Beach
+LOCATION:Long Beach (EUA)
+DESCRIPTION:Etapa 3 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:IMSA Corrida – Laguna Seca
+LOCATION:Monterey (EUA)
+DESCRIPTION:Etapa 4 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:IMSA Corrida – Detroit
+LOCATION:Detroit (EUA)
+DESCRIPTION:Etapa 5 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IMSA Corrida – 6 Horas de Watkins Glen
+LOCATION:Watkins Glen (EUA)
+DESCRIPTION:Etapa 6 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:IMSA Corrida – Canadian Tire Motorsport Park
+LOCATION:Bowmanville (Canadá)
+DESCRIPTION:Etapa 7 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:IMSA Corrida – Road America
+LOCATION:Elkhart Lake (EUA)
+DESCRIPTION:Etapa 8 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-09-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:IMSA Corrida – Virginia International Raceway
+LOCATION:Alton (EUA)
+DESCRIPTION:Etapa 9 – IMSA WeatherTech 2027.\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC /
+  Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-10-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:IMSA Corrida – Indianápolis
+LOCATION:Indianápolis (EUA)
+DESCRIPTION:Etapa 10 – IMSA WeatherTech 2027.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC 
+ / Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-11-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:IMSA Corrida – 30º Petit Le Mans – final
+LOCATION:Road Atlanta (EUA)
+DESCRIPTION:Etapa 11 – IMSA WeatherTech 2027.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: NBC 
+ / Peacock.
+CATEGORIES:IMSA WeatherTech
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

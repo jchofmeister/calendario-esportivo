@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tênis – Calendário Esportivo
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:australian-open-2027-01-chave-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+SUMMARY:AO Chave principal – Torneio (1ª rodada à final)
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Torneio (1ª rodada à final) – Australian Open.\nHorário ai
+ nda não divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AO Final feminina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:AO Final masculina – Final de simples
+LOCATION:Melbourne Park\, Melbourne (Austrália)
+DESCRIPTION:Final de simples – Australian Open.\nHorário ainda não divu
+ lgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Australian Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-garros-2027-01-chave-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+SUMMARY:RG Chave principal – Torneio (1ª rodada à final)
+LOCATION:Stade Roland-Garros\, Paris (França)
+DESCRIPTION:Torneio (1ª rodada à final) – Roland-Garros.\nHorário aind
+ a não divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Roland-Garros
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-garros-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:RG Final feminina – Final de simples
+LOCATION:Stade Roland-Garros\, Paris (França)
+DESCRIPTION:Final de simples – Roland-Garros.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Roland-Garros
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-garros-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:RG Final masculina – Final de simples
+LOCATION:Stade Roland-Garros\, Paris (França)
+DESCRIPTION:Final de simples – Roland-Garros.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Roland-Garros
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-2027-01-chave-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wimbledon Chave principal – Torneio (1ª rodada à final)
+LOCATION:All England Club\, Londres (Inglaterra)
+DESCRIPTION:Torneio (1ª rodada à final) – Wimbledon.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Wimbledon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Wimbledon Final feminina – Final de simples
+LOCATION:All England Club\, Londres (Inglaterra)
+DESCRIPTION:Final de simples – Wimbledon.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Wimbledon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wimbledon Final masculina – Final de simples
+LOCATION:All England Club\, Londres (Inglaterra)
+DESCRIPTION:Final de simples – Wimbledon.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Wimbledon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-01-chave-principal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+SUMMARY:US Open Chave principal – Torneio (1ª rodada à final)
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Torneio (1ª rodada à final) – US Open (tênis).\nHorário a
+ inda não divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:US Open Final feminina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:US Open Final masculina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

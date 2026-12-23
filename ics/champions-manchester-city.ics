@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Champions 2027 – Manchester City
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ucl-2027-r7-lens-manchester-city@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Champions Lens x Manchester City – Fase de liga · Rodada 7
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 7 – UEFA Champions League.\nHorário o
+ ficial.\nOnde assistir: TNT Sports e HBO Max (a confirmar para 2027)\; SBT
+  (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r8-manchester-city-sporting@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Champions Manchester City x Sporting – Fase de liga · Rodada 8 (
+ 18 jogos simultâneos)
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 8 (18 jogos simultâneos) – UEFA Champ
+ ions League.\nHorário oficial.\nOnde assistir: TNT Sports e HBO Max (a co
+ nfirmar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-37-playoffs-ida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Champions Playoffs – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-38-playoffs-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Champions Playoffs – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-39-oitavas-ida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Champions Oitavas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-40-oitavas-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Champions Oitavas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-41-quartas-ida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Champions Quartas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-42-quartas-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Champions Quartas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-43-semifinal-ida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Champions Semifinal – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-44-semifinal-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Champions Semifinal – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-45-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Champions Final – Final
+LOCATION:Estádio Metropolitano\, Madri (Espanha)
+DESCRIPTION:Final – UEFA Champions League.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confirmar 
+ para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

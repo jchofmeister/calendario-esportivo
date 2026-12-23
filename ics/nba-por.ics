@@ -1,0 +1,798 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Portland Trail Blazers
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261222-por-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261222T003000Z
+DTEND:20261222T030000Z
+SUMMARY:NBA Trail Blazers @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261224-por-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA Trail Blazers @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261226-por-was@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261226T180000Z
+DTEND:20261226T203000Z
+SUMMARY:NBA Trail Blazers @ Wizards – Temporada regular
+LOCATION:Washington (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261228-por-det@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261228T000000Z
+DTEND:20261228T023000Z
+SUMMARY:NBA Trail Blazers @ Pistons – Temporada regular
+LOCATION:Detroit (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261230-bkn-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261230T030000Z
+DTEND:20261230T053000Z
+SUMMARY:NBA Nets @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270103-bos-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270103T030000Z
+DTEND:20270103T053000Z
+SUMMARY:NBA Celtics @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270105-nyk-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T030000Z
+DTEND:20270105T053000Z
+SUMMARY:NBA Knicks @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270107-por-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270107T010000Z
+DTEND:20270107T033000Z
+SUMMARY:NBA Trail Blazers @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270108-por-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T010000Z
+DTEND:20270108T033000Z
+SUMMARY:NBA Trail Blazers @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-cha-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T030000Z
+DTEND:20270110T053000Z
+SUMMARY:NBA Hornets @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270113-orl-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270113T030000Z
+DTEND:20270113T053000Z
+SUMMARY:NBA Magic @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270114-lal-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270114T030000Z
+DTEND:20270114T053000Z
+SUMMARY:NBA Lakers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270116-sac-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270116T030000Z
+DTEND:20270116T053000Z
+SUMMARY:NBA Kings @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270117-por-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270117T203000Z
+DTEND:20270117T230000Z
+SUMMARY:NBA Trail Blazers @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270120-por-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270120T003000Z
+DTEND:20270120T030000Z
+SUMMARY:NBA Trail Blazers @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-por-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T000000Z
+DTEND:20270121T023000Z
+SUMMARY:NBA Trail Blazers @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-por-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T000000Z
+DTEND:20270123T023000Z
+SUMMARY:NBA Trail Blazers @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270124-por-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270124T203000Z
+DTEND:20270124T230000Z
+SUMMARY:NBA Trail Blazers @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270127-was-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270127T030000Z
+DTEND:20270127T053000Z
+SUMMARY:NBA Wizards @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270128-gsw-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270128T030000Z
+DTEND:20270128T053000Z
+SUMMARY:NBA Warriors @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270201-por-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270201T010000Z
+DTEND:20270201T033000Z
+SUMMARY:NBA Trail Blazers @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270203-min-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270203T040000Z
+DTEND:20270203T063000Z
+SUMMARY:NBA Timberwolves @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270205-cle-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270205T030000Z
+DTEND:20270205T053000Z
+SUMMARY:NBA Cavaliers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-por-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T223000Z
+DTEND:20270207T010000Z
+SUMMARY:NBA Trail Blazers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270209-por-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270209T010000Z
+DTEND:20270209T033000Z
+SUMMARY:NBA Trail Blazers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270210-por-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270210T010000Z
+DTEND:20270210T033000Z
+SUMMARY:NBA Trail Blazers @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270212-por-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270212T010000Z
+DTEND:20270212T033000Z
+SUMMARY:NBA Trail Blazers @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-det-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T203000Z
+DTEND:20270213T230000Z
+SUMMARY:NBA Pistons @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270214-chi-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270214T203000Z
+DTEND:20270214T230000Z
+SUMMARY:NBA Bulls @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270217-nop-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270217T030000Z
+DTEND:20270217T053000Z
+SUMMARY:NBA Pelicans @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270219-ind-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270219T030000Z
+DTEND:20270219T053000Z
+SUMMARY:NBA Pacers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-dal-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T030000Z
+DTEND:20270227T053000Z
+SUMMARY:NBA Mavericks @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270301-por-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270301T033000Z
+DTEND:20270301T060000Z
+SUMMARY:NBA Trail Blazers @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270303-lac-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270303T040000Z
+DTEND:20270303T063000Z
+SUMMARY:NBA Clippers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270305-por-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:NBA Trail Blazers @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270306-por-tor@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270306T003000Z
+DTEND:20270306T030000Z
+SUMMARY:NBA Trail Blazers @ Raptors – Temporada regular
+LOCATION:Toronto (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270307-por-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T220000Z
+DTEND:20270308T003000Z
+SUMMARY:NBA Trail Blazers @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270310-por-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270310T040000Z
+DTEND:20270310T063000Z
+SUMMARY:NBA Trail Blazers @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270311-den-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270311T030000Z
+DTEND:20270311T053000Z
+SUMMARY:NBA Nuggets @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270314-lac-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270314T033000Z
+DTEND:20270314T060000Z
+SUMMARY:NBA Clippers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270317-lal-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270317T020000Z
+DTEND:20270317T043000Z
+SUMMARY:NBA Lakers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-mia-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T020000Z
+DTEND:20270318T043000Z
+SUMMARY:NBA Heat @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270320-por-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:NBA Trail Blazers @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-por-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T210000Z
+DTEND:20270321T233000Z
+SUMMARY:NBA Trail Blazers @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-tor-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T020000Z
+DTEND:20270324T043000Z
+SUMMARY:NBA Raptors @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270327-phi-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270327T020000Z
+DTEND:20270327T043000Z
+SUMMARY:NBA 76ers @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-mil-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T020000Z
+DTEND:20270328T043000Z
+SUMMARY:NBA Bucks @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-hou-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T030000Z
+DTEND:20270331T053000Z
+SUMMARY:NBA Rockets @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270403-uta-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T020000Z
+DTEND:20270403T043000Z
+SUMMARY:NBA Jazz @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-por-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:NBA Trail Blazers @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270408-dal-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270408T020000Z
+DTEND:20270408T043000Z
+SUMMARY:NBA Mavericks @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270410-por-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270410T003000Z
+DTEND:20270410T030000Z
+SUMMARY:NBA Trail Blazers @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270412-por-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:NBA Trail Blazers @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

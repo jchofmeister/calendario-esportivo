@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Liga 2027 – Levante
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:la-liga-2027-levante-valencia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Liga Levante x Valencia – Rodada 18
+LOCATION:Espanha
+DESCRIPTION:Rodada 18 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-madrid-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Liga Real Madrid x Levante – Rodada 19
+LOCATION:Espanha
+DESCRIPTION:Rodada 19 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-espanyol@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:La Liga Levante x Espanyol – Rodada 20
+LOCATION:Espanha
+DESCRIPTION:Rodada 20 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-athletic-club-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:La Liga Athletic Club x Levante – Rodada 21
+LOCATION:Espanha
+DESCRIPTION:Rodada 21 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-real-sociedad@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Liga Levante x Real Sociedad – Rodada 22
+LOCATION:Espanha
+DESCRIPTION:Rodada 22 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-elche-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:La Liga Elche x Levante – Rodada 23
+LOCATION:Espanha
+DESCRIPTION:Rodada 23 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-malaga@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:La Liga Levante x Málaga – Rodada 24
+LOCATION:Espanha
+DESCRIPTION:Rodada 24 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-barcelona-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:La Liga Barcelona x Levante – Rodada 25
+LOCATION:Espanha
+DESCRIPTION:Rodada 25 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-deportivo-la-coruna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Liga Levante x Deportivo La Coruña – Rodada 26
+LOCATION:Espanha
+DESCRIPTION:Rodada 26 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-valencia-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Liga Valencia x Levante – Rodada 27
+LOCATION:Espanha
+DESCRIPTION:Rodada 27 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-real-betis-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:La Liga Real Betis x Levante – Rodada 28
+LOCATION:Espanha
+DESCRIPTION:Rodada 28 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-osasuna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:La Liga Levante x Osasuna – Rodada 29
+LOCATION:Espanha
+DESCRIPTION:Rodada 29 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-rayo-vallecano@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:La Liga Levante x Rayo Vallecano – Rodada 30
+LOCATION:Espanha
+DESCRIPTION:Rodada 30 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-atletico-de-madrid-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:La Liga Atlético de Madrid x Levante – Rodada 31
+LOCATION:Espanha
+DESCRIPTION:Rodada 31 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-villarreal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:La Liga Levante x Villarreal – Rodada 32
+LOCATION:Espanha
+DESCRIPTION:Rodada 32 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-sevilla-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Liga Sevilla x Levante – Rodada 33
+LOCATION:Espanha
+DESCRIPTION:Rodada 33 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-real-madrid@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:La Liga Levante x Real Madrid – Rodada 34
+LOCATION:Espanha
+DESCRIPTION:Rodada 34 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-alaves-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:La Liga Alavés x Levante – Rodada 35
+LOCATION:Espanha
+DESCRIPTION:Rodada 35 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-getafe@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:La Liga Levante x Getafe – Rodada 36
+LOCATION:Espanha
+DESCRIPTION:Rodada 36 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-racing-santander-levante@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:La Liga Racing Santander x Levante – Rodada 37
+LOCATION:Espanha
+DESCRIPTION:Rodada 37 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-liga-2027-levante-celta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:La Liga Levante x Celta – Rodada 38
+LOCATION:Espanha
+DESCRIPTION:Rodada 38 – La Liga.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:La Liga
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WEC 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wec-2027-01-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:WEC Corrida – Qatar 1812 km
+LOCATION:Lusail (Catar)
+DESCRIPTION:Etapa 1 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:WEC Corrida – 6 Horas de Ímola
+LOCATION:Ímola (Itália)
+DESCRIPTION:Etapa 2 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:WEC Corrida – 6 Horas de Silverstone
+LOCATION:Silverstone (Reino Unido)
+DESCRIPTION:Etapa 3 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:WEC Corrida – 6 Horas de Spa-Francorchamps
+LOCATION:Spa (Bélgica)
+DESCRIPTION:Etapa 4 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-05-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:WEC Corrida de 24 horas – 95ª 24 Horas de Le Mans
+LOCATION:Le Mans (França)
+DESCRIPTION:Etapa 5 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:WEC Corrida – 6 Horas de São Paulo
+LOCATION:Interlagos\, São Paulo
+DESCRIPTION:Etapa 6 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:WEC Corrida – Lone Star Le Mans
+LOCATION:Austin (EUA)
+DESCRIPTION:Etapa 7 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:WEC Corrida – 6 Horas de Fuji
+LOCATION:Fuji (Japão)
+DESCRIPTION:Etapa 8 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-09-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:WEC Corrida – 8 Horas do Bahrein – final
+LOCATION:Sakhir (Bahrein)
+DESCRIPTION:Etapa 9 – WEC – Mundial de Endurance 2027.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: BandSports\; Bandpla
+ y / YouTube Esporte na Band.
+CATEGORIES:WEC – Mundial de Endurance
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

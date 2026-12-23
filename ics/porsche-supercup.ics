@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Porsche Supercup 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:porsche-supercup-2027-01-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Porsche Supercup Corrida – GP de Mônaco
+LOCATION:Monte Carlo
+DESCRIPTION:Etapa 1 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Porsche Supercup Corrida – GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 2 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Porsche Supercup Corrida – GP da Áustria
+LOCATION:Spielberg
+DESCRIPTION:Etapa 3 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Porsche Supercup Corrida – GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 4 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Porsche Supercup Corrida – GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 5 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Porsche Supercup Corrida – GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 6 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Porsche Supercup Corrida – GP da Espanha
+LOCATION:Madri
+DESCRIPTION:Etapa 7 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Porsche Supercup Corrida – GP da Turquia
+LOCATION:Istambul
+DESCRIPTION:Etapa 8 – Porsche Mobil 1 Supercup 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:Porsche Mobil 1 Supercup
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tour 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tour-de-france-2027-01-grande-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270726
+SUMMARY:Tour Grande volta – 21 etapas
+LOCATION:Edimburgo (Escócia) a Paris
+DESCRIPTION:21 etapas – Tour de France.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027
+ ).
+CATEGORIES:Tour de France
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-02-ultima-etapa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Tour Última etapa – Chegada final
+LOCATION:Edimburgo (Escócia) a Paris
+DESCRIPTION:Chegada final – Tour de France.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 
+ 2027).
+CATEGORIES:Tour de France
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

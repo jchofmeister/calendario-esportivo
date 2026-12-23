@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IOM TT 2027 (sem treinos)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:IOM TT Corrida – Superbike TT (6 voltas)
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 2 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:IOM TT Corrida – Supersport TT – corrida 1
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 3 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:IOM TT Corrida – Superstock TT + Sidecar TT 1
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 4 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:IOM TT Corrida – Supersport TT 2 + Sportbike TT 1
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 5 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:IOM TT Corrida – 100º Senior TT
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 6 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:IOM TT Corrida – Sidecar TT 2 + Sportbike TT 2
+LOCATION:Snaefell Mountain Course\, Ilha de Man
+DESCRIPTION:Etapa 7 – Isle of Man TT 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TT+ (streaming oficial).
+CATEGORIES:Isle of Man TT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

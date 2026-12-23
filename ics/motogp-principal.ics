@@ -1,0 +1,316 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MotoGP 2027 (só a corrida principal)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:motogp-2027-01-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T080000Z
+DTEND:20270307T090000Z
+SUMMARY:MotoGP Corrida – GP da Tailândia
+LOCATION:Buriram
+DESCRIPTION:Etapa 1 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:MotoGP Corrida – GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 2 – MotoGP 2027.\nHorário ainda não divulgado: o even
+ to marca o dia.\nOnde assistir: Brasil: a confirmar\; MotoGP VideoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T180000Z
+DTEND:20270404T190000Z
+SUMMARY:MotoGP Corrida – GP do Brasil
+LOCATION:Goiânia
+DESCRIPTION:Etapa 3 – MotoGP 2027.\nHorário oficial.\nOnde assistir: Bra
+ sil: a confirmar\; MotoGP VideoPass.
+CATEGORIES:MotoGP
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270411T180000Z
+DTEND:20270411T190000Z
+SUMMARY:MotoGP Corrida – GP da Argentina
+LOCATION:Buenos Aires
+DESCRIPTION:Etapa 4 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270425T200000Z
+DTEND:20270425T210000Z
+SUMMARY:MotoGP Corrida – GP das Américas
+LOCATION:Austin
+DESCRIPTION:Etapa 5 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270509T130000Z
+DTEND:20270509T140000Z
+SUMMARY:MotoGP Corrida – GP da Espanha
+LOCATION:Jerez
+DESCRIPTION:Etapa 6 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270516T130000Z
+DTEND:20270516T140000Z
+SUMMARY:MotoGP Corrida – GP da França
+LOCATION:Le Mans
+DESCRIPTION:Etapa 7 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270530T130000Z
+DTEND:20270530T140000Z
+SUMMARY:MotoGP Corrida – GP da Itália
+LOCATION:Mugello
+DESCRIPTION:Etapa 8 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-09-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270613T130000Z
+DTEND:20270613T140000Z
+SUMMARY:MotoGP Corrida – GP da Catalunha
+LOCATION:Barcelona
+DESCRIPTION:Etapa 9 – MotoGP 2027.\nHorário ESTIMADO: confirme na progra
+ mação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vid
+ eoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-10-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270627T130000Z
+DTEND:20270627T140000Z
+SUMMARY:MotoGP Corrida – GP da Holanda
+LOCATION:Assen
+DESCRIPTION:Etapa 10 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-11-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270711T130000Z
+DTEND:20270711T140000Z
+SUMMARY:MotoGP Corrida – GP da Alemanha
+LOCATION:Sachsenring
+DESCRIPTION:Etapa 11 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-12-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270718T130000Z
+DTEND:20270718T140000Z
+SUMMARY:MotoGP Corrida – GP da Tchéquia
+LOCATION:Brno
+DESCRIPTION:Etapa 12 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-13-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270815T140000Z
+DTEND:20270815T150000Z
+SUMMARY:MotoGP Corrida – GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 13 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-14-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270829T130000Z
+DTEND:20270829T140000Z
+SUMMARY:MotoGP Corrida – GP da Áustria
+LOCATION:Spielberg
+DESCRIPTION:Etapa 14 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-15-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270912T130000Z
+DTEND:20270912T140000Z
+SUMMARY:MotoGP Corrida – GP de San Marino
+LOCATION:Misano
+DESCRIPTION:Etapa 15 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-16-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270919T130000Z
+DTEND:20270919T140000Z
+SUMMARY:MotoGP Corrida – GP de Aragão
+LOCATION:MotorLand Aragón
+DESCRIPTION:Etapa 16 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-17-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271003T140000Z
+DTEND:20271003T150000Z
+SUMMARY:MotoGP Corrida – GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 17 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-18-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271017T060000Z
+DTEND:20271017T070000Z
+SUMMARY:MotoGP Corrida – GP do Japão
+LOCATION:Motegi
+DESCRIPTION:Etapa 18 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-19-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271024T070000Z
+DTEND:20271024T080000Z
+SUMMARY:MotoGP Corrida – GP da Malásia
+LOCATION:Sepang
+DESCRIPTION:Etapa 19 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-20-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271031T070000Z
+DTEND:20271031T080000Z
+SUMMARY:MotoGP Corrida – GP da Indonésia
+LOCATION:Mandalika
+DESCRIPTION:Etapa 20 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-21-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271114T043000Z
+DTEND:20271114T053000Z
+SUMMARY:MotoGP Corrida – GP da Austrália
+LOCATION:Adelaide
+DESCRIPTION:Etapa 21 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-22-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20271128T140000Z
+DTEND:20271128T150000Z
+SUMMARY:MotoGP Corrida – GP de Valência
+LOCATION:Valência
+DESCRIPTION:Etapa 22 – MotoGP 2027.\nHorário ESTIMADO: confirme na progr
+ amação oficial da etapa.\nOnde assistir: Brasil: a confirmar\; MotoGP Vi
+ deoPass.
+CATEGORIES:MotoGP
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

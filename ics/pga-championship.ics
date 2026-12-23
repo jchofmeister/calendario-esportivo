@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PGA 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pga-championship-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:PGA Torneio – Rodadas 1 a 4
+LOCATION:PGA Frisco\, Texas (EUA)
+DESCRIPTION:Rodadas 1 a 4 – PGA Championship.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar par
+ a 2027).
+CATEGORIES:PGA Championship
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-championship-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:PGA Rodada final – Domingo
+LOCATION:PGA Frisco\, Texas (EUA)
+DESCRIPTION:Domingo – PGA Championship.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027
+ ).
+CATEGORIES:PGA Championship
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

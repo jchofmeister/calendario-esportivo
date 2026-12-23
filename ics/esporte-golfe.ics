@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Golfe – Calendário Esportivo
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:masters-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Masters Torneio – Rodadas 1 a 4
+LOCATION:Augusta National\, Geórgia (EUA)
+DESCRIPTION:Rodadas 1 a 4 – The Masters.\nHorário ainda não divulgado: 
+ o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 202
+ 7).
+CATEGORIES:The Masters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:masters-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Masters Rodada final – Domingo
+LOCATION:Augusta National\, Geórgia (EUA)
+DESCRIPTION:Domingo – The Masters.\nHorário ainda não divulgado: o even
+ to marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:The Masters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-championship-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:PGA Torneio – Rodadas 1 a 4
+LOCATION:PGA Frisco\, Texas (EUA)
+DESCRIPTION:Rodadas 1 a 4 – PGA Championship.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar par
+ a 2027).
+CATEGORIES:PGA Championship
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-championship-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:PGA Rodada final – Domingo
+LOCATION:PGA Frisco\, Texas (EUA)
+DESCRIPTION:Domingo – PGA Championship.\nHorário ainda não divulgado: o
+  evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027
+ ).
+CATEGORIES:PGA Championship
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-golfe-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:US Open Torneio – Rodadas 1 a 4
+LOCATION:Pebble Beach\, Califórnia (EUA)
+DESCRIPTION:Rodadas 1 a 4 – US Open (golfe).\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para
+  2027).
+CATEGORIES:US Open (golfe)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-golfe-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:US Open Rodada final – Domingo
+LOCATION:Pebble Beach\, Califórnia (EUA)
+DESCRIPTION:Domingo – US Open (golfe).\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027)
+ .
+CATEGORIES:US Open (golfe)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-open-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Open Torneio – Rodadas 1 a 4
+LOCATION:Old Course\, St Andrews (Escócia)
+DESCRIPTION:Rodadas 1 a 4 – The Open.\nHorário ainda não divulgado: o e
+ vento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:The Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-open-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Open Rodada final – Domingo
+LOCATION:Old Course\, St Andrews (Escócia)
+DESCRIPTION:Domingo – The Open.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:The Open
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

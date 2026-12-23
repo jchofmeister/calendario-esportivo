@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DTM 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dtm-2027-01-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:DTM Corrida 1 – Red Bull Ring
+LOCATION:Spielberg (Áustria)
+DESCRIPTION:Etapa 1 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-01-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:DTM Corrida 2 – Red Bull Ring
+LOCATION:Spielberg (Áustria)
+DESCRIPTION:Etapa 1 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-02-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:DTM Corrida 1 – Oschersleben
+LOCATION:Oschersleben (Alemanha)
+DESCRIPTION:Etapa 2 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-02-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:DTM Corrida 2 – Oschersleben
+LOCATION:Oschersleben (Alemanha)
+DESCRIPTION:Etapa 2 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-03-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:DTM Corrida 1 – Lausitzring
+LOCATION:Klettwitz (Alemanha)
+DESCRIPTION:Etapa 3 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-03-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:DTM Corrida 2 – Lausitzring
+LOCATION:Klettwitz (Alemanha)
+DESCRIPTION:Etapa 3 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-04-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:DTM Corrida 1 – Norisring
+LOCATION:Nuremberg (Alemanha)
+DESCRIPTION:Etapa 4 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-04-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:DTM Corrida 2 – Norisring
+LOCATION:Nuremberg (Alemanha)
+DESCRIPTION:Etapa 4 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-05-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:DTM Corrida 1 – Zandvoort
+LOCATION:Zandvoort (Holanda)
+DESCRIPTION:Etapa 5 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-05-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:DTM Corrida 2 – Zandvoort
+LOCATION:Zandvoort (Holanda)
+DESCRIPTION:Etapa 5 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-06-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:DTM Corrida 1 – Nürburgring
+LOCATION:Nürburg (Alemanha)
+DESCRIPTION:Etapa 6 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-06-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:DTM Corrida 2 – Nürburgring
+LOCATION:Nürburg (Alemanha)
+DESCRIPTION:Etapa 6 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-07-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:DTM Corrida 1 – Sachsenring
+LOCATION:Hohenstein-Ernstthal (Alemanha)
+DESCRIPTION:Etapa 7 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-07-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:DTM Corrida 2 – Sachsenring
+LOCATION:Hohenstein-Ernstthal (Alemanha)
+DESCRIPTION:Etapa 7 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-08-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:DTM Corrida 1 – Hockenheimring – final
+LOCATION:Hockenheim (Alemanha)
+DESCRIPTION:Etapa 8 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-08-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:DTM Corrida 2 – Hockenheimring – final
+LOCATION:Hockenheim (Alemanha)
+DESCRIPTION:Etapa 8 – DTM 2027.\nHorário ainda não divulgado: o evento 
+ marca o dia.\nOnde assistir: Brasil: a confirmar\; Alemanha: ProSieben / J
+ oyn.
+CATEGORIES:DTM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

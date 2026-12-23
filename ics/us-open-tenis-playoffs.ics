@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Open 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:us-open-tenis-2027-02-final-feminina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:US Open Final feminina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-tenis-2027-03-final-masculina@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:US Open Final masculina – Final de simples
+LOCATION:Flushing Meadows\, Nova York (EUA)
+DESCRIPTION:Final de simples – US Open (tênis).\nHorário ainda não div
+ ulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:US Open (tênis)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

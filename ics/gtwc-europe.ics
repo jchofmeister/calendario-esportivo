@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GTWC Europe 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gtwc-europe-2027-01-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:GTWC Europe Corrida – Paul Ricard (Endurance)
+LOCATION:Le Castellet (França)
+DESCRIPTION:Etapa 1 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:GTWC Europe Corrida – Brands Hatch (Sprint)
+LOCATION:Brands Hatch (Reino Unido)
+DESCRIPTION:Etapa 2 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:GTWC Europe Corrida – Ímola (Endurance)
+LOCATION:Ímola (Itália)
+DESCRIPTION:Etapa 3 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-04-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:GTWC Europe Corrida de 24 horas – CrowdStrike 24 Horas de Spa
+LOCATION:Spa (Bélgica)
+DESCRIPTION:Etapa 4 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:GTWC Europe Corrida – Misano (Sprint)
+LOCATION:Misano (Itália)
+DESCRIPTION:Etapa 5 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:GTWC Europe Corrida – Magny-Cours (Sprint)
+LOCATION:Magny-Cours (França)
+DESCRIPTION:Etapa 6 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:GTWC Europe Corrida – Nürburgring (Endurance)
+LOCATION:Nürburg (Alemanha)
+DESCRIPTION:Etapa 7 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:GTWC Europe Corrida – Zandvoort (Sprint)
+LOCATION:Zandvoort (Holanda)
+DESCRIPTION:Etapa 8 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-09-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:GTWC Europe Corrida – Hungaroring (Sprint)
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Etapa 9 – GT World Challenge Europe 2027.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofici
+ al).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-10-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:GTWC Europe Corrida – Barcelona (Endurance) – final
+LOCATION:Barcelona (Espanha)
+DESCRIPTION:Etapa 10 – GT World Challenge Europe 2027.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: GT World (YouTube ofi
+ cial).
+CATEGORIES:GT World Challenge Europe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

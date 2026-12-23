@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:24h Nürburgring 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:24h-nurburgring-2027-01-corrida-de-24-horas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:24h Nürburgring Corrida de 24 horas – ADAC RAVENOL 24h Nürburgr
+ ing (centenário da pista)
+LOCATION:Nordschleife\, Nürburg (Alemanha)
+DESCRIPTION:Etapa 1 – 24 Horas de Nürburgring 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; Tr
+ ansmissão oficial no YouTube.
+CATEGORIES:24 Horas de Nürburgring
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

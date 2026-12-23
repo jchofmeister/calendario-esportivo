@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertadores 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:libertadores-2027-05-semifinal-ida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Libertadores Semifinal – ida – Semifinais
+LOCATION:
+DESCRIPTION:Semifinais – Copa Libertadores.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: TV Globo e Globoplay (a confirmar
+  para 2027)\; ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:Copa Libertadores
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-2027-06-semifinal-volta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Libertadores Semifinal – volta – Semifinais
+LOCATION:
+DESCRIPTION:Semifinais – Copa Libertadores.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: TV Globo e Globoplay (a confirmar
+  para 2027)\; ESPN e Disney+ (a confirmar para 2027).
+CATEGORIES:Copa Libertadores
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-2027-07-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Libertadores Final – Final em jogo único (sede a definir)
+LOCATION:
+DESCRIPTION:Final em jogo único (sede a definir) – Copa Libertadores.\nH
+ orário ainda não divulgado: o evento marca o dia.\nOnde assistir: TV Glo
+ bo e Globoplay (a confirmar para 2027)\; ESPN e Disney+ (a confirmar para 
+ 2027).
+CATEGORIES:Copa Libertadores
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

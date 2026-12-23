@@ -1,0 +1,784 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Memphis Grizzlies
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261222-mem-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261222T010000Z
+DTEND:20261222T033000Z
+SUMMARY:NBA Grizzlies @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261224-tor-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T010000Z
+DTEND:20261224T033000Z
+SUMMARY:NBA Raptors @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261227-mem-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261227T033000Z
+DTEND:20261227T060000Z
+SUMMARY:NBA Grizzlies @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261228-mem-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261228T020000Z
+DTEND:20261228T043000Z
+SUMMARY:NBA Grizzlies @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261230-sas-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+SUMMARY:NBA Spurs @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270103-mem-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270103T230000Z
+DTEND:20270104T013000Z
+SUMMARY:NBA Grizzlies @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270106-mem-mia@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T003000Z
+DTEND:20270106T030000Z
+SUMMARY:NBA Grizzlies @ Heat – Temporada regular
+LOCATION:Miami (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270108-mem-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T013000Z
+DTEND:20270108T040000Z
+SUMMARY:NBA Grizzlies @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270109-mem-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270109T010000Z
+DTEND:20270109T033000Z
+SUMMARY:NBA Grizzlies @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270110-dal-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:NBA Mavericks @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270113-dal-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270113T010000Z
+DTEND:20270113T033000Z
+SUMMARY:NBA Mavericks @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270115-mem-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270115T020000Z
+DTEND:20270115T043000Z
+SUMMARY:NBA Grizzlies @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270117-cle-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270117T010000Z
+DTEND:20270117T033000Z
+SUMMARY:NBA Cavaliers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270119-hou-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270119T003000Z
+DTEND:20270119T030000Z
+SUMMARY:NBA Rockets @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-mem-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T020000Z
+DTEND:20270121T043000Z
+SUMMARY:NBA Grizzlies @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-mem-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:NBA Grizzlies @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270126-min-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270126T010000Z
+DTEND:20270126T033000Z
+SUMMARY:NBA Timberwolves @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270129-mem-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270129T010000Z
+DTEND:20270129T033000Z
+SUMMARY:NBA Grizzlies @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270131-mem-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270131T023000Z
+DTEND:20270131T050000Z
+SUMMARY:NBA Grizzlies @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270202-mem-mil@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270202T010000Z
+DTEND:20270202T033000Z
+SUMMARY:NBA Grizzlies @ Bucks – Temporada regular
+LOCATION:Milwaukee (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270204-phi-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270204T010000Z
+DTEND:20270204T033000Z
+SUMMARY:NBA 76ers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-por-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T223000Z
+DTEND:20270207T010000Z
+SUMMARY:NBA Trail Blazers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270209-por-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270209T010000Z
+DTEND:20270209T033000Z
+SUMMARY:NBA Trail Blazers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270211-orl-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270211T010000Z
+DTEND:20270211T033000Z
+SUMMARY:NBA Magic @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-lac-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:NBA Clippers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270216-nyk-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270216T010000Z
+DTEND:20270216T033000Z
+SUMMARY:NBA Knicks @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270218-sas-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270218T010000Z
+DTEND:20270218T033000Z
+SUMMARY:NBA Spurs @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270219-bos-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270219T010000Z
+DTEND:20270219T033000Z
+SUMMARY:NBA Celtics @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-mem-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T010000Z
+DTEND:20270227T033000Z
+SUMMARY:NBA Grizzlies @ Spurs – Temporada regular
+LOCATION:Austin\, Texas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270228-sac-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270228T010000Z
+DTEND:20270228T033000Z
+SUMMARY:NBA Kings @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270303-mem-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270303T003000Z
+DTEND:20270303T030000Z
+SUMMARY:NBA Grizzlies @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270305-mem-atl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270305T003000Z
+DTEND:20270305T030000Z
+SUMMARY:NBA Grizzlies @ Hawks – Temporada regular
+LOCATION:Atlanta (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270307-nop-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270307T010000Z
+DTEND:20270307T033000Z
+SUMMARY:NBA Pelicans @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270309-atl-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270309T010000Z
+DTEND:20270309T033000Z
+SUMMARY:NBA Hawks @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270310-mem-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270310T010000Z
+DTEND:20270310T033000Z
+SUMMARY:NBA Grizzlies @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270312-mem-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270312T003000Z
+DTEND:20270312T030000Z
+SUMMARY:NBA Grizzlies @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270314-mem-chi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:NBA Grizzlies @ Bulls – Temporada regular
+LOCATION:Chicago (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270316-phx-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270316T000000Z
+DTEND:20270316T023000Z
+SUMMARY:NBA Suns @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-mem-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T020000Z
+DTEND:20270318T043000Z
+SUMMARY:NBA Grizzlies @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270319-mem-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270319T023000Z
+DTEND:20270319T050000Z
+SUMMARY:NBA Grizzlies @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270321-okc-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270321T000000Z
+DTEND:20270321T023000Z
+SUMMARY:NBA Thunder @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270323-cha-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270323T000000Z
+DTEND:20270323T023000Z
+SUMMARY:NBA Hornets @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-mem-ind@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T230000Z
+DTEND:20270325T013000Z
+SUMMARY:NBA Grizzlies @ Pacers – Temporada regular
+LOCATION:Indiana (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270326-chi-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270326T000000Z
+DTEND:20270326T023000Z
+SUMMARY:NBA Bulls @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-mem-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T190000Z
+DTEND:20270328T213000Z
+SUMMARY:NBA Grizzlies @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-lal-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T000000Z
+DTEND:20270331T023000Z
+SUMMARY:NBA Lakers @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270403-mem-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T003000Z
+DTEND:20270403T030000Z
+SUMMARY:NBA Grizzlies @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-mem-den@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T210000Z
+DTEND:20270404T233000Z
+SUMMARY:NBA Grizzlies @ Nuggets – Temporada regular
+LOCATION:Denver (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270407-det-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270407T000000Z
+DTEND:20270407T023000Z
+SUMMARY:NBA Pistons @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270408-was-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270408T000000Z
+DTEND:20270408T023000Z
+SUMMARY:NBA Wizards @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270410-mem-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270410T020000Z
+DTEND:20270410T043000Z
+SUMMARY:NBA Grizzlies @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270412-mem-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:NBA Grizzlies @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

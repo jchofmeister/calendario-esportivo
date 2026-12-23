@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seleção 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:selecao-2027-01-data-fifa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270331
+SUMMARY:Seleção Data FIFA – Dois amistosos (adversários a definir)
+LOCATION:
+DESCRIPTION:Dois amistosos (adversários a definir) – Seleção Brasileir
+ a.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: T
+ V Globo e Globoplay\; SporTV.
+CATEGORIES:Seleção Brasileira
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:selecao-2027-02-data-fifa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270616
+SUMMARY:Seleção Data FIFA – Janela de junho (adversários a definir)
+LOCATION:
+DESCRIPTION:Janela de junho (adversários a definir) – Seleção Brasilei
+ ra.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ TV Globo e Globoplay\; SporTV.
+CATEGORIES:Seleção Brasileira
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:selecao-2027-03-data-fifa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20271006
+SUMMARY:Seleção Data FIFA – Janela de setembro/outubro
+LOCATION:
+DESCRIPTION:Janela de setembro/outubro – Seleção Brasileira.\nHorário 
+ ainda não divulgado: o evento marca o dia.\nOnde assistir: TV Globo e Glo
+ boplay\; SporTV.
+CATEGORIES:Seleção Brasileira
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:selecao-2027-04-data-fifa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271117
+SUMMARY:Seleção Data FIFA – Janela de novembro
+LOCATION:
+DESCRIPTION:Janela de novembro – Seleção Brasileira.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: TV Globo e Globoplay\
+ ; SporTV.
+CATEGORIES:Seleção Brasileira
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

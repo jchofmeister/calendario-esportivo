@@ -1,0 +1,784 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 2027 – Houston Rockets
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nba-20261224-hou-phi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA Rockets @ 76ers – Temporada regular
+LOCATION:Philadelphia (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261227-okc-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261227T203000Z
+DTEND:20261227T230000Z
+SUMMARY:NBA Thunder @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261230-hou-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261230T033000Z
+DTEND:20261230T060000Z
+SUMMARY:NBA Rockets @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20261231-hou-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20261231T030000Z
+DTEND:20261231T053000Z
+SUMMARY:NBA Rockets @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270102-dal-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270102T013000Z
+DTEND:20270102T040000Z
+SUMMARY:NBA Mavericks @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270104-cle-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270104T000000Z
+DTEND:20270104T023000Z
+SUMMARY:NBA Cavaliers @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270106-min-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270106T010000Z
+DTEND:20270106T033000Z
+SUMMARY:NBA Timberwolves @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270108-mem-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270108T013000Z
+DTEND:20270108T040000Z
+SUMMARY:NBA Grizzlies @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270109-hou-bkn@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270109T230000Z
+DTEND:20270110T013000Z
+SUMMARY:NBA Rockets @ Nets – Temporada regular
+LOCATION:Brooklyn (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270112-hou-bos@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270112T003000Z
+DTEND:20270112T030000Z
+SUMMARY:NBA Rockets @ Celtics – Temporada regular
+LOCATION:Boston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270114-hou-okc@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270114T023000Z
+DTEND:20270114T050000Z
+SUMMARY:NBA Rockets @ Thunder – Temporada regular
+LOCATION:Oklahoma City (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270116-was-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270116T013000Z
+DTEND:20270116T040000Z
+SUMMARY:NBA Wizards @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270117-det-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270117T013000Z
+DTEND:20270117T040000Z
+SUMMARY:NBA Pistons @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270119-hou-mem@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270119T003000Z
+DTEND:20270119T030000Z
+SUMMARY:NBA Rockets @ Grizzlies – Temporada regular
+LOCATION:Memphis (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
+ .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
+  NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270121-hou-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270121T010000Z
+DTEND:20270121T033000Z
+SUMMARY:NBA Rockets @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270123-hou-cha@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270123T000000Z
+DTEND:20270123T023000Z
+SUMMARY:NBA Rockets @ Hornets – Temporada regular
+LOCATION:Charlotte (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270124-hou-orl@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270124T230000Z
+DTEND:20270125T013000Z
+SUMMARY:NBA Rockets @ Magic – Temporada regular
+LOCATION:Orlando (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270127-hou-sas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270127T010000Z
+DTEND:20270127T033000Z
+SUMMARY:NBA Rockets @ Spurs – Temporada regular
+LOCATION:San Antonio (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270128-nop-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270128T013000Z
+DTEND:20270128T040000Z
+SUMMARY:NBA Pelicans @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270130-orl-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270130T013000Z
+DTEND:20270130T040000Z
+SUMMARY:NBA Magic @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270201-hou-dal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270201T013000Z
+DTEND:20270201T040000Z
+SUMMARY:NBA Rockets @ Mavericks – Temporada regular
+LOCATION:Dallas (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270204-uta-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270204T023000Z
+DTEND:20270204T050000Z
+SUMMARY:NBA Jazz @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270206-hou-phx@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270206T020000Z
+DTEND:20270206T043000Z
+SUMMARY:NBA Rockets @ Suns – Temporada regular
+LOCATION:Phoenix (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270208-hou-sac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270208T033000Z
+DTEND:20270208T060000Z
+SUMMARY:NBA Rockets @ Kings – Temporada regular
+LOCATION:Sacramento (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270210-hou-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270210T030000Z
+DTEND:20270210T053000Z
+SUMMARY:NBA Rockets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270212-sac-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270212T013000Z
+DTEND:20270212T040000Z
+SUMMARY:NBA Kings @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270213-hou-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:NBA Rockets @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270214-den-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270214T190000Z
+DTEND:20270214T213000Z
+SUMMARY:NBA Nuggets @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
+ l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
+ e NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270217-hou-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270217T040000Z
+DTEND:20270217T063000Z
+SUMMARY:NBA Rockets @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270219-hou-lal@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270219T030000Z
+DTEND:20270219T053000Z
+SUMMARY:NBA Rockets @ Lakers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270227-cha-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270227T013000Z
+DTEND:20270227T040000Z
+SUMMARY:NBA Hornets @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270301-mia-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270301T023000Z
+DTEND:20270301T050000Z
+SUMMARY:NBA Heat @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270302-gsw-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270302T013000Z
+DTEND:20270302T040000Z
+SUMMARY:NBA Warriors @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270304-nop-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270304T013000Z
+DTEND:20270304T040000Z
+SUMMARY:NBA Pelicans @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270306-sas-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270306T023000Z
+DTEND:20270306T050000Z
+SUMMARY:NBA Spurs @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270308-hou-gsw@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270308T030000Z
+DTEND:20270308T053000Z
+SUMMARY:NBA Rockets @ Warriors – Temporada regular
+LOCATION:Golden State (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270309-hou-lac@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270309T033000Z
+DTEND:20270309T060000Z
+SUMMARY:NBA Rockets @ Clippers – Temporada regular
+LOCATION:Los Angeles (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270311-hou-uta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270311T020000Z
+DTEND:20270311T043000Z
+SUMMARY:NBA Rockets @ Jazz – Temporada regular
+LOCATION:Utah (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270313-ind-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270313T223000Z
+DTEND:20270314T010000Z
+SUMMARY:NBA Pacers @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
+ ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
+ ouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270317-sas-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270317T003000Z
+DTEND:20270317T030000Z
+SUMMARY:NBA Spurs @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270318-bkn-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270318T003000Z
+DTEND:20270318T030000Z
+SUMMARY:NBA Nets @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270320-hou-nop@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270320T000000Z
+DTEND:20270320T023000Z
+SUMMARY:NBA Rockets @ Pelicans – Temporada regular
+LOCATION:New Orleans (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270322-hou-cle@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270322T230000Z
+DTEND:20270323T013000Z
+SUMMARY:NBA Rockets @ Cavaliers – Temporada regular
+LOCATION:Cleveland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270324-hou-nyk@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270324T233000Z
+DTEND:20270325T020000Z
+SUMMARY:NBA Rockets @ Knicks – Temporada regular
+LOCATION:New York (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270325-hou-det@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:NBA Rockets @ Pistons – Temporada regular
+LOCATION:Detroit (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270328-lal-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270328T190000Z
+DTEND:20270328T213000Z
+SUMMARY:NBA Lakers @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
+ \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
+ NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270331-hou-por@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270331T030000Z
+DTEND:20270331T053000Z
+SUMMARY:NBA Rockets @ Trail Blazers – Temporada regular
+LOCATION:Portland (EUA)
+DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
+ nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
+ BA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270403-mem-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270403T003000Z
+DTEND:20270403T030000Z
+SUMMARY:NBA Grizzlies @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270404-chi-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270404T200000Z
+DTEND:20270404T223000Z
+SUMMARY:NBA Bulls @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270408-sac-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270408T003000Z
+DTEND:20270408T030000Z
+SUMMARY:NBA Kings @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270410-por-hou@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270410T003000Z
+DTEND:20270410T030000Z
+SUMMARY:NBA Trail Blazers @ Rockets – Temporada regular
+LOCATION:Houston (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-20270412-hou-min@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:NBA Rockets @ Timberwolves – Temporada regular
+LOCATION:Minnesota (EUA)
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
+ selecionados).
+CATEGORIES:NBA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-803-play-in@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
+LOCATION:EUA
+DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
+ frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
+ League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
+LOCATION:EUA
+DESCRIPTION:Playoffs 2027 – 1ª rodada – NBA.\nChaveamento e horários 
+ definidos após o play-in. Finais em junho.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA
+  League Pass\; YouTube NBA Brasil (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2027-finais-jogo1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270604T003000Z
+DTEND:20270604T030000Z
+SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
+LOCATION:A definir (EUA)
+DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
+ da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
+ .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
+ sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
+ l (jogos selecionados).
+CATEGORIES:NBA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

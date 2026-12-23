@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa Truck 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:copa-truck-2027-01-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Copa Truck Corridas – Etapa Santa Cruz do Sul (RS)
+LOCATION:Santa Cruz do Sul (RS)
+DESCRIPTION:Etapa 1 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-02-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Copa Truck Corridas – Etapa Cascavel (PR)
+LOCATION:Cascavel (PR)
+DESCRIPTION:Etapa 2 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-03-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Copa Truck Corridas – Etapa Chapecó (SC)
+LOCATION:Chapecó (SC)
+DESCRIPTION:Etapa 3 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-04-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Copa Truck Corridas – Etapa Interlagos (SP)
+LOCATION:Interlagos (SP)
+DESCRIPTION:Etapa 4 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-05-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Copa Truck Corridas – Etapa Cuiabá (MT)
+LOCATION:Cuiabá (MT)
+DESCRIPTION:Etapa 5 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-06-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Copa Truck Corridas – Etapa Tarumã\, Viamão (RS)
+LOCATION:Tarumã\, Viamão (RS)
+DESCRIPTION:Etapa 6 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-07-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Copa Truck Corridas – Etapa Curvelo (MG)
+LOCATION:Curvelo (MG)
+DESCRIPTION:Etapa 7 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-08-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Copa Truck Corridas – Etapa Londrina (PR) – a confirmar
+LOCATION:Londrina (PR)
+DESCRIPTION:Etapa 8 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-truck-2027-09-corridas@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Copa Truck Corridas – Etapa Goiânia (GO) – Grande Final
+LOCATION:Goiânia (GO)
+DESCRIPTION:Etapa 9 – Copa Truck 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: Canal Acelerados (YouTube).
+CATEGORIES:Copa Truck
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

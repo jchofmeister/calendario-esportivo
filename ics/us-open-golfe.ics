@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Open 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:us-open-golfe-2027-01-torneio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:US Open Torneio – Rodadas 1 a 4
+LOCATION:Pebble Beach\, Califórnia (EUA)
+DESCRIPTION:Rodadas 1 a 4 – US Open (golfe).\nHorário ainda não divulga
+ do: o evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para
+  2027).
+CATEGORIES:US Open (golfe)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-open-golfe-2027-02-rodada-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:US Open Rodada final – Domingo
+LOCATION:Pebble Beach\, Califórnia (EUA)
+DESCRIPTION:Domingo – US Open (golfe).\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: ESPN e Disney+ (a confirmar para 2027)
+ .
+CATEGORIES:US Open (golfe)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

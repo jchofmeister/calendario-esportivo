@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F1 Academy 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f1-academy-2027-01-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:F1 Academy Corrida 1 – GP da Arábia Saudita
+LOCATION:Jeddah
+DESCRIPTION:Etapa 1 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-01-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:F1 Academy Corrida 2 – GP da Arábia Saudita
+LOCATION:Jeddah
+DESCRIPTION:Etapa 1 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-02-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:F1 Academy Corrida 1 – GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 2 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-02-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:F1 Academy Corrida 2 – GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 2 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-03-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:F1 Academy Corrida 1 – GP do Canadá
+LOCATION:Montreal
+DESCRIPTION:Etapa 3 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-03-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F1 Academy Corrida 2 – GP do Canadá
+LOCATION:Montreal
+DESCRIPTION:Etapa 3 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-04-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:F1 Academy Corrida 1 – GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 4 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-04-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:F1 Academy Corrida 2 – GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 4 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-05-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:F1 Academy Corrida 1 – GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 5 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-05-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:F1 Academy Corrida 2 – GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 5 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-06-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:F1 Academy Corrida 1 – GP dos Estados Unidos
+LOCATION:Austin
+DESCRIPTION:Etapa 6 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-06-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:F1 Academy Corrida 2 – GP dos Estados Unidos
+LOCATION:Austin
+DESCRIPTION:Etapa 6 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-corrida-1@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:F1 Academy Corrida 1 – GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 7 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-corrida-2@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:F1 Academy Corrida 2 – GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 7 – F1 Academy 2027.\nHorário ainda não divulgado: o 
+ evento marca o dia.\nOnde assistir: F1 TV Pro.
+CATEGORIES:F1 Academy
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

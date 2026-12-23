@@ -1,0 +1,340 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serie A 2027 – Genoa
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:serie-a-2027-cagliari-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Serie A Cagliari x Genoa – Rodada 17
+LOCATION:Itália
+DESCRIPTION:Rodada 17 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-monza@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Serie A Genoa x Monza – Rodada 18
+LOCATION:Itália
+DESCRIPTION:Rodada 18 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-bologna-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Serie A Bologna x Genoa – Rodada 19
+LOCATION:Itália
+DESCRIPTION:Rodada 19 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-juventus-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Serie A Juventus x Genoa – Rodada 20
+LOCATION:Itália
+DESCRIPTION:Rodada 20 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-parma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Serie A Genoa x Parma – Rodada 21
+LOCATION:Itália
+DESCRIPTION:Rodada 21 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-lecce@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Serie A Genoa x Lecce – Rodada 22
+LOCATION:Itália
+DESCRIPTION:Rodada 22 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-venezia-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Serie A Venezia x Genoa – Rodada 23
+LOCATION:Itália
+DESCRIPTION:Rodada 23 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-atalanta@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Serie A Genoa x Atalanta – Rodada 24
+LOCATION:Itália
+DESCRIPTION:Rodada 24 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-milan-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Serie A Milan x Genoa – Rodada 25
+LOCATION:Itália
+DESCRIPTION:Rodada 25 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-lazio@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Serie A Genoa x Lazio – Rodada 26
+LOCATION:Itália
+DESCRIPTION:Rodada 26 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-monza-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Serie A Monza x Genoa – Rodada 27
+LOCATION:Itália
+DESCRIPTION:Rodada 27 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-roma@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Serie A Genoa x Roma – Rodada 28
+LOCATION:Itália
+DESCRIPTION:Rodada 28 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-fiorentina-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Serie A Fiorentina x Genoa – Rodada 29
+LOCATION:Itália
+DESCRIPTION:Rodada 29 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-inter-de-milao@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Serie A Genoa x Inter de Milão – Rodada 30
+LOCATION:Itália
+DESCRIPTION:Rodada 30 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-frosinone-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Serie A Frosinone x Genoa – Rodada 31
+LOCATION:Itália
+DESCRIPTION:Rodada 31 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-torino-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Serie A Torino x Genoa – Rodada 32
+LOCATION:Itália
+DESCRIPTION:Rodada 32 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-sassuolo@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Serie A Genoa x Sassuolo – Rodada 33
+LOCATION:Itália
+DESCRIPTION:Rodada 33 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-udinese-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Serie A Udinese x Genoa – Rodada 34
+LOCATION:Itália
+DESCRIPTION:Rodada 34 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-cagliari@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Serie A Genoa x Cagliari – Rodada 35
+LOCATION:Itália
+DESCRIPTION:Rodada 35 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Serie A Napoli x Genoa – Rodada 36
+LOCATION:Itália
+DESCRIPTION:Rodada 36 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-genoa-bologna@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Serie A Genoa x Bologna – Rodada 37
+LOCATION:Itália
+DESCRIPTION:Rodada 37 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-como-genoa@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Serie A Como x Genoa – Rodada 38
+LOCATION:Itália
+DESCRIPTION:Rodada 38 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

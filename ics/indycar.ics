@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IndyCar 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:indycar-2027-01-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:IndyCar Corrida – GP de St. Petersburg
+LOCATION:St. Petersburg (EUA)
+DESCRIPTION:Etapa 1 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-02-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:IndyCar Corrida – Phoenix
+LOCATION:Phoenix Raceway (EUA)
+DESCRIPTION:Etapa 2 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-03-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:IndyCar Corrida – GP de Arlington
+LOCATION:Arlington (EUA)
+DESCRIPTION:Etapa 3 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-04-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:IndyCar Corrida – Alabama
+LOCATION:Barber Motorsports Park (EUA)
+DESCRIPTION:Etapa 4 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-05-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:IndyCar Corrida – GP de Long Beach
+LOCATION:Long Beach (EUA)
+DESCRIPTION:Etapa 5 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-06-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:IndyCar Corrida – Kansas
+LOCATION:Kansas Speedway (EUA)
+DESCRIPTION:Etapa 6 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-07-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:IndyCar Corrida – Sonsio GP (misto de Indianápolis)
+LOCATION:Indianápolis (EUA)
+DESCRIPTION:Etapa 7 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IndyCar Corrida – 111ª 500 Milhas de Indianápolis
+LOCATION:Indianapolis Motor Speedway (EUA)
+DESCRIPTION:Etapa 8 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-09-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:IndyCar Corrida – GP de Detroit
+LOCATION:Detroit (EUA)
+DESCRIPTION:Etapa 9 – IndyCar Series 2027.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-10-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:IndyCar Corrida – Illinois
+LOCATION:World Wide Technology Raceway (EUA)
+DESCRIPTION:Etapa 10 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-11-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IndyCar Corrida – Road America
+LOCATION:Elkhart Lake (EUA)
+DESCRIPTION:Etapa 11 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-12-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:IndyCar Corrida – Mid-Ohio
+LOCATION:Lexington (EUA)
+DESCRIPTION:Etapa 12 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-13-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:IndyCar Corrida – Barcelona
+LOCATION:Circuit de Barcelona-Catalunya (Espanha)
+DESCRIPTION:Etapa 13 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-14-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:IndyCar Corrida – GP de Portland
+LOCATION:Portland (EUA)
+DESCRIPTION:Etapa 14 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-15-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:IndyCar Corrida – Markham
+LOCATION:Markham (Canadá)
+DESCRIPTION:Etapa 15 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-16-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:IndyCar Corrida – Milwaukee – corrida 1
+LOCATION:Milwaukee Mile (EUA)
+DESCRIPTION:Etapa 16 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-17-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:IndyCar Corrida – Milwaukee – corrida 2
+LOCATION:Milwaukee Mile (EUA)
+DESCRIPTION:Etapa 17 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-18-corrida@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:IndyCar Corrida – Laguna Seca – final
+LOCATION:Monterey (EUA)
+DESCRIPTION:Etapa 18 – IndyCar Series 2027.\nHorário ainda não divulgad
+ o: o evento marca o dia.\nOnde assistir: Brasil: a confirmar\; EUA: FOX.
+CATEGORIES:IndyCar Series
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

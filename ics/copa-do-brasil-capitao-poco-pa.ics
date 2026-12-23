@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa do Brasil 2027 – Capitão Poço-PA
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cdb-2027-f1-capitao-poco-pa-atletico-pi@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART:20270105T223000Z
+DTEND:20270106T003000Z
+SUMMARY:Copa do Brasil Capitão Poço-PA x Atlético-PI – 1ª fase · Jog
+ o 2 (jogo único)
+LOCATION:Modelão\, Castanhal-PA
+DESCRIPTION:1ª fase · Jogo 2 (jogo único) – Copa do Brasil.\nHorário 
+ oficial.\nOnde assistir: CBFTV.
+CATEGORIES:Copa do Brasil
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-do-brasil-2027-21-final@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Copa do Brasil Final – Final em jogo único (local a definir)
+LOCATION:
+DESCRIPTION:Final em jogo único (local a definir) – Copa do Brasil.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: CBFTV (Y
+ ouTube)\; ESPN e Disney+\; SporTV e Premiere\; GeTV (YouTube)\; TV Globo e
+  Globoplay (fases finais).
+CATEGORIES:Copa do Brasil
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

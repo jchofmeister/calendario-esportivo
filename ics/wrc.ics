@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WRC 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wrc-2027-01-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:WRC Rali – Rallye Monte-Carlo
+LOCATION:Mônaco/França
+DESCRIPTION:Etapa 1 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-02-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:WRC Rali – Rally Sweden
+LOCATION:Suécia
+DESCRIPTION:Etapa 2 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-03-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:WRC Rali – Safari Rally Kenya
+LOCATION:Quênia
+DESCRIPTION:Etapa 3 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-04-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:WRC Rali – Croatia Rally
+LOCATION:Croácia
+DESCRIPTION:Etapa 4 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-05-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:WRC Rali – Rally Islas Canarias
+LOCATION:Espanha
+DESCRIPTION:Etapa 5 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-06-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:WRC Rali – Rally Japan
+LOCATION:Japão
+DESCRIPTION:Etapa 6 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-07-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:WRC Rali – Acropolis Rally
+LOCATION:Grécia
+DESCRIPTION:Etapa 7 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-08-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:WRC Rali – Rally d'Italia (Roma)
+LOCATION:Itália
+DESCRIPTION:Etapa 8 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-09-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:WRC Rali – Rally Estonia
+LOCATION:Estônia
+DESCRIPTION:Etapa 9 – WRC – Mundial de Rali 2027.\nHorário ainda não 
+ divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofici
+ al).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-10-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:WRC Rali – Rally Finland
+LOCATION:Finlândia
+DESCRIPTION:Etapa 10 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-11-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:WRC Rali – Rally US
+LOCATION:EUA
+DESCRIPTION:Etapa 11 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-12-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:WRC Rali – Rally Scotland
+LOCATION:Reino Unido
+DESCRIPTION:Etapa 12 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-13-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:WRC Rali – Rally del Paraguay
+LOCATION:Paraguai
+DESCRIPTION:Etapa 13 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-14-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:WRC Rali – Rally Chile Biobío
+LOCATION:Chile
+DESCRIPTION:Etapa 14 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-15-rali@calendario-esportivo
+DTSTAMP:20261223T215754Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:WRC Rali – Rally Saudi Arabia – final
+LOCATION:Arábia Saudita
+DESCRIPTION:Etapa 15 – WRC – Mundial de Rali 2027.\nHorário ainda não
+  divulgado: o evento marca o dia.\nOnde assistir: Rally.TV (streaming ofic
+ ial).
+CATEGORIES:WRC – Mundial de Rali
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
