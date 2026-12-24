@@ -1,0 +1,618 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão 2027 – São Paulo
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:brasileirao-2027-r1-sao-paulo-bahia@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Brasileirão São Paulo x Bahia – Rodada 1 · 27/01 ou 28/01 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 1 · 27/01 ou 28/01 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r2-juventude-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Brasileirão Juventude x São Paulo – Rodada 2 · 03/02 ou 04/02 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 2 · 03/02 ou 04/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r3-sao-paulo-cruzeiro@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Brasileirão São Paulo x Cruzeiro – Rodada 3 · 10/02 ou 11/02 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 3 · 10/02 ou 11/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r4-mirassol-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:Brasileirão Mirassol x São Paulo – Rodada 4 · 17/02 ou 18/02 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 4 · 17/02 ou 18/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r5-sao-paulo-corinthians@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Brasileirão São Paulo x Corinthians – Rodada 5 · 10/03 ou 11/0
+ 3 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 5 · 10/03 ou 11/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r6-vitoria-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Brasileirão Vitória x São Paulo – Rodada 6 · 13/03 ou 14/03 o
+ u 15/03 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r7-sao-paulo-gremio@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Brasileirão São Paulo x Grêmio – Rodada 7 · 20/03 ou 21/03 (d
+ ia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 7 · 20/03 ou 21/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r8-bragantino-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:Brasileirão Red Bull Bragantino x São Paulo – Rodada 8 · 31/03
+  ou 01/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 8 · 31/03 ou 01/04 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r9-santos-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Brasileirão Santos x São Paulo – Rodada 9 · 03/04 ou 04/04 ou 
+ 05/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r10-sao-paulo-novorizontino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Brasileirão São Paulo x Novorizontino – Rodada 10 · 10/04 ou 1
+ 1/04 ou 12/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r11-coritiba-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:Brasileirão Coritiba x São Paulo – Rodada 11 · 17/04 ou 18/04 
+ ou 19/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r12-sao-paulo-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270427
+SUMMARY:Brasileirão São Paulo x Vasco – Rodada 12 · 24/04 ou 25/04 ou 
+ 26/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r13-vila-nova-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:Brasileirão Vila Nova x São Paulo – Rodada 13 · 01/05 ou 02/05
+  ou 03/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r14-sao-paulo-athletico-pr@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270511
+SUMMARY:Brasileirão São Paulo x Athletico-PR – Rodada 14 · 08/05 ou 09
+ /05 ou 10/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r15-palmeiras-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
+SUMMARY:Brasileirão Palmeiras x São Paulo – Rodada 15 · 15/05 ou 16/05
+  ou 17/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r16-atletico-mg-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270525
+SUMMARY:Brasileirão Atlético-MG x São Paulo – Rodada 16 · 22/05 ou 23
+ /05 ou 24/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r17-sao-paulo-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Brasileirão São Paulo x Fluminense – Rodada 17 · 29/05 ou 30/0
+ 5 ou 31/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r18-flamengo-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Brasileirão Flamengo x São Paulo – Rodada 18 · 05/06 ou 06/06 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 18 · 05/06 ou 06/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r19-sao-paulo-fortaleza@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Brasileirão São Paulo x Fortaleza – Rodada 19 · 16/06 ou 17/06
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 19 · 16/06 ou 17/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r20-bahia-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Brasileirão Bahia x São Paulo – Rodada 20 · 28/07 ou 29/07 (di
+ a e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 20 · 28/07 ou 29/07 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r21-sao-paulo-juventude@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270803
+SUMMARY:Brasileirão São Paulo x Juventude – Rodada 21 · 31/07 ou 01/08
+  ou 02/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r22-cruzeiro-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270806
+SUMMARY:Brasileirão Cruzeiro x São Paulo – Rodada 22 · 04/08 ou 05/08 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 22 · 04/08 ou 05/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r23-sao-paulo-mirassol@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+SUMMARY:Brasileirão São Paulo x Mirassol – Rodada 23 · 07/08 ou 08/08 
+ ou 09/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r24-corinthians-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270817
+SUMMARY:Brasileirão Corinthians x São Paulo – Rodada 24 · 14/08 ou 15/
+ 08 ou 16/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r25-sao-paulo-vitoria@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brasileirão São Paulo x Vitória – Rodada 25 · 25/08 ou 26/08 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 25 · 25/08 ou 26/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r26-gremio-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:Brasileirão Grêmio x São Paulo – Rodada 26 · 01/09 ou 02/09 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 26 · 01/09 ou 02/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r27-sao-paulo-bragantino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Brasileirão São Paulo x Red Bull Bragantino – Rodada 27 · 04/0
+ 9 ou 05/09 ou 06/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r28-sao-paulo-santos@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Brasileirão São Paulo x Santos – Rodada 28 · 11/09 ou 12/09 ou
+  13/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r29-novorizontino-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:Brasileirão Novorizontino x São Paulo – Rodada 29 · 18/09 ou 1
+ 9/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 29 · 18/09 ou 19/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r30-sao-paulo-coritiba@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:Brasileirão São Paulo x Coritiba – Rodada 30 · 06/10 ou 07/10 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 30 · 06/10 ou 07/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r31-vasco-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271012
+SUMMARY:Brasileirão Vasco x São Paulo – Rodada 31 · 09/10 ou 10/10 ou 
+ 11/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r32-sao-paulo-vila-nova@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271019
+SUMMARY:Brasileirão São Paulo x Vila Nova – Rodada 32 · 16/10 ou 17/10
+  ou 18/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r33-athletico-pr-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:Brasileirão Athletico-PR x São Paulo – Rodada 33 · 23/10 ou 24
+ /10 ou 25/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r34-sao-paulo-palmeiras@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Brasileirão São Paulo x Palmeiras – Rodada 34 · 27/10 ou 28/10
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 34 · 27/10 ou 28/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r35-sao-paulo-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Brasileirão São Paulo x Atlético-MG – Rodada 35 · 03/11 ou 04
+ /11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 35 · 03/11 ou 04/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r36-fluminense-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271123
+SUMMARY:Brasileirão Fluminense x São Paulo – Rodada 36 · 20/11 ou 21/1
+ 1 ou 22/11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r37-sao-paulo-flamengo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Brasileirão São Paulo x Flamengo – Rodada 37 · 27/11 ou 28/11 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 37 · 27/11 ou 28/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r38-fortaleza-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Brasileirão Fortaleza x São Paulo – Rodada 38 · 01/12 (dia e h
+ orário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 38 · 01/12 (dia e horário a definir) – Brasileirão 
+ Série A.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assi
+ stir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\; Prime 
+ Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

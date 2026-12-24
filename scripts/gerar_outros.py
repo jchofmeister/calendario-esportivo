@@ -52,7 +52,7 @@ add(C("brasileirao", "Brasileirão Série A", "Brasileirão", "bola", "futebol",
       "27/01 a 01/12/2027", ["TV Globo e Globoplay", "SporTV e Premiere", "Record", "CazéTV", "Prime Video", "GeTV (YouTube)"],
       ["A tabela jogo a jogo sai no início de 2027 e entra aqui assim que for publicada", "Pausa de 24/06 a 25/07 para a Copa do Mundo Feminina", "Sem rodadas nas Datas FIFA"],
       [CBF], "A CBF divulga a tabela detalhada (jogos e horários) antes do início; por enquanto entram as datas-chave."),
-    [E("Supercopa Rei", "Campeão do Brasileirão x campeão da Copa do Brasil 2026", "2027-01-24", local="A definir", tipo="playoff"),
+    [E("Flamengo x Palmeiras", "Supercopa Rei · jogo único", "2027-01-24", local="A definir (favorito: Mané Garrincha, Brasília)", tipo="playoff"),
      E("1ª rodada", "Abertura do Brasileirão 2027", "2027-01-27"),
      E("Pausa", "Copa do Mundo Feminina (sem jogos)", "2027-06-24", "2027-07-25"),
      E("38ª rodada", "Última rodada", "2027-12-01")])

@@ -6,7 +6,7 @@ da variável de ambiente BASE_URL ou do arquivo config.json.
 """
 import json
 import re, os, pathlib, re, sys, unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -142,7 +142,53 @@ def montar_ics(nome_cal, eventos, comps):
     return "\r\n".join(fold(l) for l in linhas) + "\r\n"
 
 
+def tv_brasil(eventos):
+    """Canal no Brasil por jogo (data/tv_brasil.json). Data no 'dia esportivo' de Brasília."""
+    p = DATA / "tv_brasil.json"
+    if not p.exists():
+        return
+    lista = json.loads(p.read_text(encoding="utf-8")).get("nba", [])
+    mapa = {}
+    for d, a, b, canal in lista:
+        mapa[(d, frozenset([a, b]))] = canal
+    def dia(e, delta=0):
+        t = datetime.fromisoformat(e["inicio"].replace("Z", "+00:00")) - timedelta(hours=9) + timedelta(days=delta)
+        return t.strftime("%d/%m")
+    for e in eventos:
+        if e["competicao"] != "nba":
+            continue
+        if "TV nos EUA" in (e.get("obs") or ""):
+            e.pop("obs", None)
+        ev = e.get("evento", "")
+        if "play-in" in ev:
+            e["tv"] = ["Prime Video", "NBA League Pass"]
+        elif e["tipo"] == "playoff" and "Final da temporada" in ev:
+            e["tv"] = ["ESPN e Disney+", "NBA League Pass"]
+        elif len(e.get("times", [])) == 2:
+            k = frozenset(e["times"])
+            canal = mapa.get((dia(e), k)) or mapa.get((dia(e, -1), k)) or mapa.get((dia(e, 1), k))
+            e["tv"] = [canal, "NBA League Pass"] if canal else ["NBA League Pass"]
+    mapa_nfl = {}
+    for d, a, b, canal in json.loads(p.read_text(encoding="utf-8")).get("nfl", []):
+        mapa_nfl[(d, frozenset([a, b]))] = canal
+    for e in eventos:
+        if e["competicao"] != "nfl" or len(e.get("times", [])) != 2:
+            continue
+        k = frozenset(e["times"])
+        canal = mapa_nfl.get((dia(e), k)) or mapa_nfl.get((dia(e, -1), k))
+        if canal:
+            e["tv"] = [canal, "NFL Game Pass (DAZN)"]
+            e.pop("obs", None)
+
+
 def main():
+    import os
+    if os.environ.get("GITHUB_ACTIONS"):
+        try:
+            import atualizar_logos
+            atualizar_logos.main()
+        except Exception as e:
+            print("logos: não atualizado", e)
     base = os.environ.get("BASE_URL", "")
     if "--base-url" in sys.argv:
         base = sys.argv[sys.argv.index("--base-url") + 1]
@@ -160,6 +206,7 @@ def main():
         if f.exists():
             eventos += json.loads(f.read_text(encoding="utf-8"))
     eventos.sort(key=lambda e: e["inicio"])
+    tv_brasil(eventos)
     grandes_p = DATA / "grandes.json"
     for g in (json.loads(grandes_p.read_text(encoding="utf-8")) if grandes_p.exists() else []):
         a, _, sb = g["busca"].partition("|")
@@ -206,6 +253,30 @@ def main():
             (OUT_ICS / f"{chave}.ics").write_text(texto, encoding="utf-8", newline="")
             feeds[chave] = {"arquivo": f"ics/{chave}.ics", "eventos": len(lista), "rotulo": t["nome"], "nome": f"{c['sigla']} 2027 – {t['nome']}", "comp": c["id"], "time": t["id"]}
             times_feed[c["id"]].append(chave)
+    # times que jogam mais de uma competição: um feed único por time
+    times_unidos, grupos_t = {}, {}
+    for c in comps_lista:
+        for t in c.get("times") or []:
+            k = (c.get("esporte"), slug(t["nome"]))
+            grupos_t.setdefault(k, []).append((c, t))
+    for (esp, sl), membros in grupos_t.items():
+        if len({c["id"] for c, _ in membros}) < 2:
+            continue
+        chave = f"time-{sl}"
+        vistos_ev, lista = set(), []
+        for c, t in membros:
+            for e in eventos:
+                if e["competicao"] == c["id"] and (t["id"] in e.get("times", []) or (e["tipo"] == "playoff" and not e.get("times"))):
+                    idk = (e["competicao"], e["inicio"], e.get("sessao"), e.get("evento"))
+                    if idk not in vistos_ev:
+                        vistos_ev.add(idk); lista.append(e)
+        lista.sort(key=lambda e: e["inicio"])
+        nome_t = membros[0][1]["nome"]
+        texto = montar_ics(f"{nome_t} 2027", lista, comps)
+        (OUT_ICS / f"{chave}.ics").write_text(texto, encoding="utf-8", newline="")
+        feeds[chave] = {"arquivo": f"ics/{chave}.ics", "eventos": len(lista), "rotulo": nome_t, "nome": f"{nome_t} 2027", "comps": [c["id"] for c, _ in membros]}
+        for c, t in membros:
+            times_unidos[f"{c['id']}:{t['id']}"] = chave
     esportes = json.loads((DATA / "esportes.json").read_text(encoding="utf-8"))
     for sp in esportes:
         ids = {c["id"] for c in comps_lista if c.get("esporte") == sp["id"]}
@@ -235,13 +306,18 @@ def main():
         "competicoes": comps_lista,
         "eventos": [dict(e, destaque=destaque(e, comps[e["competicao"]])) for e in eventos],
         "feeds": feeds,
+        "times_unidos": times_unidos,
         "opcoes_feed": opcoes,
         "esportes": esportes,
         "times_feed": times_feed,
+        "logos": json.loads((DATA / "logos.json").read_text(encoding="utf-8")) if (DATA / "logos.json").exists() else {},
+        "logos_local": bool(os.environ.get("ARTIFACT")),
+        "cores_times": json.loads((DATA / "cores_times.json").read_text(encoding="utf-8")) if (DATA / "cores_times.json").exists() else {},
     }
     tpl = (ROOT / "src" / "index.template.html").read_text(encoding="utf-8")
     js = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
-    (ROOT / "index.html").write_text(tpl.replace("/*__DADOS__*/null", js), encoding="utf-8")
+    destino = pathlib.Path(os.environ["ARTIFACT"]) if os.environ.get("ARTIFACT") else ROOT / "index.html"
+    destino.write_text(tpl.replace("/*__DADOS__*/null", js), encoding="utf-8")
     print(f"{len(eventos)} eventos, {len(feeds)} feeds .ics, base_url={base or '(não definida)'}")
 
 

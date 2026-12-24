@@ -1,0 +1,469 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liverpool 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:premier-league-2027-hull-city-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Premier Hull City x Liverpool – Rodada 17
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 17 – Premier League.\nHorário oficial.\nOnde assistir
+ : ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-aston-villa-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:Premier Aston Villa x Liverpool – Rodada 18
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 18 – Premier League.\nHorário oficial.\nOnde assistir
+ : ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-coventry@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Premier Liverpool x Coventry – Rodada 19
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 19 – Premier League.\nHorário oficial.\nOnde assistir
+ : ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-sunderland-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Premier Sunderland x Liverpool – Rodada 20
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 20 – Premier League.\nHorário oficial.\nOnde assistir
+ : ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-crystal-palace@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Premier Liverpool x Crystal Palace – Rodada 21
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 21 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r7-inter-de-milao-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:Champions Inter de Milão x Liverpool – Fase de liga · Rodada 7
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 7 – UEFA Champions League.\nHorário o
+ ficial.\nOnde assistir: TNT Sports e HBO Max (a confirmar para 2027)\; SBT
+  (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-manchester-united-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Premier Manchester United x Liverpool – Rodada 22
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 22 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r8-liverpool-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Champions Liverpool x Lens – Fase de liga · Rodada 8 (18 jogos s
+ imultâneos)
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 8 (18 jogos simultâneos) – UEFA Champ
+ ions League.\nHorário oficial.\nOnde assistir: TNT Sports e HBO Max (a co
+ nfirmar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-everton@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:Premier Liverpool x Everton – Rodada 23
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 23 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-arsenal-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Premier Arsenal x Liverpool – Rodada 24
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 24 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-coventry-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Premier Coventry x Liverpool – Rodada 25
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 25 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-37-playoffs-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Champions Playoffs – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-hull-city@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Premier Liverpool x Hull City – Rodada 26
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 26 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-38-playoffs-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Champions Playoffs – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-tottenham-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Premier Tottenham x Liverpool – Rodada 27
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 27 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-aston-villa@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Premier Liverpool x Aston Villa – Rodada 28
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 28 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-39-oitavas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Champions Oitavas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-ipswich@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Premier Liverpool x Ipswich – Rodada 29
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 29 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-40-oitavas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Champions Oitavas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-fulham-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Premier Fulham x Liverpool – Rodada 30
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 30 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-41-quartas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Champions Quartas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-newcastle@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Premier Liverpool x Newcastle – Rodada 31
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 31 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-42-quartas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Champions Quartas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-nottingham-forest-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Premier Nottingham Forest x Liverpool – Rodada 32
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 32 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-leeds-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Premier Leeds x Liverpool – Rodada 33
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 33 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-43-semifinal-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Champions Semifinal – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-chelsea@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Premier Liverpool x Chelsea – Rodada 34
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 34 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-44-semifinal-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Champions Semifinal – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-manchester-city-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Premier Manchester City x Liverpool – Rodada 35
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 35 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-brentford@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Premier Liverpool x Brentford – Rodada 36
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 36 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-brighton-liverpool@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Premier Brighton x Liverpool – Rodada 37
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 37 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-league-2027-liverpool-bournemouth@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Premier Liverpool x Bournemouth – Rodada 38
+LOCATION:Inglaterra
+DESCRIPTION:Rodada 38 – Premier League.\nData e horário podem mudar por 
+ causa da TV.\nHorário ESTIMADO: confirme na programação oficial da etap
+ a.\nOnde assistir: ESPN e Disney+.
+CATEGORIES:Premier League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-45-final@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Champions Final – Final
+LOCATION:Estádio Metropolitano\, Madri (Espanha)
+DESCRIPTION:Final – UEFA Champions League.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confirmar 
+ para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

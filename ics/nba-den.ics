@@ -9,806 +9,749 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nba-20261222-den-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261222T033000Z
 DTEND:20261222T060000Z
 SUMMARY:NBA Nuggets @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261224-den-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261224T030000Z
 DTEND:20261224T053000Z
 SUMMARY:NBA Nuggets @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261226-den-gsw@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261226T033000Z
 DTEND:20261226T060000Z
 SUMMARY:NBA Nuggets @ Warriors – Temporada regular
 LOCATION:Golden State (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\, ESPN\nHorário of
- icial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Yo
- uTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261228-ind-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261228T010000Z
 DTEND:20261228T033000Z
 SUMMARY:NBA Pacers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261229-min-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261229T033000Z
 DTEND:20261229T060000Z
 SUMMARY:NBA Timberwolves @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261231-den-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261231T210000Z
 DTEND:20261231T233000Z
 SUMMARY:NBA Nuggets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270102-nyk-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270102T220000Z
 DTEND:20270103T003000Z
 SUMMARY:NBA Knicks @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270103-det-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270103T220000Z
 DTEND:20270104T003000Z
 SUMMARY:NBA Pistons @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270106-phx-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270106T030000Z
 DTEND:20270106T053000Z
 SUMMARY:NBA Suns @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270108-den-cha@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270108T000000Z
 DTEND:20270108T023000Z
 SUMMARY:NBA Nuggets @ Hornets – Temporada regular
 LOCATION:Charlotte (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270109-den-cle@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270109T220000Z
 DTEND:20270110T003000Z
 SUMMARY:NBA Nuggets @ Cavaliers – Temporada regular
 LOCATION:Cleveland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270112-den-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270112T003000Z
 DTEND:20270112T030000Z
 SUMMARY:NBA Nuggets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270113-den-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 SUMMARY:NBA Nuggets @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270115-mem-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270115T020000Z
 DTEND:20270115T043000Z
 SUMMARY:NBA Grizzlies @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270117-cha-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270117T020000Z
 DTEND:20270117T043000Z
 SUMMARY:NBA Hornets @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270118-orl-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270118T010000Z
 DTEND:20270118T033000Z
 SUMMARY:NBA Magic @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270120-uta-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270120T030000Z
 DTEND:20270120T053000Z
 SUMMARY:NBA Jazz @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270122-was-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270122T020000Z
 DTEND:20270122T043000Z
 SUMMARY:NBA Wizards @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270124-mil-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270124T020000Z
 DTEND:20270124T043000Z
 SUMMARY:NBA Bucks @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270126-sac-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270126T023000Z
 DTEND:20270126T050000Z
 SUMMARY:NBA Kings @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270128-den-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270128T023000Z
 DTEND:20270128T050000Z
 SUMMARY:NBA Nuggets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270130-den-okc@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270130T200000Z
 DTEND:20270130T223000Z
 SUMMARY:NBA Nuggets @ Thunder – Temporada regular
 LOCATION:Oklahoma City (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270201-por-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270201T010000Z
 DTEND:20270201T033000Z
 SUMMARY:NBA Trail Blazers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270203-okc-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270203T020000Z
 DTEND:20270203T043000Z
 SUMMARY:NBA Thunder @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270205-dal-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270205T030000Z
 DTEND:20270205T053000Z
 SUMMARY:NBA Mavericks @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270206-lac-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270206T020000Z
 DTEND:20270206T043000Z
 SUMMARY:NBA Clippers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270207-den-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270207T200000Z
 DTEND:20270207T223000Z
 SUMMARY:NBA Nuggets @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270210-den-bos@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270210T003000Z
 DTEND:20270210T030000Z
 SUMMARY:NBA Nuggets @ Celtics – Temporada regular
 LOCATION:Boston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270212-chi-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270212T020000Z
 DTEND:20270212T043000Z
 SUMMARY:NBA Bulls @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270213-den-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270213T033000Z
 DTEND:20270213T060000Z
 SUMMARY:NBA Nuggets @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270214-den-hou@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270214T190000Z
 DTEND:20270214T213000Z
 SUMMARY:NBA Nuggets @ Rockets – Temporada regular
 LOCATION:Houston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270218-uta-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270218T020000Z
 DTEND:20270218T043000Z
 SUMMARY:NBA Jazz @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270227-lal-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270227T030000Z
 DTEND:20270227T053000Z
 SUMMARY:NBA Lakers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270228-den-sas@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270228T180000Z
 DTEND:20270228T203000Z
 SUMMARY:NBA Nuggets @ Spurs – Temporada regular
 LOCATION:Austin\, Texas (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270302-bkn-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270302T020000Z
 DTEND:20270302T043000Z
 SUMMARY:NBA Nets @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270304-sas-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270304T030000Z
 DTEND:20270304T053000Z
 SUMMARY:NBA Spurs @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270307-min-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270307T203000Z
 DTEND:20270307T230000Z
 SUMMARY:NBA Timberwolves @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270309-den-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270309T030000Z
 DTEND:20270309T053000Z
 SUMMARY:NBA Nuggets @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270311-den-por@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270311T030000Z
 DTEND:20270311T053000Z
 SUMMARY:NBA Nuggets @ Trail Blazers – Temporada regular
 LOCATION:Portland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270313-gsw-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270313T030000Z
 DTEND:20270313T053000Z
 SUMMARY:NBA Warriors @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270314-mia-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270314T233000Z
 DTEND:20270315T020000Z
 SUMMARY:NBA Heat @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270317-den-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270317T030000Z
 DTEND:20270317T053000Z
 SUMMARY:NBA Nuggets @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270319-cle-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270319T010000Z
 DTEND:20270319T033000Z
 SUMMARY:NBA Cavaliers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270320-den-orl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270320T230000Z
 DTEND:20270321T013000Z
 SUMMARY:NBA Nuggets @ Magic – Temporada regular
 LOCATION:Orlando (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270321-den-mia@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270321T220000Z
 DTEND:20270322T003000Z
 SUMMARY:NBA Nuggets @ Heat – Temporada regular
 LOCATION:Miami (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270324-den-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270324T230000Z
 DTEND:20270325T013000Z
 SUMMARY:NBA Nuggets @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270325-den-bkn@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270325T233000Z
 DTEND:20270326T020000Z
 SUMMARY:NBA Nuggets @ Nets – Temporada regular
 LOCATION:Brooklyn (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270329-phi-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270329T020000Z
 DTEND:20270329T043000Z
 SUMMARY:NBA 76ers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270330-den-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270330T020000Z
 DTEND:20270330T043000Z
 SUMMARY:NBA Nuggets @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270401-den-dal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270401T013000Z
 DTEND:20270401T040000Z
 SUMMARY:NBA Nuggets @ Mavericks – Temporada regular
 LOCATION:Dallas (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270403-den-phx@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270403T020000Z
 DTEND:20270403T043000Z
 SUMMARY:NBA Nuggets @ Suns – Temporada regular
 LOCATION:Phoenix (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270404-mem-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270404T210000Z
 DTEND:20270404T233000Z
 SUMMARY:NBA Grizzlies @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-nop-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T010000Z
 DTEND:20270407T033000Z
 SUMMARY:NBA Pelicans @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270409-lac-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270409T010000Z
 DTEND:20270409T033000Z
 SUMMARY:NBA Clippers @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270410-den-sas@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270410T013000Z
 DTEND:20270410T040000Z
 SUMMARY:NBA Nuggets @ Spurs – Temporada regular
 LOCATION:San Antonio (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270412-okc-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270412T003000Z
 DTEND:20270412T030000Z
 SUMMARY:NBA Thunder @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-803-play-in@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
 LOCATION:EUA
 DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
  frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
-  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
- League Pass\; YouTube NBA Brasil (jogos selecionados).
+  o evento marca o dia.\nOnde assistir: Prime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
@@ -823,7 +766,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-finais-jogo1@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270604T003000Z
 DTEND:20270604T030000Z
 SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
@@ -831,8 +774,7 @@ LOCATION:A definir (EUA)
 DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
  da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
  .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
- sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
- l (jogos selecionados).
+ sistir: ESPN e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

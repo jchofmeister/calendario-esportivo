@@ -1,0 +1,618 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão 2027 – Vasco
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:brasileirao-2027-r1-vasco-corinthians@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Brasileirão Vasco x Corinthians – Rodada 1 · 27/01 ou 28/01 (di
+ a e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 1 · 27/01 ou 28/01 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r2-coritiba-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Brasileirão Coritiba x Vasco – Rodada 2 · 03/02 ou 04/02 (dia e
+  horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 2 · 03/02 ou 04/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r3-palmeiras-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Brasileirão Palmeiras x Vasco – Rodada 3 · 10/02 ou 11/02 (dia 
+ e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 3 · 10/02 ou 11/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r4-vasco-novorizontino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:Brasileirão Vasco x Novorizontino – Rodada 4 · 17/02 ou 18/02 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 4 · 17/02 ou 18/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r5-vasco-flamengo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Brasileirão Vasco x Flamengo – Rodada 5 · 10/03 ou 11/03 (dia e
+  horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 5 · 10/03 ou 11/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r6-vila-nova-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Brasileirão Vila Nova x Vasco – Rodada 6 · 13/03 ou 14/03 ou 15
+ /03 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r7-vasco-athletico-pr@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Brasileirão Vasco x Athletico-PR – Rodada 7 · 20/03 ou 21/03 (d
+ ia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 7 · 20/03 ou 21/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r8-cruzeiro-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:Brasileirão Cruzeiro x Vasco – Rodada 8 · 31/03 ou 01/04 (dia e
+  horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 8 · 31/03 ou 01/04 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r9-vasco-gremio@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Brasileirão Vasco x Grêmio – Rodada 9 · 03/04 ou 04/04 ou 05/0
+ 4 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r10-vitoria-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Brasileirão Vitória x Vasco – Rodada 10 · 10/04 ou 11/04 ou 12
+ /04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r11-vasco-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:Brasileirão Vasco x Atlético-MG – Rodada 11 · 17/04 ou 18/04 o
+ u 19/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r12-sao-paulo-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270427
+SUMMARY:Brasileirão São Paulo x Vasco – Rodada 12 · 24/04 ou 25/04 ou 
+ 26/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r13-vasco-bragantino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:Brasileirão Vasco x Red Bull Bragantino – Rodada 13 · 01/05 ou 
+ 02/05 ou 03/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r14-fluminense-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270511
+SUMMARY:Brasileirão Fluminense x Vasco – Rodada 14 · 08/05 ou 09/05 ou 
+ 10/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r15-vasco-bahia@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
+SUMMARY:Brasileirão Vasco x Bahia – Rodada 15 · 15/05 ou 16/05 ou 17/05
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r16-mirassol-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270525
+SUMMARY:Brasileirão Mirassol x Vasco – Rodada 16 · 22/05 ou 23/05 ou 24
+ /05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r17-vasco-fortaleza@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Brasileirão Vasco x Fortaleza – Rodada 17 · 29/05 ou 30/05 ou 3
+ 1/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r18-juventude-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Brasileirão Juventude x Vasco – Rodada 18 · 05/06 ou 06/06 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 18 · 05/06 ou 06/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r19-vasco-santos@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Brasileirão Vasco x Santos – Rodada 19 · 16/06 ou 17/06 (dia e 
+ horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 19 · 16/06 ou 17/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r20-corinthians-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Brasileirão Corinthians x Vasco – Rodada 20 · 28/07 ou 29/07 (d
+ ia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 20 · 28/07 ou 29/07 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r21-vasco-coritiba@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270803
+SUMMARY:Brasileirão Vasco x Coritiba – Rodada 21 · 31/07 ou 01/08 ou 02
+ /08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r22-vasco-palmeiras@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270806
+SUMMARY:Brasileirão Vasco x Palmeiras – Rodada 22 · 04/08 ou 05/08 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 22 · 04/08 ou 05/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r23-novorizontino-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+SUMMARY:Brasileirão Novorizontino x Vasco – Rodada 23 · 07/08 ou 08/08 
+ ou 09/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r24-flamengo-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270817
+SUMMARY:Brasileirão Flamengo x Vasco – Rodada 24 · 14/08 ou 15/08 ou 16
+ /08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r25-vasco-vila-nova@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brasileirão Vasco x Vila Nova – Rodada 25 · 25/08 ou 26/08 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 25 · 25/08 ou 26/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r26-athletico-pr-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:Brasileirão Athletico-PR x Vasco – Rodada 26 · 01/09 ou 02/09 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 26 · 01/09 ou 02/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r27-vasco-cruzeiro@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Brasileirão Vasco x Cruzeiro – Rodada 27 · 04/09 ou 05/09 ou 06
+ /09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r28-gremio-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Brasileirão Grêmio x Vasco – Rodada 28 · 11/09 ou 12/09 ou 13/
+ 09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r29-vasco-vitoria@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:Brasileirão Vasco x Vitória – Rodada 29 · 18/09 ou 19/09 (dia 
+ e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 29 · 18/09 ou 19/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r30-atletico-mg-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:Brasileirão Atlético-MG x Vasco – Rodada 30 · 06/10 ou 07/10 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 30 · 06/10 ou 07/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r31-vasco-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271012
+SUMMARY:Brasileirão Vasco x São Paulo – Rodada 31 · 09/10 ou 10/10 ou 
+ 11/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r32-bragantino-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271019
+SUMMARY:Brasileirão Red Bull Bragantino x Vasco – Rodada 32 · 16/10 ou 
+ 17/10 ou 18/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r33-vasco-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:Brasileirão Vasco x Fluminense – Rodada 33 · 23/10 ou 24/10 ou 
+ 25/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r34-bahia-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Brasileirão Bahia x Vasco – Rodada 34 · 27/10 ou 28/10 (dia e h
+ orário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 34 · 27/10 ou 28/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r35-vasco-mirassol@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Brasileirão Vasco x Mirassol – Rodada 35 · 03/11 ou 04/11 (dia 
+ e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 35 · 03/11 ou 04/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r36-fortaleza-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271123
+SUMMARY:Brasileirão Fortaleza x Vasco – Rodada 36 · 20/11 ou 21/11 ou 2
+ 2/11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r37-vasco-juventude@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Brasileirão Vasco x Juventude – Rodada 37 · 27/11 ou 28/11 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 37 · 27/11 ou 28/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r38-santos-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Brasileirão Santos x Vasco – Rodada 38 · 01/12 (dia e horário 
+ a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 38 · 01/12 (dia e horário a definir) – Brasileirão 
+ Série A.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assi
+ stir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\; Prime 
+ Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

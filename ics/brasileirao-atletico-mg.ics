@@ -1,0 +1,618 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão 2027 – Atlético-MG
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:brasileirao-2027-r1-atletico-mg-juventude@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Brasileirão Atlético-MG x Juventude – Rodada 1 · 27/01 ou 28/0
+ 1 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 1 · 27/01 ou 28/01 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r2-santos-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Brasileirão Santos x Atlético-MG – Rodada 2 · 03/02 ou 04/02 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 2 · 03/02 ou 04/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r3-atletico-mg-corinthians@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Brasileirão Atlético-MG x Corinthians – Rodada 3 · 10/02 ou 11
+ /02 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 3 · 10/02 ou 11/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r4-bahia-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:Brasileirão Bahia x Atlético-MG – Rodada 4 · 17/02 ou 18/02 (d
+ ia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 4 · 17/02 ou 18/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r5-atletico-mg-cruzeiro@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Brasileirão Atlético-MG x Cruzeiro – Rodada 5 · 10/03 ou 11/03
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 5 · 10/03 ou 11/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r6-gremio-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Brasileirão Grêmio x Atlético-MG – Rodada 6 · 13/03 ou 14/03 
+ ou 15/03 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r7-atletico-mg-bragantino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Brasileirão Atlético-MG x Red Bull Bragantino – Rodada 7 · 20/
+ 03 ou 21/03 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 7 · 20/03 ou 21/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r8-fluminense-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:Brasileirão Fluminense x Atlético-MG – Rodada 8 · 31/03 ou 01/
+ 04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 8 · 31/03 ou 01/04 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r9-atletico-mg-vitoria@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Brasileirão Atlético-MG x Vitória – Rodada 9 · 03/04 ou 04/04
+  ou 05/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r10-atletico-mg-coritiba@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Brasileirão Atlético-MG x Coritiba – Rodada 10 · 10/04 ou 11/0
+ 4 ou 12/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r11-vasco-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:Brasileirão Vasco x Atlético-MG – Rodada 11 · 17/04 ou 18/04 o
+ u 19/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r12-atletico-mg-vila-nova@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270427
+SUMMARY:Brasileirão Atlético-MG x Vila Nova – Rodada 12 · 24/04 ou 25/
+ 04 ou 26/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r13-palmeiras-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:Brasileirão Palmeiras x Atlético-MG – Rodada 13 · 01/05 ou 02/
+ 05 ou 03/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r14-atletico-mg-mirassol@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270511
+SUMMARY:Brasileirão Atlético-MG x Mirassol – Rodada 14 · 08/05 ou 09/0
+ 5 ou 10/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r15-athletico-pr-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
+SUMMARY:Brasileirão Athletico-PR x Atlético-MG – Rodada 15 · 15/05 ou 
+ 16/05 ou 17/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r16-atletico-mg-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270525
+SUMMARY:Brasileirão Atlético-MG x São Paulo – Rodada 16 · 22/05 ou 23
+ /05 ou 24/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r17-novorizontino-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Brasileirão Novorizontino x Atlético-MG – Rodada 17 · 29/05 ou
+  30/05 ou 31/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r18-fortaleza-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Brasileirão Fortaleza x Atlético-MG – Rodada 18 · 05/06 ou 06/
+ 06 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 18 · 05/06 ou 06/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r19-atletico-mg-flamengo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Brasileirão Atlético-MG x Flamengo – Rodada 19 · 16/06 ou 17/0
+ 6 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 19 · 16/06 ou 17/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r20-juventude-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Brasileirão Juventude x Atlético-MG – Rodada 20 · 28/07 ou 29/
+ 07 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 20 · 28/07 ou 29/07 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r21-atletico-mg-santos@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270803
+SUMMARY:Brasileirão Atlético-MG x Santos – Rodada 21 · 31/07 ou 01/08 
+ ou 02/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r22-corinthians-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270806
+SUMMARY:Brasileirão Corinthians x Atlético-MG – Rodada 22 · 04/08 ou 0
+ 5/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 22 · 04/08 ou 05/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r23-atletico-mg-bahia@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+SUMMARY:Brasileirão Atlético-MG x Bahia – Rodada 23 · 07/08 ou 08/08 o
+ u 09/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r24-cruzeiro-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270817
+SUMMARY:Brasileirão Cruzeiro x Atlético-MG – Rodada 24 · 14/08 ou 15/0
+ 8 ou 16/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r25-atletico-mg-gremio@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brasileirão Atlético-MG x Grêmio – Rodada 25 · 25/08 ou 26/08
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 25 · 25/08 ou 26/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r26-bragantino-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:Brasileirão Red Bull Bragantino x Atlético-MG – Rodada 26 · 01
+ /09 ou 02/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 26 · 01/09 ou 02/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r27-atletico-mg-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Brasileirão Atlético-MG x Fluminense – Rodada 27 · 04/09 ou 05
+ /09 ou 06/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r28-vitoria-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Brasileirão Vitória x Atlético-MG – Rodada 28 · 11/09 ou 12/0
+ 9 ou 13/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r29-coritiba-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:Brasileirão Coritiba x Atlético-MG – Rodada 29 · 18/09 ou 19/0
+ 9 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 29 · 18/09 ou 19/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r30-atletico-mg-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:Brasileirão Atlético-MG x Vasco – Rodada 30 · 06/10 ou 07/10 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 30 · 06/10 ou 07/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r31-vila-nova-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271012
+SUMMARY:Brasileirão Vila Nova x Atlético-MG – Rodada 31 · 09/10 ou 10/
+ 10 ou 11/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r32-atletico-mg-palmeiras@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271019
+SUMMARY:Brasileirão Atlético-MG x Palmeiras – Rodada 32 · 16/10 ou 17/
+ 10 ou 18/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r33-mirassol-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:Brasileirão Mirassol x Atlético-MG – Rodada 33 · 23/10 ou 24/1
+ 0 ou 25/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r34-atletico-mg-athletico-pr@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Brasileirão Atlético-MG x Athletico-PR – Rodada 34 · 27/10 ou 
+ 28/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 34 · 27/10 ou 28/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r35-sao-paulo-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Brasileirão São Paulo x Atlético-MG – Rodada 35 · 03/11 ou 04
+ /11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 35 · 03/11 ou 04/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r36-atletico-mg-novorizontino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271123
+SUMMARY:Brasileirão Atlético-MG x Novorizontino – Rodada 36 · 20/11 ou
+  21/11 ou 22/11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r37-atletico-mg-fortaleza@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Brasileirão Atlético-MG x Fortaleza – Rodada 37 · 27/11 ou 28/
+ 11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 37 · 27/11 ou 28/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r38-flamengo-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Brasileirão Flamengo x Atlético-MG – Rodada 38 · 01/12 (dia e 
+ horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 38 · 01/12 (dia e horário a definir) – Brasileirão 
+ Série A.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assi
+ stir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\; Prime 
+ Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

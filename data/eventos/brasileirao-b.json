@@ -1,0 +1,14 @@
+[
+ {
+  "competicao": "brasileirao-b",
+  "etapa": 1,
+  "tipo": "evento",
+  "sessao": "1ª rodada",
+  "evento": "Abertura da Série B 2027",
+  "local": "",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-21",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ }
+]

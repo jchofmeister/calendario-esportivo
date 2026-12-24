@@ -9,764 +9,710 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nba-20261222-phx-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
 SUMMARY:NBA Suns @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261224-min-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261224T010000Z
 DTEND:20261224T033000Z
 SUMMARY:NBA Timberwolves @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261226-okc-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261226T010000Z
 DTEND:20261226T033000Z
 SUMMARY:NBA Thunder @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\, ESPN\nHorário of
- icial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Yo
- uTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261228-min-gsw@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261228T013000Z
 DTEND:20261228T040000Z
 SUMMARY:NBA Timberwolves @ Warriors – Temporada regular
 LOCATION:Golden State (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261229-min-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261229T033000Z
 DTEND:20261229T060000Z
 SUMMARY:NBA Timberwolves @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261231-den-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261231T210000Z
 DTEND:20261231T233000Z
 SUMMARY:NBA Nuggets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270103-min-ind@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270103T000000Z
 DTEND:20270103T023000Z
 SUMMARY:NBA Timberwolves @ Pacers – Temporada regular
 LOCATION:Indiana (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270104-sas-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270104T000000Z
 DTEND:20270104T023000Z
 SUMMARY:NBA Spurs @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270106-min-hou@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270106T010000Z
 DTEND:20270106T033000Z
 SUMMARY:NBA Timberwolves @ Rockets – Temporada regular
 LOCATION:Houston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270108-min-tor@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270108T003000Z
 DTEND:20270108T030000Z
 SUMMARY:NBA Timberwolves @ Raptors – Temporada regular
 LOCATION:Toronto (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270109-min-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270109T000000Z
 DTEND:20270109T023000Z
 SUMMARY:NBA Timberwolves @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270112-cle-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270112T010000Z
 DTEND:20270112T033000Z
 SUMMARY:NBA Cavaliers @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270115-min-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270115T010000Z
 DTEND:20270115T033000Z
 SUMMARY:NBA Timberwolves @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270116-min-phi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270116T173000Z
 DTEND:20270116T200000Z
 SUMMARY:NBA Timberwolves @ 76ers – Temporada regular
 LOCATION:Philadelphia (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270118-min-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270118T220000Z
 DTEND:20270119T003000Z
 SUMMARY:NBA Timberwolves @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270121-hou-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270121T010000Z
 DTEND:20270121T033000Z
 SUMMARY:NBA Rockets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270123-min-sas@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270123T023000Z
 DTEND:20270123T050000Z
 SUMMARY:NBA Timberwolves @ Spurs – Temporada regular
 LOCATION:San Antonio (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270124-min-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270124T230000Z
 DTEND:20270125T013000Z
 SUMMARY:NBA Timberwolves @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270126-min-mem@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270126T010000Z
 DTEND:20270126T033000Z
 SUMMARY:NBA Timberwolves @ Grizzlies – Temporada regular
 LOCATION:Memphis (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270128-den-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270128T023000Z
 DTEND:20270128T050000Z
 SUMMARY:NBA Nuggets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270130-cha-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270130T023000Z
 DTEND:20270130T050000Z
 SUMMARY:NBA Hornets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270131-phx-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270131T230000Z
 DTEND:20270201T013000Z
 SUMMARY:NBA Suns @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270203-min-por@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270203T040000Z
 DTEND:20270203T063000Z
 SUMMARY:NBA Timberwolves @ Trail Blazers – Temporada regular
 LOCATION:Portland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270205-min-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270205T030000Z
 DTEND:20270205T053000Z
 SUMMARY:NBA Timberwolves @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270206-mia-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270206T200000Z
 DTEND:20270206T223000Z
 SUMMARY:NBA Heat @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270207-uta-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270207T203000Z
 DTEND:20270207T230000Z
 SUMMARY:NBA Jazz @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270210-min-bkn@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270210T003000Z
 DTEND:20270210T030000Z
 SUMMARY:NBA Timberwolves @ Nets – Temporada regular
 LOCATION:Brooklyn (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270213-min-bos@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270213T010000Z
 DTEND:20270213T033000Z
 SUMMARY:NBA Timberwolves @ Celtics – Temporada regular
 LOCATION:Boston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270215-min-cha@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270215T170000Z
 DTEND:20270215T193000Z
 SUMMARY:NBA Timberwolves @ Hornets – Temporada regular
 LOCATION:Charlotte (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270219-sas-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270219T003000Z
 DTEND:20270219T030000Z
 SUMMARY:NBA Spurs @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270227-ind-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270227T010000Z
 DTEND:20270227T033000Z
 SUMMARY:NBA Pacers @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270301-bos-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270301T000000Z
 DTEND:20270301T023000Z
 SUMMARY:NBA Celtics @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270303-min-okc@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270303T010000Z
 DTEND:20270303T033000Z
 SUMMARY:NBA Timberwolves @ Thunder – Temporada regular
 LOCATION:Oklahoma City (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270306-min-phx@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270306T020000Z
 DTEND:20270306T043000Z
 SUMMARY:NBA Timberwolves @ Suns – Temporada regular
 LOCATION:Phoenix (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270307-min-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270307T203000Z
 DTEND:20270307T230000Z
 SUMMARY:NBA Timberwolves @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270309-nop-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270309T010000Z
 DTEND:20270309T033000Z
 SUMMARY:NBA Pelicans @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270311-atl-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270311T023000Z
 DTEND:20270311T050000Z
 SUMMARY:NBA Hawks @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270314-phi-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270314T013000Z
 DTEND:20270314T040000Z
 SUMMARY:NBA 76ers @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270315-was-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270315T000000Z
 DTEND:20270315T023000Z
 SUMMARY:NBA Wizards @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270317-min-nop@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270317T000000Z
 DTEND:20270317T023000Z
 SUMMARY:NBA Timberwolves @ Pelicans – Temporada regular
 LOCATION:New Orleans (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270319-min-uta@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270319T010000Z
 DTEND:20270319T033000Z
 SUMMARY:NBA Timberwolves @ Jazz – Temporada regular
 LOCATION:Utah (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270323-det-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270323T013000Z
 DTEND:20270323T040000Z
 SUMMARY:NBA Pistons @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270325-dal-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270325T000000Z
 DTEND:20270325T023000Z
 SUMMARY:NBA Mavericks @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270327-orl-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270327T000000Z
 DTEND:20270327T023000Z
 SUMMARY:NBA Magic @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270328-okc-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270328T233000Z
 DTEND:20270329T020000Z
 SUMMARY:NBA Thunder @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270329-min-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270329T230000Z
 DTEND:20270330T013000Z
 SUMMARY:NBA Timberwolves @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270401-sac-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270401T000000Z
 DTEND:20270401T023000Z
 SUMMARY:NBA Kings @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270402-gsw-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270402T233000Z
 DTEND:20270403T020000Z
 SUMMARY:NBA Warriors @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270404-min-dal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270404T190000Z
 DTEND:20270404T213000Z
 SUMMARY:NBA Timberwolves @ Mavericks – Temporada regular
 LOCATION:Dallas (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-min-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T023000Z
 DTEND:20270407T050000Z
 SUMMARY:NBA Timberwolves @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270408-min-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270408T020000Z
 DTEND:20270408T043000Z
 SUMMARY:NBA Timberwolves @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270410-min-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270410T020000Z
 DTEND:20270410T043000Z
 SUMMARY:NBA Timberwolves @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270412-hou-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270412T003000Z
 DTEND:20270412T030000Z
 SUMMARY:NBA Rockets @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-803-play-in@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
 LOCATION:EUA
 DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
  frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
-  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
- League Pass\; YouTube NBA Brasil (jogos selecionados).
+  o evento marca o dia.\nOnde assistir: Prime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
@@ -781,7 +727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-finais-jogo1@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270604T003000Z
 DTEND:20270604T030000Z
 SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
@@ -789,8 +735,7 @@ LOCATION:A definir (EUA)
 DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
  da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
  .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
- sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
- l (jogos selecionados).
+ sistir: ESPN e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

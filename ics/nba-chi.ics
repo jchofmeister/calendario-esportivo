@@ -9,778 +9,723 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nba-20261222-chi-mia@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261222T003000Z
 DTEND:20261222T030000Z
 SUMMARY:NBA Bulls @ Heat – Temporada regular
 LOCATION:Miami (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261224-chi-mia@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261224T003000Z
 DTEND:20261224T030000Z
 SUMMARY:NBA Bulls @ Heat – Temporada regular
 LOCATION:Miami (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261227-det-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261227T010000Z
 DTEND:20261227T033000Z
 SUMMARY:NBA Pistons @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261230-chi-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261230T000000Z
 DTEND:20261230T023000Z
 SUMMARY:NBA Bulls @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261231-bos-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261231T010000Z
 DTEND:20261231T033000Z
 SUMMARY:NBA Celtics @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270103-lal-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270103T010000Z
 DTEND:20270103T033000Z
 SUMMARY:NBA Lakers @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270105-chi-ind@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270105T000000Z
 DTEND:20270105T023000Z
 SUMMARY:NBA Bulls @ Pacers – Temporada regular
 LOCATION:Indiana (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270106-mil-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270106T010000Z
 DTEND:20270106T033000Z
 SUMMARY:NBA Bucks @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270108-chi-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270108T030000Z
 DTEND:20270108T053000Z
 SUMMARY:NBA Bulls @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270110-chi-gsw@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270110T013000Z
 DTEND:20270110T040000Z
 SUMMARY:NBA Bulls @ Warriors – Temporada regular
 LOCATION:Golden State (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270111-chi-phx@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270111T000000Z
 DTEND:20270111T023000Z
 SUMMARY:NBA Bulls @ Suns – Temporada regular
 LOCATION:Phoenix (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270113-chi-uta@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:NBA Bulls @ Jazz – Temporada regular
 LOCATION:Utah (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270115-min-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270115T010000Z
 DTEND:20270115T033000Z
 SUMMARY:NBA Timberwolves @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270117-tor-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270117T203000Z
 DTEND:20270117T230000Z
 SUMMARY:NBA Raptors @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270120-chi-tor@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270120T000000Z
 DTEND:20270120T023000Z
 SUMMARY:NBA Bulls @ Raptors – Temporada regular
 LOCATION:Toronto (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270121-chi-bkn@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270121T000000Z
 DTEND:20270121T023000Z
 SUMMARY:NBA Bulls @ Nets – Temporada regular
 LOCATION:Brooklyn (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270123-phi-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270123T220000Z
 DTEND:20270124T003000Z
 SUMMARY:NBA 76ers @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270126-dal-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270126T010000Z
 DTEND:20270126T033000Z
 SUMMARY:NBA Mavericks @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270127-chi-ind@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270127T000000Z
 DTEND:20270127T023000Z
 SUMMARY:NBA Bulls @ Pacers – Temporada regular
 LOCATION:Indiana (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270129-chi-orl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270129T000000Z
 DTEND:20270129T023000Z
 SUMMARY:NBA Bulls @ Magic – Temporada regular
 LOCATION:Orlando (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270131-chi-okc@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270131T230000Z
 DTEND:20270201T013000Z
 SUMMARY:NBA Bulls @ Thunder – Temporada regular
 LOCATION:Oklahoma City (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270203-chi-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270203T000000Z
 DTEND:20270203T023000Z
 SUMMARY:NBA Bulls @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270205-okc-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270205T010000Z
 DTEND:20270205T033000Z
 SUMMARY:NBA Thunder @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270207-nop-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270207T010000Z
 DTEND:20270207T033000Z
 SUMMARY:NBA Pelicans @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270209-chi-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270209T000000Z
 DTEND:20270209T023000Z
 SUMMARY:NBA Bulls @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270210-gsw-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270210T010000Z
 DTEND:20270210T033000Z
 SUMMARY:NBA Warriors @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270212-chi-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270212T020000Z
 DTEND:20270212T043000Z
 SUMMARY:NBA Bulls @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270214-chi-por@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270214T203000Z
 DTEND:20270214T230000Z
 SUMMARY:NBA Bulls @ Trail Blazers – Temporada regular
 LOCATION:Portland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270217-chi-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270217T030000Z
 DTEND:20270217T053000Z
 SUMMARY:NBA Bulls @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270218-chi-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270218T033000Z
 DTEND:20270218T060000Z
 SUMMARY:NBA Bulls @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270226-atl-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270226T010000Z
 DTEND:20270226T033000Z
 SUMMARY:NBA Hawks @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270228-bkn-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270228T010000Z
 DTEND:20270228T033000Z
 SUMMARY:NBA Nets @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270302-chi-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270302T000000Z
 DTEND:20270302T023000Z
 SUMMARY:NBA Bulls @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270304-chi-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270304T000000Z
 DTEND:20270304T023000Z
 SUMMARY:NBA Bulls @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270306-cha-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270306T220000Z
 DTEND:20270307T003000Z
 SUMMARY:NBA Hornets @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270307-por-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270307T220000Z
 DTEND:20270308T003000Z
 SUMMARY:NBA Trail Blazers @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270310-bos-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270310T010000Z
 DTEND:20270310T033000Z
 SUMMARY:NBA Celtics @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270312-phx-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270312T010000Z
 DTEND:20270312T033000Z
 SUMMARY:NBA Suns @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270314-mem-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270314T010000Z
 DTEND:20270314T033000Z
 SUMMARY:NBA Grizzlies @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270316-orl-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270316T000000Z
 DTEND:20270316T023000Z
 SUMMARY:NBA Magic @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270317-chi-phi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270317T230000Z
 DTEND:20270318T013000Z
 SUMMARY:NBA Bulls @ 76ers – Temporada regular
 LOCATION:Philadelphia (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270320-chi-cle@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270320T233000Z
 DTEND:20270321T020000Z
 SUMMARY:NBA Bulls @ Cavaliers – Temporada regular
 LOCATION:Cleveland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270323-sac-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270323T000000Z
 DTEND:20270323T023000Z
 SUMMARY:NBA Kings @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270325-orl-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270325T000000Z
 DTEND:20270325T023000Z
 SUMMARY:NBA Magic @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270326-chi-mem@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270326T000000Z
 DTEND:20270326T023000Z
 SUMMARY:NBA Bulls @ Grizzlies – Temporada regular
 LOCATION:Memphis (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270328-lac-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270328T000000Z
 DTEND:20270328T023000Z
 SUMMARY:NBA Clippers @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270330-ind-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270330T000000Z
 DTEND:20270330T023000Z
 SUMMARY:NBA Pacers @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270331-chi-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270331T230000Z
 DTEND:20270401T013000Z
 SUMMARY:NBA Bulls @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270403-det-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270403T000000Z
 DTEND:20270403T023000Z
 SUMMARY:NBA Pistons @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270404-chi-hou@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270404T200000Z
 DTEND:20270404T223000Z
 SUMMARY:NBA Bulls @ Rockets – Temporada regular
 LOCATION:Houston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-chi-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T000000Z
 DTEND:20270407T023000Z
 SUMMARY:NBA Bulls @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270408-cha-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270408T000000Z
 DTEND:20270408T023000Z
 SUMMARY:NBA Hornets @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270410-mil-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270410T000000Z
 DTEND:20270410T023000Z
 SUMMARY:NBA Bucks @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270411-chi-nop@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270411T220000Z
 DTEND:20270412T003000Z
 SUMMARY:NBA Bulls @ Pelicans – Temporada regular
 LOCATION:New Orleans (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-803-play-in@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
 LOCATION:EUA
 DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
  frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
-  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
- League Pass\; YouTube NBA Brasil (jogos selecionados).
+  o evento marca o dia.\nOnde assistir: Prime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
@@ -795,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-finais-jogo1@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270604T003000Z
 DTEND:20270604T030000Z
 SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
@@ -803,8 +748,7 @@ LOCATION:A definir (EUA)
 DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
  da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
  .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
- sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
- l (jogos selecionados).
+ sistir: ESPN e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

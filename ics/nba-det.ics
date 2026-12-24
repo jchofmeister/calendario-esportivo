@@ -9,778 +9,723 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nba-20261223-det-okc@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261223T010000Z
 DTEND:20261223T033000Z
 SUMMARY:NBA Pistons @ Thunder – Temporada regular
 LOCATION:Oklahoma City (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261224-det-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261224T000000Z
 DTEND:20261224T023000Z
 SUMMARY:NBA Pistons @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261227-det-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261227T010000Z
 DTEND:20261227T033000Z
 SUMMARY:NBA Pistons @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261228-por-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261228T000000Z
 DTEND:20261228T023000Z
 SUMMARY:NBA Trail Blazers @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261231-nop-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261231T000000Z
 DTEND:20261231T023000Z
 SUMMARY:NBA Pelicans @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270102-orl-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270102T003000Z
 DTEND:20270102T030000Z
 SUMMARY:NBA Magic @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270103-det-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270103T220000Z
 DTEND:20270104T003000Z
 SUMMARY:NBA Pistons @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270106-det-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270106T030000Z
 DTEND:20270106T053000Z
 SUMMARY:NBA Pistons @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270108-det-gsw@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270108T030000Z
 DTEND:20270108T053000Z
 SUMMARY:NBA Pistons @ Warriors – Temporada regular
 LOCATION:Golden State (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270109-det-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270109T030000Z
 DTEND:20270109T053000Z
 SUMMARY:NBA Pistons @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270110-uta-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270110T230000Z
 DTEND:20270111T013000Z
 SUMMARY:NBA Jazz @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270113-det-tor@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270113T003000Z
 DTEND:20270113T030000Z
 SUMMARY:NBA Pistons @ Raptors – Temporada regular
 LOCATION:Toronto (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270115-dal-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270115T000000Z
 DTEND:20270115T023000Z
 SUMMARY:NBA Mavericks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270117-det-hou@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270117T013000Z
 DTEND:20270117T040000Z
 SUMMARY:NBA Pistons @ Rockets – Temporada regular
 LOCATION:Houston (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270118-det-cle@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270118T170000Z
 DTEND:20270118T193000Z
 SUMMARY:NBA Pistons @ Cavaliers – Temporada regular
 LOCATION:Cleveland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270123-ind-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270123T003000Z
 DTEND:20270123T030000Z
 SUMMARY:NBA Pacers @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270124-min-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270124T230000Z
 DTEND:20270125T013000Z
 SUMMARY:NBA Timberwolves @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270127-atl-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270127T000000Z
 DTEND:20270127T023000Z
 SUMMARY:NBA Hawks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270128-det-cle@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270128T000000Z
 DTEND:20270128T023000Z
 SUMMARY:NBA Pistons @ Cavaliers – Temporada regular
 LOCATION:Cleveland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270130-det-dal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270130T010000Z
 DTEND:20270130T033000Z
 SUMMARY:NBA Pistons @ Mavericks – Temporada regular
 LOCATION:Dallas (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270131-sac-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270131T200000Z
 DTEND:20270131T223000Z
 SUMMARY:NBA Kings @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270203-chi-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270203T000000Z
 DTEND:20270203T023000Z
 SUMMARY:NBA Bulls @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270204-nyk-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270204T000000Z
 DTEND:20270204T023000Z
 SUMMARY:NBA Knicks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270206-det-phi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270206T000000Z
 DTEND:20270206T023000Z
 SUMMARY:NBA Pistons @ 76ers – Temporada regular
 LOCATION:Philadelphia (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270207-gsw-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270207T200000Z
 DTEND:20270207T223000Z
 SUMMARY:NBA Warriors @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270210-det-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270210T033000Z
 DTEND:20270210T060000Z
 SUMMARY:NBA Pistons @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270211-det-phx@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270211T020000Z
 DTEND:20270211T043000Z
 SUMMARY:NBA Pistons @ Suns – Temporada regular
 LOCATION:Phoenix (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270213-det-por@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270213T203000Z
 DTEND:20270213T230000Z
 SUMMARY:NBA Pistons @ Trail Blazers – Temporada regular
 LOCATION:Portland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270216-det-uta@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270216T020000Z
 DTEND:20270216T043000Z
 SUMMARY:NBA Pistons @ Jazz – Temporada regular
 LOCATION:Utah (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270218-nyk-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270218T000000Z
 DTEND:20270218T023000Z
 SUMMARY:NBA Knicks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270226-mia-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270226T000000Z
 DTEND:20270226T023000Z
 SUMMARY:NBA Heat @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270227-okc-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270227T223000Z
 DTEND:20270228T010000Z
 SUMMARY:NBA Thunder @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270302-chi-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270302T000000Z
 DTEND:20270302T023000Z
 SUMMARY:NBA Bulls @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270303-det-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270303T010000Z
 DTEND:20270303T033000Z
 SUMMARY:NBA Pistons @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270306-bos-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270306T000000Z
 DTEND:20270306T023000Z
 SUMMARY:NBA Celtics @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270310-cle-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270310T010000Z
 DTEND:20270310T033000Z
 SUMMARY:NBA Cavaliers @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270312-mil-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270312T000000Z
 DTEND:20270312T023000Z
 SUMMARY:NBA Bucks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270313-bkn-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270313T200000Z
 DTEND:20270313T223000Z
 SUMMARY:NBA Nets @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270314-det-tor@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270314T210000Z
 DTEND:20270314T233000Z
 SUMMARY:NBA Pistons @ Raptors – Temporada regular
 LOCATION:Toronto (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270317-det-ind@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270317T000000Z
 DTEND:20270317T023000Z
 SUMMARY:NBA Pistons @ Pacers – Temporada regular
 LOCATION:Indiana (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270319-det-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270319T000000Z
 DTEND:20270319T023000Z
 SUMMARY:NBA Pistons @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270321-cha-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270321T000000Z
 DTEND:20270321T023000Z
 SUMMARY:NBA Hornets @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270323-det-min@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270323T013000Z
 DTEND:20270323T040000Z
 SUMMARY:NBA Pistons @ Timberwolves – Temporada regular
 LOCATION:Minnesota (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270324-det-cha@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270324T230000Z
 DTEND:20270325T013000Z
 SUMMARY:NBA Pistons @ Hornets – Temporada regular
 LOCATION:Charlotte (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270325-hou-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270325T230000Z
 DTEND:20270326T013000Z
 SUMMARY:NBA Rockets @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270327-sas-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270327T190000Z
 DTEND:20270327T213000Z
 SUMMARY:NBA Spurs @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270329-lac-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270329T230000Z
 DTEND:20270330T013000Z
 SUMMARY:NBA Clippers @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270331-tor-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270331T230000Z
 DTEND:20270401T013000Z
 SUMMARY:NBA Raptors @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270403-det-chi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270403T000000Z
 DTEND:20270403T023000Z
 SUMMARY:NBA Pistons @ Bulls – Temporada regular
 LOCATION:Chicago (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270404-mia-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270404T190000Z
 DTEND:20270404T213000Z
 SUMMARY:NBA Heat @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-det-mem@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T000000Z
 DTEND:20270407T023000Z
 SUMMARY:NBA Pistons @ Grizzlies – Temporada regular
 LOCATION:Memphis (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-ind-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T230000Z
 DTEND:20270408T013000Z
 SUMMARY:NBA Pacers @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270409-det-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270409T230000Z
 DTEND:20270410T013000Z
 SUMMARY:NBA Pistons @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270411-det-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270411T220000Z
 DTEND:20270412T003000Z
 SUMMARY:NBA Pistons @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-803-play-in@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
 LOCATION:EUA
 DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
  frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
-  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
- League Pass\; YouTube NBA Brasil (jogos selecionados).
+  o evento marca o dia.\nOnde assistir: Prime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
@@ -795,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-finais-jogo1@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270604T003000Z
 DTEND:20270604T030000Z
 SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
@@ -803,8 +748,7 @@ LOCATION:A definir (EUA)
 DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
  da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
  .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
- sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
- l (jogos selecionados).
+ sistir: ESPN e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

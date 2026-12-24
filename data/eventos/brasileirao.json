@@ -3,25 +3,22 @@
   "competicao": "brasileirao",
   "etapa": 1,
   "tipo": "playoff",
-  "sessao": "Supercopa Rei",
-  "evento": "Campeão do Brasileirão x campeão da Copa do Brasil 2026",
-  "local": "A definir",
+  "sessao": "Flamengo x Palmeiras",
+  "evento": "Supercopa Rei · jogo único",
+  "local": "A definir (favorito: Mané Garrincha, Brasília)",
   "inicio": "2027-01-24",
   "fim": "2027-01-25",
   "dia_inteiro": true,
-  "horario_estimado": true
- },
- {
-  "competicao": "brasileirao",
-  "etapa": 2,
-  "tipo": "evento",
-  "sessao": "1ª rodada",
-  "evento": "Abertura do Brasileirão 2027",
-  "local": "",
-  "inicio": "2027-01-27",
-  "fim": "2027-01-28",
-  "dia_inteiro": true,
-  "horario_estimado": true
+  "horario_estimado": true,
+  "times": [
+   "FLAMENGO",
+   "PALMEIRAS"
+  ],
+  "obs": "Campeão brasileiro (Flamengo) x campeão da Copa do Brasil (Palmeiras). A CBF ainda não oficializou horário nem estádio; o Mané Garrincha, em Brasília, é o favorito.",
+  "uid": "brasileirao-2027-supercopa-rei",
+  "tv": [
+   "Transmissão ainda não anunciada pela CBF"
+  ]
  },
  {
   "competicao": "brasileirao",
@@ -38,10 +35,6458 @@
  {
   "competicao": "brasileirao",
   "etapa": 4,
-  "tipo": "evento",
-  "sessao": "38ª rodada",
-  "evento": "Última rodada",
-  "local": "",
+  "tipo": "jogo",
+  "sessao": "Fluminense x Mirassol",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r1-fluminense-mirassol",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Vasco x Corinthians",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r1-vasco-corinthians",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Fortaleza",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r1-palmeiras-fortaleza",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Bahia",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r1-sao-paulo-bahia",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Coritiba",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r1-novorizontino-coritiba",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Juventude",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r1-atletico-mg-juventude",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Red Bull Bragantino",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r1-gremio-bragantino",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Santos",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r1-athletico-pr-santos",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Vitória x Cruzeiro",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r1-vitoria-cruzeiro",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 4,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Flamengo",
+  "evento": "Rodada 1 · 27/01 ou 28/01 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r1-vila-nova-flamengo",
+  "inicio": "2027-01-27",
+  "fim": "2027-01-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Athletico-PR",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r2-flamengo-athletico-pr",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Vitória",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r2-bragantino-vitoria",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Fluminense",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r2-corinthians-fluminense",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Santos x Atlético-MG",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r2-santos-atletico-mg",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Grêmio",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r2-mirassol-gremio",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Palmeiras",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r2-cruzeiro-palmeiras",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Juventude x São Paulo",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r2-juventude-sao-paulo",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Vasco",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r2-coritiba-vasco",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Bahia x Novorizontino",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r2-bahia-novorizontino",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 5,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Vila Nova",
+  "evento": "Rodada 2 · 03/02 ou 04/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r2-fortaleza-vila-nova",
+  "inicio": "2027-02-03",
+  "fim": "2027-02-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Bahia",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r3-fluminense-bahia",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Mirassol",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r3-bragantino-mirassol",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Vasco",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r3-palmeiras-vasco",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Cruzeiro",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r3-sao-paulo-cruzeiro",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Santos",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r3-novorizontino-santos",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Corinthians",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r3-atletico-mg-corinthians",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Flamengo",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r3-gremio-flamengo",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Juventude",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r3-athletico-pr-juventude",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Vitória x Vila Nova",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r3-vitoria-vila-nova",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 6,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Coritiba",
+  "evento": "Rodada 3 · 10/02 ou 11/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r3-fortaleza-coritiba",
+  "inicio": "2027-02-10",
+  "fim": "2027-02-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Fortaleza",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r4-flamengo-fortaleza",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Vasco x Novorizontino",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r4-vasco-novorizontino",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Red Bull Bragantino",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r4-corinthians-bragantino",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Santos x Vitória",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r4-santos-vitoria",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Mirassol x São Paulo",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r4-mirassol-sao-paulo",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Fluminense",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r4-cruzeiro-fluminense",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Juventude x Palmeiras",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r4-juventude-palmeiras",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Grêmio",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r4-coritiba-gremio",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Bahia x Atlético-MG",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r4-bahia-atletico-mg",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 7,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Athletico-PR",
+  "evento": "Rodada 4 · 17/02 ou 18/02 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r4-vila-nova-athletico-pr",
+  "inicio": "2027-02-17",
+  "fim": "2027-02-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Grêmio",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r5-fluminense-gremio",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Vasco x Flamengo",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r5-vasco-flamengo",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Mirassol",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r5-palmeiras-mirassol",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Corinthians",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r5-sao-paulo-corinthians",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Red Bull Bragantino",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r5-novorizontino-bragantino",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Cruzeiro",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r5-atletico-mg-cruzeiro",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Juventude x Vila Nova",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r5-juventude-vila-nova",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Coritiba",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r5-athletico-pr-coritiba",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Bahia x Vitória",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r5-bahia-vitoria",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 8,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Santos",
+  "evento": "Rodada 5 · 10/03 ou 11/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r5-fortaleza-santos",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Juventude",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r6-flamengo-juventude",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Coritiba",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r6-bragantino-coritiba",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Novorizontino",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r6-corinthians-novorizontino",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Santos x Palmeiras",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r6-santos-palmeiras",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Fortaleza",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r6-mirassol-fortaleza",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Bahia",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r6-cruzeiro-bahia",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Atlético-MG",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r6-gremio-atletico-mg",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Fluminense",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r6-athletico-pr-fluminense",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Vitória x São Paulo",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r6-vitoria-sao-paulo",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 9,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Vasco",
+  "evento": "Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r6-vila-nova-vasco",
+  "inicio": "2027-03-13",
+  "fim": "2027-03-16",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Vila Nova",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r7-fluminense-vila-nova",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Vasco x Athletico-PR",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r7-vasco-athletico-pr",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Flamengo",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r7-palmeiras-flamengo",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Grêmio",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r7-sao-paulo-gremio",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Vitória",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r7-novorizontino-vitoria",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Red Bull Bragantino",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r7-atletico-mg-bragantino",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Juventude x Cruzeiro",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r7-juventude-cruzeiro",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Mirassol",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r7-coritiba-mirassol",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Bahia x Santos",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r7-bahia-santos",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 10,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Corinthians",
+  "evento": "Rodada 7 · 20/03 ou 21/03 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r7-fortaleza-corinthians",
+  "inicio": "2027-03-20",
+  "fim": "2027-03-22",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Atlético-MG",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r8-fluminense-atletico-mg",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x São Paulo",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r8-bragantino-sao-paulo",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Coritiba",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r8-corinthians-coritiba",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Santos x Flamengo",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r8-santos-flamengo",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Bahia",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r8-mirassol-bahia",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Vasco",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r8-cruzeiro-vasco",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Fortaleza",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r8-gremio-fortaleza",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Novorizontino",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r8-athletico-pr-novorizontino",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Vitória x Juventude",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r8-vitoria-juventude",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 11,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Palmeiras",
+  "evento": "Rodada 8 · 31/03 ou 01/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r8-vila-nova-palmeiras",
+  "inicio": "2027-03-31",
+  "fim": "2027-04-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Cruzeiro",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r9-flamengo-cruzeiro",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Vasco x Grêmio",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r9-vasco-gremio",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Athletico-PR",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r9-palmeiras-athletico-pr",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Santos x São Paulo",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r9-santos-sao-paulo",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Mirassol",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r9-novorizontino-mirassol",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Vitória",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r9-atletico-mg-vitoria",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Juventude x Fluminense",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r9-juventude-fluminense",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Vila Nova",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r9-coritiba-vila-nova",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Bahia x Corinthians",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r9-bahia-corinthians",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 12,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Red Bull Bragantino",
+  "evento": "Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r9-fortaleza-bragantino",
+  "inicio": "2027-04-03",
+  "fim": "2027-04-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Flamengo",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r10-fluminense-flamengo",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Juventude",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r10-bragantino-juventude",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Corinthians",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r10-palmeiras-corinthians",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Novorizontino",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r10-sao-paulo-novorizontino",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Cruzeiro",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r10-mirassol-cruzeiro",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Coritiba",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r10-atletico-mg-coritiba",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Santos",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r10-gremio-santos",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Fortaleza",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r10-athletico-pr-fortaleza",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Vitória x Vasco",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r10-vitoria-vasco",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 13,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Bahia",
+  "evento": "Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r10-vila-nova-bahia",
+  "inicio": "2027-04-10",
+  "fim": "2027-04-13",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Vitória",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r11-flamengo-vitoria",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Vasco x Atlético-MG",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r11-vasco-atletico-mg",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Vila Nova",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r11-corinthians-vila-nova",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Santos x Mirassol",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r11-santos-mirassol",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Palmeiras",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r11-novorizontino-palmeiras",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Athletico-PR",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r11-cruzeiro-athletico-pr",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Juventude x Grêmio",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r11-juventude-gremio",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Coritiba x São Paulo",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r11-coritiba-sao-paulo",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Bahia x Red Bull Bragantino",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r11-bahia-bragantino",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 14,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Fluminense",
+  "evento": "Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r11-fortaleza-fluminense",
+  "inicio": "2027-04-17",
+  "fim": "2027-04-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Santos",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r12-fluminense-santos",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Cruzeiro",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r12-bragantino-cruzeiro",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Juventude",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r12-corinthians-juventude",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Vasco",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r12-sao-paulo-vasco",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Flamengo",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r12-mirassol-flamengo",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Vila Nova",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r12-atletico-mg-vila-nova",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Athletico-PR",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r12-gremio-athletico-pr",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Bahia",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r12-coritiba-bahia",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Vitória x Palmeiras",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r12-vitoria-palmeiras",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 15,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Novorizontino",
+  "evento": "Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r12-fortaleza-novorizontino",
+  "inicio": "2027-04-24",
+  "fim": "2027-04-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Corinthians",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r13-flamengo-corinthians",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Vasco x Red Bull Bragantino",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r13-vasco-bragantino",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Atlético-MG",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r13-palmeiras-atletico-mg",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Santos x Coritiba",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r13-santos-coritiba",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Fluminense",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r13-novorizontino-fluminense",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Grêmio",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r13-cruzeiro-gremio",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Juventude x Mirassol",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r13-juventude-mirassol",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Vitória",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r13-athletico-pr-vitoria",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Bahia x Fortaleza",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r13-bahia-fortaleza",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 16,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x São Paulo",
+  "evento": "Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r13-vila-nova-sao-paulo",
+  "inicio": "2027-05-01",
+  "fim": "2027-05-04",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Vasco",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r14-fluminense-vasco",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Palmeiras",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r14-bragantino-palmeiras",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Santos",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r14-corinthians-santos",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Athletico-PR",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r14-sao-paulo-athletico-pr",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Vila Nova",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r14-novorizontino-vila-nova",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Mirassol",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r14-atletico-mg-mirassol",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Vitória",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r14-gremio-vitoria",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Cruzeiro",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r14-coritiba-cruzeiro",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Bahia x Flamengo",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r14-bahia-flamengo",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 17,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Juventude",
+  "evento": "Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r14-fortaleza-juventude",
+  "inicio": "2027-05-08",
+  "fim": "2027-05-11",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Novorizontino",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r15-flamengo-novorizontino",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Vasco x Bahia",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r15-vasco-bahia",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x São Paulo",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r15-palmeiras-sao-paulo",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Santos x Red Bull Bragantino",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r15-santos-bragantino",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Corinthians",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r15-mirassol-corinthians",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Fortaleza",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r15-cruzeiro-fortaleza",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Juventude x Coritiba",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r15-juventude-coritiba",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Atlético-MG",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r15-athletico-pr-atletico-mg",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Vitória x Fluminense",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r15-vitoria-fluminense",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 18,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Grêmio",
+  "evento": "Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r15-vila-nova-gremio",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Palmeiras",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r16-fluminense-palmeiras",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Vila Nova",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r16-bragantino-vila-nova",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Cruzeiro",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r16-corinthians-cruzeiro",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Santos x Juventude",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r16-santos-juventude",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Vasco",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r16-mirassol-vasco",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x São Paulo",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r16-atletico-mg-sao-paulo",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Novorizontino",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r16-gremio-novorizontino",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Flamengo",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r16-coritiba-flamengo",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Bahia x Athletico-PR",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r16-bahia-athletico-pr",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 19,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Vitória",
+  "evento": "Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r16-fortaleza-vitoria",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-25",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Red Bull Bragantino",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r17-flamengo-bragantino",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Vasco x Fortaleza",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r17-vasco-fortaleza",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Grêmio",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r17-palmeiras-gremio",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Fluminense",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r17-sao-paulo-fluminense",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Atlético-MG",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r17-novorizontino-atletico-mg",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Santos",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r17-cruzeiro-santos",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Juventude x Bahia",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r17-juventude-bahia",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Corinthians",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r17-athletico-pr-corinthians",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Vitória x Coritiba",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r17-vitoria-coritiba",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 20,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Mirassol",
+  "evento": "Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r17-vila-nova-mirassol",
+  "inicio": "2027-05-29",
+  "fim": "2027-06-01",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Flamengo x São Paulo",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r18-flamengo-sao-paulo",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Fluminense",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r18-bragantino-fluminense",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Vitória",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r18-corinthians-vitoria",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Santos x Vila Nova",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r18-santos-vila-nova",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Athletico-PR",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r18-mirassol-athletico-pr",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Novorizontino",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r18-cruzeiro-novorizontino",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Juventude x Vasco",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r18-juventude-vasco",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Palmeiras",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r18-coritiba-palmeiras",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Bahia x Grêmio",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r18-bahia-gremio",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 21,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Atlético-MG",
+  "evento": "Rodada 18 · 05/06 ou 06/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r18-fortaleza-atletico-mg",
+  "inicio": "2027-06-05",
+  "fim": "2027-06-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Coritiba",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r19-fluminense-coritiba",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Vasco x Santos",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r19-vasco-santos",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Bahia",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r19-palmeiras-bahia",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Fortaleza",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r19-sao-paulo-fortaleza",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Juventude",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r19-novorizontino-juventude",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Flamengo",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r19-atletico-mg-flamengo",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Corinthians",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r19-gremio-corinthians",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Red Bull Bragantino",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r19-athletico-pr-bragantino",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Vitória x Mirassol",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r19-vitoria-mirassol",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 22,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Cruzeiro",
+  "evento": "Rodada 19 · 16/06 ou 17/06 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r19-vila-nova-cruzeiro",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-18",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Vila Nova",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r20-flamengo-vila-nova",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Grêmio",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r20-bragantino-gremio",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Vasco",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r20-corinthians-vasco",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Santos x Athletico-PR",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r20-santos-athletico-pr",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Fluminense",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r20-mirassol-fluminense",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Vitória",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r20-cruzeiro-vitoria",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Juventude x Atlético-MG",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r20-juventude-atletico-mg",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Novorizontino",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r20-coritiba-novorizontino",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Bahia x São Paulo",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r20-bahia-sao-paulo",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 23,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Palmeiras",
+  "evento": "Rodada 20 · 28/07 ou 29/07 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r20-fortaleza-palmeiras",
+  "inicio": "2027-07-28",
+  "fim": "2027-07-30",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Corinthians",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r21-fluminense-corinthians",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Vasco x Coritiba",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r21-vasco-coritiba",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Cruzeiro",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r21-palmeiras-cruzeiro",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Juventude",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r21-sao-paulo-juventude",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Bahia",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r21-novorizontino-bahia",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Santos",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r21-atletico-mg-santos",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Mirassol",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r21-gremio-mirassol",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Flamengo",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r21-athletico-pr-flamengo",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Vitória x Red Bull Bragantino",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r21-vitoria-bragantino",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 24,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Fortaleza",
+  "evento": "Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r21-vila-nova-fortaleza",
+  "inicio": "2027-07-31",
+  "fim": "2027-08-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Grêmio",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r22-flamengo-gremio",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Vasco x Palmeiras",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r22-vasco-palmeiras",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Atlético-MG",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r22-corinthians-atletico-mg",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Santos x Novorizontino",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r22-santos-novorizontino",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Red Bull Bragantino",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r22-mirassol-bragantino",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x São Paulo",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r22-cruzeiro-sao-paulo",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Juventude x Athletico-PR",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r22-juventude-athletico-pr",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Fortaleza",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r22-coritiba-fortaleza",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Bahia x Fluminense",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r22-bahia-fluminense",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 25,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Vitória",
+  "evento": "Rodada 22 · 04/08 ou 05/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r22-vila-nova-vitoria",
+  "inicio": "2027-08-04",
+  "fim": "2027-08-06",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Cruzeiro",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r23-fluminense-cruzeiro",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Corinthians",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r23-bragantino-corinthians",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Juventude",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r23-palmeiras-juventude",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Mirassol",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r23-sao-paulo-mirassol",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Vasco",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r23-novorizontino-vasco",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Bahia",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r23-atletico-mg-bahia",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Coritiba",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r23-gremio-coritiba",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Vila Nova",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r23-athletico-pr-vila-nova",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Vitória x Santos",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r23-vitoria-santos",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 26,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Flamengo",
+  "evento": "Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r23-fortaleza-flamengo",
+  "inicio": "2027-08-07",
+  "fim": "2027-08-10",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Vasco",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r24-flamengo-vasco",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Novorizontino",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r24-bragantino-novorizontino",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Corinthians x São Paulo",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r24-corinthians-sao-paulo",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Santos x Fortaleza",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r24-santos-fortaleza",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Palmeiras",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r24-mirassol-palmeiras",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Atlético-MG",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r24-cruzeiro-atletico-mg",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Fluminense",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r24-gremio-fluminense",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Athletico-PR",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r24-coritiba-athletico-pr",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Vitória x Bahia",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r24-vitoria-bahia",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 27,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Juventude",
+  "evento": "Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r24-vila-nova-juventude",
+  "inicio": "2027-08-14",
+  "fim": "2027-08-17",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Athletico-PR",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r25-fluminense-athletico-pr",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Vasco x Vila Nova",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r25-vasco-vila-nova",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Santos",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r25-palmeiras-santos",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Vitória",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r25-sao-paulo-vitoria",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Corinthians",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r25-novorizontino-corinthians",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Grêmio",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r25-atletico-mg-gremio",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Juventude x Flamengo",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r25-juventude-flamengo",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Red Bull Bragantino",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r25-coritiba-bragantino",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Bahia x Cruzeiro",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r25-bahia-cruzeiro",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 28,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Mirassol",
+  "evento": "Rodada 25 · 25/08 ou 26/08 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r25-fortaleza-mirassol",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Palmeiras",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r26-flamengo-palmeiras",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Atlético-MG",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r26-bragantino-atletico-mg",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Fortaleza",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r26-corinthians-fortaleza",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Santos x Bahia",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r26-santos-bahia",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Coritiba",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r26-mirassol-coritiba",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Juventude",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r26-cruzeiro-juventude",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Grêmio x São Paulo",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r26-gremio-sao-paulo",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Vasco",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r26-athletico-pr-vasco",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Vitória x Novorizontino",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r26-vitoria-novorizontino",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 29,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Fluminense",
+  "evento": "Rodada 26 · 01/09 ou 02/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r26-vila-nova-fluminense",
+  "inicio": "2027-09-01",
+  "fim": "2027-09-03",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Santos",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r27-flamengo-santos",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Vasco x Cruzeiro",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r27-vasco-cruzeiro",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Vila Nova",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r27-palmeiras-vila-nova",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Red Bull Bragantino",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r27-sao-paulo-bragantino",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Athletico-PR",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r27-novorizontino-athletico-pr",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Fluminense",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r27-atletico-mg-fluminense",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Juventude x Vitória",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r27-juventude-vitoria",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Corinthians",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r27-coritiba-corinthians",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Bahia x Mirassol",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r27-bahia-mirassol",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 30,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Grêmio",
+  "evento": "Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r27-fortaleza-gremio",
+  "inicio": "2027-09-04",
+  "fim": "2027-09-07",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Juventude",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r28-fluminense-juventude",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Fortaleza",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r28-bragantino-fortaleza",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Bahia",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r28-corinthians-bahia",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Santos",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r28-sao-paulo-santos",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Novorizontino",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r28-mirassol-novorizontino",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Flamengo",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r28-cruzeiro-flamengo",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Vasco",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r28-gremio-vasco",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Palmeiras",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r28-athletico-pr-palmeiras",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Vitória x Atlético-MG",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r28-vitoria-atletico-mg",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 31,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Coritiba",
+  "evento": "Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r28-vila-nova-coritiba",
+  "inicio": "2027-09-11",
+  "fim": "2027-09-14",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Fluminense",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r29-flamengo-fluminense",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Vasco x Vitória",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r29-vasco-vitoria",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Palmeiras",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r29-corinthians-palmeiras",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Santos x Grêmio",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r29-santos-gremio",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x São Paulo",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r29-novorizontino-sao-paulo",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Mirassol",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r29-cruzeiro-mirassol",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Juventude x Red Bull Bragantino",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r29-juventude-bragantino",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Atlético-MG",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r29-coritiba-atletico-mg",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Bahia x Vila Nova",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r29-bahia-vila-nova",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 32,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Athletico-PR",
+  "evento": "Rodada 29 · 18/09 ou 19/09 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r29-fortaleza-athletico-pr",
+  "inicio": "2027-09-18",
+  "fim": "2027-09-20",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Fortaleza",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r30-fluminense-fortaleza",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Bahia",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r30-bragantino-bahia",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Novorizontino",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r30-palmeiras-novorizontino",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Coritiba",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r30-sao-paulo-coritiba",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Santos",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r30-mirassol-santos",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Vasco",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r30-atletico-mg-vasco",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Juventude",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r30-gremio-juventude",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Cruzeiro",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r30-athletico-pr-cruzeiro",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Vitória x Flamengo",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r30-vitoria-flamengo",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 33,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Corinthians",
+  "evento": "Rodada 30 · 06/10 ou 07/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r30-vila-nova-corinthians",
+  "inicio": "2027-10-06",
+  "fim": "2027-10-08",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Mirassol",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r31-flamengo-mirassol",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Vasco x São Paulo",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r31-vasco-sao-paulo",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Vitória",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r31-palmeiras-vitoria",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Santos x Fluminense",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r31-santos-fluminense",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Fortaleza",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r31-novorizontino-fortaleza",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Red Bull Bragantino",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r31-cruzeiro-bragantino",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Juventude x Corinthians",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r31-juventude-corinthians",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Grêmio",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r31-athletico-pr-gremio",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Bahia x Coritiba",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r31-bahia-coritiba",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 34,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Atlético-MG",
+  "evento": "Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r31-vila-nova-atletico-mg",
+  "inicio": "2027-10-09",
+  "fim": "2027-10-12",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Novorizontino",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r32-fluminense-novorizontino",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Vasco",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r32-bragantino-vasco",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Flamengo",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r32-corinthians-flamengo",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Vila Nova",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r32-sao-paulo-vila-nova",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Juventude",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r32-mirassol-juventude",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Palmeiras",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r32-atletico-mg-palmeiras",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Cruzeiro",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r32-gremio-cruzeiro",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Santos",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r32-coritiba-santos",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Vitória x Athletico-PR",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r32-vitoria-athletico-pr",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 35,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Bahia",
+  "evento": "Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r32-fortaleza-bahia",
+  "inicio": "2027-10-16",
+  "fim": "2027-10-19",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Bahia",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r33-flamengo-bahia",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Vasco x Fluminense",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r33-vasco-fluminense",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Red Bull Bragantino",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r33-palmeiras-bragantino",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Santos x Corinthians",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r33-santos-corinthians",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Atlético-MG",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r33-mirassol-atletico-mg",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Coritiba",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r33-cruzeiro-coritiba",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Juventude x Fortaleza",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r33-juventude-fortaleza",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x São Paulo",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r33-athletico-pr-sao-paulo",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Vitória x Grêmio",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r33-vitoria-gremio",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 36,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Novorizontino",
+  "evento": "Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r33-vila-nova-novorizontino",
+  "inicio": "2027-10-23",
+  "fim": "2027-10-26",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Vitória",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r34-fluminense-vitoria",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Santos",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r34-bragantino-santos",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Mirassol",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r34-corinthians-mirassol",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Palmeiras",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r34-sao-paulo-palmeiras",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Flamengo",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r34-novorizontino-flamengo",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Athletico-PR",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r34-atletico-mg-athletico-pr",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Vila Nova",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r34-gremio-vila-nova",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Juventude",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r34-coritiba-juventude",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Bahia x Vasco",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r34-bahia-vasco",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 37,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Cruzeiro",
+  "evento": "Rodada 34 · 27/10 ou 28/10 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r34-fortaleza-cruzeiro",
+  "inicio": "2027-10-27",
+  "fim": "2027-10-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Coritiba",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r35-flamengo-coritiba",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Vasco x Mirassol",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r35-vasco-mirassol",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Fluminense",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r35-palmeiras-fluminense",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Atlético-MG",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r35-sao-paulo-atletico-mg",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Grêmio",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r35-novorizontino-gremio",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Corinthians",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r35-cruzeiro-corinthians",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Juventude x Santos",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r35-juventude-santos",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Bahia",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r35-athletico-pr-bahia",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Vitória x Fortaleza",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r35-vitoria-fortaleza",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 38,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Red Bull Bragantino",
+  "evento": "Rodada 35 · 03/11 ou 04/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r35-vila-nova-bragantino",
+  "inicio": "2027-11-03",
+  "fim": "2027-11-05",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Fluminense x São Paulo",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r36-fluminense-sao-paulo",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Flamengo",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r36-bragantino-flamengo",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Athletico-PR",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r36-corinthians-athletico-pr",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Santos x Cruzeiro",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r36-santos-cruzeiro",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Vila Nova",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r36-mirassol-vila-nova",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Novorizontino",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r36-atletico-mg-novorizontino",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Palmeiras",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r36-gremio-palmeiras",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Vitória",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r36-coritiba-vitoria",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Bahia x Juventude",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r36-bahia-juventude",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 39,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x Vasco",
+  "evento": "Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r36-fortaleza-vasco",
+  "inicio": "2027-11-20",
+  "fim": "2027-11-23",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Fluminense x Red Bull Bragantino",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLUMINENSE",
+   "BRAGANTINO"
+  ],
+  "uid": "brasileirao-2027-r37-fluminense-bragantino",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Vasco x Juventude",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VASCO",
+   "JUVENTUDE"
+  ],
+  "uid": "brasileirao-2027-r37-vasco-juventude",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Palmeiras x Coritiba",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "PALMEIRAS",
+   "CORITIBA"
+  ],
+  "uid": "brasileirao-2027-r37-palmeiras-coritiba",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "São Paulo x Flamengo",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SAO-PAULO",
+   "FLAMENGO"
+  ],
+  "uid": "brasileirao-2027-r37-sao-paulo-flamengo",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Novorizontino x Cruzeiro",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "NOVORIZONTINO",
+   "CRUZEIRO"
+  ],
+  "uid": "brasileirao-2027-r37-novorizontino-cruzeiro",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Atlético-MG x Fortaleza",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATLETICO-MG",
+   "FORTALEZA"
+  ],
+  "uid": "brasileirao-2027-r37-atletico-mg-fortaleza",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Grêmio x Bahia",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "GREMIO",
+   "BAHIA"
+  ],
+  "uid": "brasileirao-2027-r37-gremio-bahia",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Athletico-PR x Mirassol",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "ATHLETICO-PR",
+   "MIRASSOL"
+  ],
+  "uid": "brasileirao-2027-r37-athletico-pr-mirassol",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Vitória x Corinthians",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VITORIA",
+   "CORINTHIANS"
+  ],
+  "uid": "brasileirao-2027-r37-vitoria-corinthians",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 40,
+  "tipo": "jogo",
+  "sessao": "Vila Nova x Santos",
+  "evento": "Rodada 37 · 27/11 ou 28/11 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "VILA-NOVA",
+   "SANTOS"
+  ],
+  "uid": "brasileirao-2027-r37-vila-nova-santos",
+  "inicio": "2027-11-27",
+  "fim": "2027-11-29",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Flamengo x Atlético-MG",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FLAMENGO",
+   "ATLETICO-MG"
+  ],
+  "uid": "brasileirao-2027-r38-flamengo-atletico-mg",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Red Bull Bragantino x Athletico-PR",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BRAGANTINO",
+   "ATHLETICO-PR"
+  ],
+  "uid": "brasileirao-2027-r38-bragantino-athletico-pr",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Corinthians x Grêmio",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORINTHIANS",
+   "GREMIO"
+  ],
+  "uid": "brasileirao-2027-r38-corinthians-gremio",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Santos x Vasco",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "SANTOS",
+   "VASCO"
+  ],
+  "uid": "brasileirao-2027-r38-santos-vasco",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Mirassol x Vitória",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "MIRASSOL",
+   "VITORIA"
+  ],
+  "uid": "brasileirao-2027-r38-mirassol-vitoria",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Cruzeiro x Vila Nova",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CRUZEIRO",
+   "VILA-NOVA"
+  ],
+  "uid": "brasileirao-2027-r38-cruzeiro-vila-nova",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Juventude x Novorizontino",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "JUVENTUDE",
+   "NOVORIZONTINO"
+  ],
+  "uid": "brasileirao-2027-r38-juventude-novorizontino",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Coritiba x Fluminense",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "CORITIBA",
+   "FLUMINENSE"
+  ],
+  "uid": "brasileirao-2027-r38-coritiba-fluminense",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Bahia x Palmeiras",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "BAHIA",
+   "PALMEIRAS"
+  ],
+  "uid": "brasileirao-2027-r38-bahia-palmeiras",
+  "inicio": "2027-12-01",
+  "fim": "2027-12-02",
+  "dia_inteiro": true,
+  "horario_estimado": true
+ },
+ {
+  "competicao": "brasileirao",
+  "etapa": 41,
+  "tipo": "jogo",
+  "sessao": "Fortaleza x São Paulo",
+  "evento": "Rodada 38 · 01/12 (dia e horário a definir)",
+  "local": "Brasil",
+  "times": [
+   "FORTALEZA",
+   "SAO-PAULO"
+  ],
+  "uid": "brasileirao-2027-r38-fortaleza-sao-paulo",
   "inicio": "2027-12-01",
   "fim": "2027-12-02",
   "dia_inteiro": true,

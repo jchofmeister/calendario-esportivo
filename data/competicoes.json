@@ -606,7 +606,7 @@
     "temporada": "13/02 a 14/11/2027",
     "horarios": "Dia da prova (horário a confirmar). A NASCAR divulga os horários mais perto da temporada.",
     "onde_assistir": [
-      "PicTV (PicPay)",
+      "XSports (TV aberta, grátis) – a confirmar para 2027",
       "ESPN / Disney+"
     ],
     "atualizacao": "Manual",
@@ -1214,204 +1214,204 @@
     ],
     "tabelas": [
       {
-        "titulo": "Classificação – Eastern Conference",
+        "titulo": "Classificação 2026-27 – Conferência Leste (em 21/12)",
         "colunas": [
           "Time",
           "V",
           "D",
-          "%"
+          "Atrás"
         ],
         "linhas": [
           [
             "1. Boston Celtics",
             "21",
             "8",
-            ".724"
+            "-"
           ],
           [
-            "2. Miami Heat",
-            "20",
-            "9",
-            ".690"
-          ],
-          [
-            "3. Philadelphia 76ers",
+            "2. Philadelphia 76ers",
             "19",
-            "10",
-            ".655"
+            "9",
+            "1.5"
+          ],
+          [
+            "3. Miami Heat",
+            "19",
+            "9",
+            "1.5"
           ],
           [
             "4. Atlanta Hawks",
             "17",
             "11",
-            ".607"
+            "3.5"
           ],
           [
             "5. Detroit Pistons",
-            "17",
+            "16",
             "12",
-            ".586"
+            "4.5"
           ],
           [
-            "6. Orlando Magic",
+            "6. New York Knicks",
             "15",
             "13",
-            ".536"
+            "5.5"
           ],
           [
-            "7. New York Knicks",
-            "15",
+            "7. Orlando Magic",
             "14",
-            ".517"
-          ],
-          [
-            "8. Cleveland Cavaliers",
             "13",
-            "17",
-            ".433"
+            "6"
           ],
           [
-            "9. Toronto Raptors",
+            "8. Toronto Raptors",
             "12",
-            "17",
-            ".414"
+            "16",
+            "8.5"
           ],
           [
-            "10. Chicago Bulls",
+            "9. Chicago Bulls",
             "12",
-            "17",
-            ".414"
+            "16",
+            "8.5"
           ],
           [
-            "11. Indiana Pacers",
+            "10. Indiana Pacers",
+            "12",
+            "16",
+            "8.5"
+          ],
+          [
+            "11. Cleveland Cavaliers",
             "12",
             "17",
-            ".414"
+            "9"
           ],
           [
             "12. Brooklyn Nets",
-            "11",
+            "10",
             "18",
-            ".379"
+            "10.5"
           ],
           [
             "13. Washington Wizards",
-            "11",
+            "10",
             "19",
-            ".367"
+            "11"
           ],
           [
             "14. Charlotte Hornets",
-            "10",
+            "9",
             "18",
-            ".357"
+            "11"
           ],
           [
             "15. Milwaukee Bucks",
             "5",
-            "26",
-            ".161"
+            "25",
+            "16.5"
           ]
         ]
       },
       {
-        "titulo": "Classificação – Western Conference",
+        "titulo": "Classificação 2026-27 – Conferência Oeste (em 21/12)",
         "colunas": [
           "Time",
           "V",
           "D",
-          "%"
+          "Atrás"
         ],
         "linhas": [
           [
             "1. San Antonio Spurs",
-            "25",
+            "24",
             "6",
-            ".806"
+            "-"
           ],
           [
             "2. Los Angeles Lakers",
-            "23",
+            "22",
             "6",
-            ".793"
+            "1"
           ],
           [
             "3. Houston Rockets",
             "21",
             "8",
-            ".724"
+            "2.5"
           ],
           [
             "4. Minnesota Timberwolves",
             "20",
-            "10",
-            ".667"
+            "9",
+            "3.5"
           ],
           [
             "5. Memphis Grizzlies",
-            "20",
+            "19",
             "11",
-            ".645"
+            "5"
           ],
           [
-            "6. Dallas Mavericks",
+            "6. Portland Trail Blazers",
             "17",
             "11",
-            ".607"
+            "6"
           ],
           [
-            "7. Portland Trail Blazers",
-            "17",
-            "12",
-            ".586"
+            "7. Dallas Mavericks",
+            "16",
+            "11",
+            "6.5"
           ],
           [
             "8. Denver Nuggets",
-            "15",
+            "14",
             "12",
-            ".556"
+            "8"
           ],
           [
             "9. Oklahoma City Thunder",
             "15",
-            "14",
-            ".517"
+            "13",
+            "8"
           ],
           [
             "10. Golden State Warriors",
             "15",
-            "14",
-            ".517"
+            "13",
+            "8"
           ],
           [
             "11. Phoenix Suns",
-            "15",
             "14",
-            ".517"
+            "14",
+            "9"
           ],
           [
             "12. New Orleans Pelicans",
             "8",
-            "23",
-            ".258"
+            "22",
+            "16"
           ],
           [
             "13. Utah Jazz",
             "7",
             "23",
-            ".233"
+            "17"
           ],
           [
             "14. LA Clippers",
             "5",
-            "23",
-            ".179"
+            "22",
+            "17.5"
           ],
           [
             "15. Sacramento Kings",
             "4",
-            "24",
-            ".143"
+            "23",
+            "18.5"
           ]
         ]
       }
@@ -1434,8 +1434,7 @@
         "url": "https://www.espn.com/nba/standings"
       }
     ],
-    "esporte": "basquete",
-    "atualizado_em": "2026-12-23"
+    "esporte": "basquete"
   },
   {
     "id": "nfl",
@@ -1667,216 +1666,216 @@
     ],
     "tabelas": [
       {
-        "titulo": "Classificação – American Football Conference",
+        "titulo": "Classificação 2026 – AFC (em 20/12)",
         "colunas": [
+          "Divisão",
           "Time",
-          "V",
-          "D",
+          "V-D-E",
           "%"
         ],
         "linhas": [
           [
-            "1. Buffalo Bills",
-            "12",
-            "2",
+            "Leste",
+            "Buffalo Bills",
+            "12-2",
             ".857"
           ],
           [
-            "2. Denver Broncos",
-            "11",
-            "3",
-            ".786"
+            "Leste",
+            "New England Patriots",
+            "7-6",
+            ".538"
           ],
           [
-            "3. Jacksonville Jaguars",
-            "10",
-            "4",
-            ".714"
+            "Leste",
+            "New York Jets",
+            "4-9",
+            ".308"
           ],
           [
-            "4. Cincinnati Bengals",
-            "9",
-            "5",
-            ".643"
+            "Leste",
+            "Miami Dolphins",
+            "1-12",
+            ".077"
           ],
           [
-            "5. Kansas City Chiefs",
-            "9",
-            "5",
-            ".643"
+            "Norte",
+            "Cincinnati Bengals",
+            "9-4",
+            ".692"
           ],
           [
-            "6. Pittsburgh Steelers",
-            "8",
-            "5",
-            ".607"
+            "Norte",
+            "Cleveland Browns",
+            "8-5",
+            ".615"
           ],
           [
-            "7. New England Patriots",
-            "8",
-            "6",
-            ".571"
+            "Norte",
+            "Pittsburgh Steelers",
+            "8-5",
+            ".615"
           ],
           [
-            "8. Cleveland Browns",
-            "8",
-            "6",
-            ".571"
+            "Norte",
+            "Baltimore Ravens",
+            "4-9",
+            ".308"
           ],
           [
-            "9. Houston Texans",
-            "5",
-            "9",
-            ".357"
+            "Sul",
+            "Jacksonville Jaguars",
+            "9-4",
+            ".692"
           ],
           [
-            "10. Las Vegas Raiders",
-            "5",
-            "9",
-            ".357"
+            "Sul",
+            "Houston Texans",
+            "5-8",
+            ".385"
           ],
           [
-            "11. New York Jets",
-            "5",
-            "9",
-            ".357"
+            "Sul",
+            "Indianapolis Colts",
+            "4-9",
+            ".308"
           ],
           [
-            "12. Baltimore Ravens",
-            "4",
-            "9",
-            ".321"
+            "Sul",
+            "Tennessee Titans",
+            "2-11",
+            ".154"
           ],
           [
-            "13. Indianapolis Colts",
-            "4",
-            "10",
-            ".286"
+            "Oeste",
+            "Denver Broncos",
+            "10-3",
+            ".769"
           ],
           [
-            "14. Tennessee Titans",
-            "3",
-            "11",
-            ".214"
+            "Oeste",
+            "Kansas City Chiefs",
+            "9-4",
+            ".692"
           ],
           [
-            "15. Los Angeles Chargers",
-            "2",
-            "12",
+            "Oeste",
+            "Las Vegas Raiders",
+            "5-8",
+            ".385"
+          ],
+          [
+            "Oeste",
+            "Los Angeles Chargers",
+            "2-12",
             ".143"
-          ],
-          [
-            "16. Miami Dolphins",
-            "1",
-            "13",
-            ".071"
           ]
         ]
       },
       {
-        "titulo": "Classificação – National Football Conference",
+        "titulo": "Classificação 2026 – NFC (em 20/12)",
         "colunas": [
+          "Divisão",
           "Time",
-          "V",
-          "D",
+          "V-D-E",
           "%"
         ],
         "linhas": [
           [
-            "1. San Francisco 49ers",
-            "13",
-            "1",
+            "Leste",
+            "New York Giants",
+            "7-5-1",
+            ".577"
+          ],
+          [
+            "Leste",
+            "Washington Commanders",
+            "6-6-1",
+            ".500"
+          ],
+          [
+            "Leste",
+            "Dallas Cowboys",
+            "5-8",
+            ".385"
+          ],
+          [
+            "Leste",
+            "Philadelphia Eagles",
+            "4-10",
+            ".286"
+          ],
+          [
+            "Norte",
+            "Chicago Bears",
+            "11-3",
+            ".786"
+          ],
+          [
+            "Norte",
+            "Detroit Lions",
+            "10-3",
+            ".769"
+          ],
+          [
+            "Norte",
+            "Minnesota Vikings",
+            "10-3",
+            ".769"
+          ],
+          [
+            "Norte",
+            "Green Bay Packers",
+            "7-6",
+            ".538"
+          ],
+          [
+            "Sul",
+            "Carolina Panthers",
+            "7-6",
+            ".538"
+          ],
+          [
+            "Sul",
+            "Tampa Bay Buccaneers",
+            "5-8",
+            ".385"
+          ],
+          [
+            "Sul",
+            "Atlanta Falcons",
+            "3-10",
+            ".231"
+          ],
+          [
+            "Sul",
+            "New Orleans Saints",
+            "3-10",
+            ".231"
+          ],
+          [
+            "Oeste",
+            "San Francisco 49ers",
+            "13-1",
             ".929"
           ],
           [
-            "2. Chicago Bears",
-            "11",
-            "3",
-            ".786"
-          ],
-          [
-            "3. Detroit Lions",
-            "11",
-            "3",
-            ".786"
-          ],
-          [
-            "4. Minnesota Vikings",
-            "10",
-            "4",
-            ".714"
-          ],
-          [
-            "5. Seattle Seahawks",
-            "9",
-            "5",
+            "Oeste",
+            "Seattle Seahawks",
+            "9-5",
             ".643"
           ],
           [
-            "6. New York Giants",
-            "8",
-            "5",
-            ".607"
+            "Oeste",
+            "Los Angeles Rams",
+            "7-6",
+            ".538"
           ],
           [
-            "7. Carolina Panthers",
-            "8",
-            "6",
-            ".571"
-          ],
-          [
-            "8. Los Angeles Rams",
-            "8",
-            "6",
-            ".571"
-          ],
-          [
-            "9. Green Bay Packers",
-            "8",
-            "6",
-            ".571"
-          ],
-          [
-            "10. Washington Commanders",
-            "6",
-            "7",
-            ".464"
-          ],
-          [
-            "11. Tampa Bay Buccaneers",
-            "5",
-            "9",
-            ".357"
-          ],
-          [
-            "12. Dallas Cowboys",
-            "5",
-            "9",
-            ".357"
-          ],
-          [
-            "13. Atlanta Falcons",
-            "4",
-            "10",
-            ".286"
-          ],
-          [
-            "14. Arizona Cardinals",
-            "4",
-            "10",
-            ".286"
-          ],
-          [
-            "15. New Orleans Saints",
-            "4",
-            "10",
-            ".286"
-          ],
-          [
-            "16. Philadelphia Eagles",
-            "4",
-            "10",
-            ".286"
+            "Oeste",
+            "Arizona Cardinals",
+            "4-9",
+            ".308"
           ]
         ]
       }
@@ -1899,8 +1898,7 @@
         "url": "https://www.espn.com/nfl/standings"
       }
     ],
-    "esporte": "futebol-americano",
-    "atualizado_em": "2026-12-23"
+    "esporte": "futebol-americano"
   },
   {
     "id": "brasileirao",
@@ -1913,7 +1911,7 @@
     "popularidade": "alta",
     "descricao": "Principal campeonato do país, de janeiro a dezembro, com 38 rodadas. Em 2027 para 41 dias pela Copa do Mundo Feminina, que será no Brasil.",
     "temporada": "27/01 a 01/12/2027",
-    "horarios": "A CBF divulga a tabela detalhada (jogos e horários) antes do início; por enquanto entram as datas-chave.",
+    "horarios": "Tabela básica da CBF (19/12/2026): rodada e janela de datas. Dia, horário e TV de cada jogo saem na tabela detalhada.",
     "onde_assistir": [
       "TV Globo e Globoplay",
       "SporTV e Premiere",
@@ -1924,9 +1922,9 @@
     ],
     "atualizacao": "Manual",
     "destaques": [
-      "A tabela jogo a jogo sai no início de 2027 e entra aqui assim que for publicada",
+      "Tabela básica com os 380 jogos divulgada pela CBF em 19/12/2026",
       "Pausa de 24/06 a 25/07 para a Copa do Mundo Feminina",
-      "Sem rodadas nas Datas FIFA"
+      "Sobem da Série B: Novorizontino, Juventude, Fortaleza e Vila Nova"
     ],
     "equipes": [],
     "tabelas": [],
@@ -1934,6 +1932,207 @@
       {
         "nome": "Calendário 2027 – CBF (O Liberal/Estadão)",
         "url": "https://www.oliberal.com/esportes/brasileirao-de-2027-vai-comecar-em-27-de-janeiro-e-pausara-para-copa-feminina-veja-calendario-1.1179843"
+      },
+      {
+        "nome": "Tabela básica 2027 – ABC do ABC (CBF, 19/12/2026)",
+        "url": "https://abcdoabc.com.br/brasileirao-2027-cbf-divulga-tabela-completa/"
+      }
+    ],
+    "times": [
+      {
+        "id": "ATHLETICO-PR",
+        "nome": "Athletico-PR"
+      },
+      {
+        "id": "ATLETICO-MG",
+        "nome": "Atlético-MG"
+      },
+      {
+        "id": "BAHIA",
+        "nome": "Bahia"
+      },
+      {
+        "id": "BRAGANTINO",
+        "nome": "Red Bull Bragantino"
+      },
+      {
+        "id": "CORINTHIANS",
+        "nome": "Corinthians"
+      },
+      {
+        "id": "CORITIBA",
+        "nome": "Coritiba"
+      },
+      {
+        "id": "CRUZEIRO",
+        "nome": "Cruzeiro"
+      },
+      {
+        "id": "FLAMENGO",
+        "nome": "Flamengo"
+      },
+      {
+        "id": "FLUMINENSE",
+        "nome": "Fluminense"
+      },
+      {
+        "id": "FORTALEZA",
+        "nome": "Fortaleza"
+      },
+      {
+        "id": "GREMIO",
+        "nome": "Grêmio"
+      },
+      {
+        "id": "JUVENTUDE",
+        "nome": "Juventude"
+      },
+      {
+        "id": "MIRASSOL",
+        "nome": "Mirassol"
+      },
+      {
+        "id": "NOVORIZONTINO",
+        "nome": "Novorizontino"
+      },
+      {
+        "id": "PALMEIRAS",
+        "nome": "Palmeiras"
+      },
+      {
+        "id": "SANTOS",
+        "nome": "Santos"
+      },
+      {
+        "id": "SAO-PAULO",
+        "nome": "São Paulo"
+      },
+      {
+        "id": "VASCO",
+        "nome": "Vasco"
+      },
+      {
+        "id": "VILA-NOVA",
+        "nome": "Vila Nova"
+      },
+      {
+        "id": "VITORIA",
+        "nome": "Vitória"
+      }
+    ]
+  },
+  {
+    "id": "brasileirao-b",
+    "nome": "Brasileirão Série B",
+    "sigla": "Série B",
+    "tipo": "bola",
+    "esporte": "futebol",
+    "subtipo": "Clubes – Brasil",
+    "regiao": "brasil",
+    "popularidade": "media",
+    "descricao": "Segunda divisão nacional, com 20 clubes em pontos corridos; os quatro primeiros sobem para a Série A.",
+    "temporada": "a partir de 20/03/2027",
+    "horarios": "A CBF ainda não divulgou a tabela da Série B 2027; entra aqui quando sair.",
+    "onde_assistir": [
+      "A confirmar para 2027"
+    ],
+    "atualizacao": "Manual",
+    "destaques": [
+      "Botafogo, Internacional, Remo e Chapecoense caíram da Série A",
+      "Sobem da Série C: Maringá, Ferroviária, Santa Cruz e Inter de Limeira"
+    ],
+    "equipes": [],
+    "tabelas": [],
+    "fontes": [
+      {
+        "nome": "Série B 2027 – Flashscore",
+        "url": "https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-serie-b-de-2027-tem-todos-os-20-clubes-definidos-veja-lista/KnWahiZa/"
+      },
+      {
+        "nome": "Início em 20/03 – ABC do ABC",
+        "url": "https://abcdoabc.com.br/serie-b-do-campeonato-brasileiro"
+      }
+    ],
+    "times": [
+      {
+        "id": "ATLETICO-GO",
+        "nome": "Atlético-GO"
+      },
+      {
+        "id": "ATHLETIC-MG",
+        "nome": "Athletic"
+      },
+      {
+        "id": "BOTAFOGO",
+        "nome": "Botafogo"
+      },
+      {
+        "id": "BOTAFOGO-SP",
+        "nome": "Botafogo-SP"
+      },
+      {
+        "id": "CEARA",
+        "nome": "Ceará"
+      },
+      {
+        "id": "CHAPECOENSE",
+        "nome": "Chapecoense"
+      },
+      {
+        "id": "CRB",
+        "nome": "CRB"
+      },
+      {
+        "id": "CRICIUMA",
+        "nome": "Criciúma"
+      },
+      {
+        "id": "CUIABA",
+        "nome": "Cuiabá"
+      },
+      {
+        "id": "FERROVIARIA",
+        "nome": "Ferroviária"
+      },
+      {
+        "id": "GOIAS",
+        "nome": "Goiás"
+      },
+      {
+        "id": "INTER-LIMEIRA",
+        "nome": "Inter de Limeira"
+      },
+      {
+        "id": "INTERNACIONAL",
+        "nome": "Internacional"
+      },
+      {
+        "id": "MARINGA",
+        "nome": "Maringá"
+      },
+      {
+        "id": "NAUTICO",
+        "nome": "Náutico"
+      },
+      {
+        "id": "OPERARIO-PR",
+        "nome": "Operário-PR"
+      },
+      {
+        "id": "REMO",
+        "nome": "Remo"
+      },
+      {
+        "id": "SANTA-CRUZ",
+        "nome": "Santa Cruz"
+      },
+      {
+        "id": "SAO-BERNARDO",
+        "nome": "São Bernardo"
+      },
+      {
+        "id": "SPORT",
+        "nome": "Sport"
       }
     ]
   },

@@ -1,0 +1,618 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão 2027 – Fluminense
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:brasileirao-2027-r1-fluminense-mirassol@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Brasileirão Fluminense x Mirassol – Rodada 1 · 27/01 ou 28/01 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 1 · 27/01 ou 28/01 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r2-corinthians-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Brasileirão Corinthians x Fluminense – Rodada 2 · 03/02 ou 04/0
+ 2 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 2 · 03/02 ou 04/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r3-fluminense-bahia@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Brasileirão Fluminense x Bahia – Rodada 3 · 10/02 ou 11/02 (dia
+  e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 3 · 10/02 ou 11/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r4-cruzeiro-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:Brasileirão Cruzeiro x Fluminense – Rodada 4 · 17/02 ou 18/02 (
+ dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 4 · 17/02 ou 18/02 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r5-fluminense-gremio@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Brasileirão Fluminense x Grêmio – Rodada 5 · 10/03 ou 11/03 (d
+ ia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 5 · 10/03 ou 11/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r6-athletico-pr-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Brasileirão Athletico-PR x Fluminense – Rodada 6 · 13/03 ou 14/
+ 03 ou 15/03 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 6 · 13/03 ou 14/03 ou 15/03 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r7-fluminense-vila-nova@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Brasileirão Fluminense x Vila Nova – Rodada 7 · 20/03 ou 21/03 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 7 · 20/03 ou 21/03 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r8-fluminense-atletico-mg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:Brasileirão Fluminense x Atlético-MG – Rodada 8 · 31/03 ou 01/
+ 04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 8 · 31/03 ou 01/04 (dia e horário a definir) – Brasi
+ leirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\nO
+ nde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\
+ ; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r9-juventude-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Brasileirão Juventude x Fluminense – Rodada 9 · 03/04 ou 04/04 
+ ou 05/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 9 · 03/04 ou 04/04 ou 05/04 (dia e horário a definir) 
+ – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\;
+  CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r10-fluminense-flamengo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Brasileirão Fluminense x Flamengo – Rodada 10 · 10/04 ou 11/04 
+ ou 12/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 10 · 10/04 ou 11/04 ou 12/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r11-fortaleza-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:Brasileirão Fortaleza x Fluminense – Rodada 11 · 17/04 ou 18/04
+  ou 19/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 11 · 17/04 ou 18/04 ou 19/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r12-fluminense-santos@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270427
+SUMMARY:Brasileirão Fluminense x Santos – Rodada 12 · 24/04 ou 25/04 ou
+  26/04 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 12 · 24/04 ou 25/04 ou 26/04 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r13-novorizontino-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:Brasileirão Novorizontino x Fluminense – Rodada 13 · 01/05 ou 0
+ 2/05 ou 03/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 13 · 01/05 ou 02/05 ou 03/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r14-fluminense-vasco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270511
+SUMMARY:Brasileirão Fluminense x Vasco – Rodada 14 · 08/05 ou 09/05 ou 
+ 10/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 14 · 08/05 ou 09/05 ou 10/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r15-vitoria-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
+SUMMARY:Brasileirão Vitória x Fluminense – Rodada 15 · 15/05 ou 16/05 
+ ou 17/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 15 · 15/05 ou 16/05 ou 17/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r16-fluminense-palmeiras@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270525
+SUMMARY:Brasileirão Fluminense x Palmeiras – Rodada 16 · 22/05 ou 23/05
+  ou 24/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 16 · 22/05 ou 23/05 ou 24/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r17-sao-paulo-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Brasileirão São Paulo x Fluminense – Rodada 17 · 29/05 ou 30/0
+ 5 ou 31/05 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 17 · 29/05 ou 30/05 ou 31/05 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r18-bragantino-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Brasileirão Red Bull Bragantino x Fluminense – Rodada 18 · 05/0
+ 6 ou 06/06 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 18 · 05/06 ou 06/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r19-fluminense-coritiba@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Brasileirão Fluminense x Coritiba – Rodada 19 · 16/06 ou 17/06 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 19 · 16/06 ou 17/06 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r20-mirassol-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Brasileirão Mirassol x Fluminense – Rodada 20 · 28/07 ou 29/07 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 20 · 28/07 ou 29/07 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r21-fluminense-corinthians@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270803
+SUMMARY:Brasileirão Fluminense x Corinthians – Rodada 21 · 31/07 ou 01/
+ 08 ou 02/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 21 · 31/07 ou 01/08 ou 02/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r22-bahia-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270806
+SUMMARY:Brasileirão Bahia x Fluminense – Rodada 22 · 04/08 ou 05/08 (di
+ a e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 22 · 04/08 ou 05/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r23-fluminense-cruzeiro@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+SUMMARY:Brasileirão Fluminense x Cruzeiro – Rodada 23 · 07/08 ou 08/08 
+ ou 09/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 23 · 07/08 ou 08/08 ou 09/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r24-gremio-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270817
+SUMMARY:Brasileirão Grêmio x Fluminense – Rodada 24 · 14/08 ou 15/08 o
+ u 16/08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 24 · 14/08 ou 15/08 ou 16/08 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r25-fluminense-athletico-pr@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brasileirão Fluminense x Athletico-PR – Rodada 25 · 25/08 ou 26
+ /08 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 25 · 25/08 ou 26/08 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r26-vila-nova-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:Brasileirão Vila Nova x Fluminense – Rodada 26 · 01/09 ou 02/09
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 26 · 01/09 ou 02/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r27-atletico-mg-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Brasileirão Atlético-MG x Fluminense – Rodada 27 · 04/09 ou 05
+ /09 ou 06/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 27 · 04/09 ou 05/09 ou 06/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r28-fluminense-juventude@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Brasileirão Fluminense x Juventude – Rodada 28 · 11/09 ou 12/09
+  ou 13/09 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 28 · 11/09 ou 12/09 ou 13/09 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r29-flamengo-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:Brasileirão Flamengo x Fluminense – Rodada 29 · 18/09 ou 19/09 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 29 · 18/09 ou 19/09 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r30-fluminense-fortaleza@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:Brasileirão Fluminense x Fortaleza – Rodada 30 · 06/10 ou 07/10
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 30 · 06/10 ou 07/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r31-santos-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271012
+SUMMARY:Brasileirão Santos x Fluminense – Rodada 31 · 09/10 ou 10/10 ou
+  11/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 31 · 09/10 ou 10/10 ou 11/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r32-fluminense-novorizontino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271019
+SUMMARY:Brasileirão Fluminense x Novorizontino – Rodada 32 · 16/10 ou 1
+ 7/10 ou 18/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 32 · 16/10 ou 17/10 ou 18/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r33-vasco-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:Brasileirão Vasco x Fluminense – Rodada 33 · 23/10 ou 24/10 ou 
+ 25/10 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 33 · 23/10 ou 24/10 ou 25/10 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r34-fluminense-vitoria@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Brasileirão Fluminense x Vitória – Rodada 34 · 27/10 ou 28/10 
+ (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 34 · 27/10 ou 28/10 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r35-palmeiras-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Brasileirão Palmeiras x Fluminense – Rodada 35 · 03/11 ou 04/11
+  (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 35 · 03/11 ou 04/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r36-fluminense-sao-paulo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271123
+SUMMARY:Brasileirão Fluminense x São Paulo – Rodada 36 · 20/11 ou 21/1
+ 1 ou 22/11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 36 · 20/11 ou 21/11 ou 22/11 (dia e horário a definir)
+  – Brasileirão Série A.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\
+ ; CazéTV\; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r37-fluminense-bragantino@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Brasileirão Fluminense x Red Bull Bragantino – Rodada 37 · 27/1
+ 1 ou 28/11 (dia e horário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 37 · 27/11 ou 28/11 (dia e horário a definir) – Bras
+ ileirão Série A.\nHorário ainda não divulgado: o evento marca o dia.\n
+ Onde assistir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV
+ \; Prime Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-2027-r38-coritiba-fluminense@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Brasileirão Coritiba x Fluminense – Rodada 38 · 01/12 (dia e ho
+ rário a definir)
+LOCATION:Brasil
+DESCRIPTION:Rodada 38 · 01/12 (dia e horário a definir) – Brasileirão 
+ Série A.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assi
+ stir: TV Globo e Globoplay\; SporTV e Premiere\; Record\; CazéTV\; Prime 
+ Video\; GeTV (YouTube).
+CATEGORIES:Brasileirão Série A
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

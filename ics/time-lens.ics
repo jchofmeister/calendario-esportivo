@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lens 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-paris-saint-germain@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270103T194500Z
+DTEND:20270103T214500Z
+SUMMARY:Ligue 1 Lens x Paris Saint-Germain – Rodada 15
+LOCATION:França
+DESCRIPTION:Rodada 15 – Ligue 1.\nHorário oficial.\nOnde assistir: Cazé
+ TV.
+CATEGORIES:Ligue 1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-rennes-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Ligue 1 Rennes x Lens – Rodada 16
+LOCATION:França
+DESCRIPTION:Rodada 16 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r7-lens-manchester-city@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Champions Lens x Manchester City – Fase de liga · Rodada 7
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 7 – UEFA Champions League.\nHorário o
+ ficial.\nOnde assistir: TNT Sports e HBO Max (a confirmar para 2027)\; SBT
+  (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-brest@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Ligue 1 Lens x Brest – Rodada 17
+LOCATION:França
+DESCRIPTION:Rodada 17 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r8-liverpool-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Champions Liverpool x Lens – Fase de liga · Rodada 8 (18 jogos s
+ imultâneos)
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 8 (18 jogos simultâneos) – UEFA Champ
+ ions League.\nHorário oficial.\nOnde assistir: TNT Sports e HBO Max (a co
+ nfirmar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-toulouse-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ligue 1 Toulouse x Lens – Rodada 18
+LOCATION:França
+DESCRIPTION:Rodada 18 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-angers@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ligue 1 Lens x Angers – Rodada 19
+LOCATION:França
+DESCRIPTION:Rodada 19 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lyon-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Ligue 1 Lyon x Lens – Rodada 20
+LOCATION:França
+DESCRIPTION:Rodada 20 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-37-playoffs-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Champions Playoffs – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-troyes@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Ligue 1 Lens x Troyes – Rodada 21
+LOCATION:França
+DESCRIPTION:Rodada 21 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-38-playoffs-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Champions Playoffs – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-paris-saint-germain-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270228T194500Z
+DTEND:20270228T214500Z
+SUMMARY:Ligue 1 Paris Saint-Germain x Lens – Rodada 22
+LOCATION:França
+DESCRIPTION:Rodada 22 – Ligue 1.\nData e horário podem mudar por causa d
+ a TV.\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnd
+ e assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-strasbourg@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Ligue 1 Lens x Strasbourg – Rodada 23
+LOCATION:França
+DESCRIPTION:Rodada 23 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-39-oitavas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Champions Oitavas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-le-havre-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ligue 1 Le Havre x Lens – Rodada 24
+LOCATION:França
+DESCRIPTION:Rodada 24 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-40-oitavas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Champions Oitavas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-lille@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Ligue 1 Lens x Lille – Rodada 25
+LOCATION:França
+DESCRIPTION:Rodada 25 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-auxerre-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Ligue 1 Auxerre x Lens – Rodada 26
+LOCATION:França
+DESCRIPTION:Rodada 26 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-41-quartas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Champions Quartas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lorient-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Ligue 1 Lorient x Lens – Rodada 27
+LOCATION:França
+DESCRIPTION:Rodada 27 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-42-quartas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Champions Quartas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-nice@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Ligue 1 Lens x Nice – Rodada 28
+LOCATION:França
+DESCRIPTION:Rodada 28 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-paris-fc-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Ligue 1 Paris FC x Lens – Rodada 29
+LOCATION:França
+DESCRIPTION:Rodada 29 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-43-semifinal-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Champions Semifinal – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-le-mans@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ligue 1 Lens x Le Mans – Rodada 30
+LOCATION:França
+DESCRIPTION:Rodada 30 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-44-semifinal-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Champions Semifinal – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-monaco@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Ligue 1 Lens x Monaco – Rodada 31
+LOCATION:França
+DESCRIPTION:Rodada 31 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-olympique-de-marselha-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Ligue 1 Olympique de Marselha x Lens – Rodada 32
+LOCATION:França
+DESCRIPTION:Rodada 32 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-lens-rennes@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Ligue 1 Lens x Rennes – Rodada 33
+LOCATION:França
+DESCRIPTION:Rodada 33 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue-1-2027-brest-lens@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Ligue 1 Brest x Lens – Rodada 34
+LOCATION:França
+DESCRIPTION:Rodada 34 – Ligue 1.\nData prevista da rodada\; o dia e o hor
+ ário de cada jogo saem algumas semanas antes.\nHorário ainda não divulg
+ ado: o evento marca o dia.\nOnde assistir: CazéTV.
+CATEGORIES:Ligue 1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-45-final@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Champions Final – Final
+LOCATION:Estádio Metropolitano\, Madri (Espanha)
+DESCRIPTION:Final – UEFA Champions League.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confirmar 
+ para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

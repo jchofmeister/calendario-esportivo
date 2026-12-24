@@ -9,778 +9,723 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nba-20261222-nyk-cle@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261222T000000Z
 DTEND:20261222T023000Z
 SUMMARY:NBA Knicks @ Cavaliers – Temporada regular
 LOCATION:Cleveland (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261224-uta-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261224T003000Z
 DTEND:20261224T030000Z
 SUMMARY:NBA Jazz @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261225-sas-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
 SUMMARY:NBA Spurs @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\, ESPN\nHorário of
- icial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Yo
- uTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261227-bkn-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261227T230000Z
 DTEND:20261228T013000Z
 SUMMARY:NBA Nets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20261231-nyk-uta@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20261231T020000Z
 DTEND:20261231T043000Z
 SUMMARY:NBA Knicks @ Jazz – Temporada regular
 LOCATION:Utah (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270101-nyk-phx@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270101T020000Z
 DTEND:20270101T043000Z
 SUMMARY:NBA Knicks @ Suns – Temporada regular
 LOCATION:Phoenix (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270102-nyk-den@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270102T220000Z
 DTEND:20270103T003000Z
 SUMMARY:NBA Knicks @ Nuggets – Temporada regular
 LOCATION:Denver (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270105-nyk-por@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270105T030000Z
 DTEND:20270105T053000Z
 SUMMARY:NBA Knicks @ Trail Blazers – Temporada regular
 LOCATION:Portland (EUA)
 DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270107-nyk-gsw@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270107T030000Z
 DTEND:20270107T053000Z
 SUMMARY:NBA Knicks @ Warriors – Temporada regular
 LOCATION:Golden State (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270109-nyk-sac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270109T030000Z
 DTEND:20270109T053000Z
 SUMMARY:NBA Knicks @ Kings – Temporada regular
 LOCATION:Sacramento (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270112-den-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270112T003000Z
 DTEND:20270112T030000Z
 SUMMARY:NBA Nuggets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBCSN\nHorário oficial
- .\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube
-  NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270114-nyk-bos@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270114T000000Z
 DTEND:20270114T023000Z
 SUMMARY:NBA Knicks @ Celtics – Temporada regular
 LOCATION:Boston (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270115-mia-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270115T003000Z
 DTEND:20270115T030000Z
 SUMMARY:NBA Heat @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270117-dal-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270117T003000Z
 DTEND:20270117T030000Z
 SUMMARY:NBA Mavericks @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270118-min-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270118T220000Z
 DTEND:20270119T003000Z
 SUMMARY:NBA Timberwolves @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270121-tor-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270121T003000Z
 DTEND:20270121T030000Z
 SUMMARY:NBA Raptors @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270123-nyk-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270123T000000Z
 DTEND:20270123T023000Z
 SUMMARY:NBA Knicks @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270125-lac-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270125T000000Z
 DTEND:20270125T023000Z
 SUMMARY:NBA Clippers @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270127-phx-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270127T003000Z
 DTEND:20270127T030000Z
 SUMMARY:NBA Suns @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270129-atl-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270129T000000Z
 DTEND:20270129T023000Z
 SUMMARY:NBA Hawks @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270131-lal-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270131T013000Z
 DTEND:20270131T040000Z
 SUMMARY:NBA Lakers @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270202-nyk-bkn@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270202T003000Z
 DTEND:20270202T030000Z
 SUMMARY:NBA Knicks @ Nets – Temporada regular
 LOCATION:Brooklyn (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270204-nyk-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270204T000000Z
 DTEND:20270204T023000Z
 SUMMARY:NBA Knicks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270205-tor-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270205T003000Z
 DTEND:20270205T030000Z
 SUMMARY:NBA Raptors @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270208-nyk-okc@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270208T023000Z
 DTEND:20270208T050000Z
 SUMMARY:NBA Knicks @ Thunder – Temporada regular
 LOCATION:Oklahoma City (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270210-cha-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270210T003000Z
 DTEND:20270210T030000Z
 SUMMARY:NBA Hornets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270212-nyk-phi@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270212T000000Z
 DTEND:20270212T023000Z
 SUMMARY:NBA Knicks @ 76ers – Temporada regular
 LOCATION:Philadelphia (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270214-gsw-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270214T013000Z
 DTEND:20270214T040000Z
 SUMMARY:NBA Warriors @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270216-nyk-mem@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270216T010000Z
 DTEND:20270216T033000Z
 SUMMARY:NBA Knicks @ Grizzlies – Temporada regular
 LOCATION:Memphis (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270218-nyk-det@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270218T000000Z
 DTEND:20270218T023000Z
 SUMMARY:NBA Knicks @ Pistons – Temporada regular
 LOCATION:Detroit (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270226-okc-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270226T003000Z
 DTEND:20270226T030000Z
 SUMMARY:NBA Thunder @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270228-phi-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270228T013000Z
 DTEND:20270228T040000Z
 SUMMARY:NBA 76ers @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270301-mil-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270301T003000Z
 DTEND:20270301T030000Z
 SUMMARY:NBA Bucks @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270303-mem-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270303T003000Z
 DTEND:20270303T030000Z
 SUMMARY:NBA Grizzlies @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270305-nyk-dal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270305T023000Z
 DTEND:20270305T050000Z
 SUMMARY:NBA Knicks @ Mavericks – Temporada regular
 LOCATION:Dallas (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270308-nyk-sas@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270308T003000Z
 DTEND:20270308T030000Z
 SUMMARY:NBA Knicks @ Spurs – Temporada regular
 LOCATION:San Antonio (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270311-nyk-lac@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270311T033000Z
 DTEND:20270311T060000Z
 SUMMARY:NBA Knicks @ Clippers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270312-nyk-lal@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270312T030000Z
 DTEND:20270312T053000Z
 SUMMARY:NBA Knicks @ Lakers – Temporada regular
 LOCATION:Los Angeles (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270314-bos-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270314T160000Z
 DTEND:20270314T183000Z
 SUMMARY:NBA Celtics @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ABC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270316-nyk-was@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270316T230000Z
 DTEND:20270317T013000Z
 SUMMARY:NBA Knicks @ Wizards – Temporada regular
 LOCATION:Washington (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270317-sac-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270317T233000Z
 DTEND:20270318T020000Z
 SUMMARY:NBA Kings @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270320-was-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270320T170000Z
 DTEND:20270320T193000Z
 SUMMARY:NBA Wizards @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270323-nop-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270323T233000Z
 DTEND:20270324T020000Z
 SUMMARY:NBA Pelicans @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270324-hou-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270324T233000Z
 DTEND:20270325T020000Z
 SUMMARY:NBA Rockets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270326-nyk-cha@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270326T230000Z
 DTEND:20270327T013000Z
 SUMMARY:NBA Knicks @ Hornets – Temporada regular
 LOCATION:Charlotte (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBA TV\nHorário oficia
- l.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTub
- e NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270328-nyk-orl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270328T163000Z
 DTEND:20270328T190000Z
 SUMMARY:NBA Knicks @ Magic – Temporada regular
 LOCATION:Orlando (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: ESPN\nHorário oficial.
- \nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube 
- NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
+ SPN 2 e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270331-nyk-orl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270331T000000Z
 DTEND:20270331T023000Z
 SUMMARY:NBA Knicks @ Magic – Temporada regular
 LOCATION:Orlando (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270401-cha-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270401T233000Z
 DTEND:20270402T020000Z
 SUMMARY:NBA Hornets @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270402-nyk-bkn@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270402T233000Z
 DTEND:20270403T020000Z
 SUMMARY:NBA Knicks @ Nets – Temporada regular
 LOCATION:Brooklyn (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270404-bos-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270404T233000Z
 DTEND:20270405T020000Z
 SUMMARY:NBA Celtics @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270407-nyk-atl@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270407T000000Z
 DTEND:20270407T023000Z
 SUMMARY:NBA Knicks @ Hawks – Temporada regular
 LOCATION:Atlanta (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: NBC\nHorário oficial.\
- nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube N
- BA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270409-nyk-mil@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270409T000000Z
 DTEND:20270409T023000Z
 SUMMARY:NBA Knicks @ Bucks – Temporada regular
 LOCATION:Milwaukee (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270409-det-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270409T230000Z
 DTEND:20270410T013000Z
 SUMMARY:NBA Pistons @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nTV nos EUA: Prime Video\nHorário o
- ficial.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; Y
- ouTube NBA Brasil (jogos selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: P
+ rime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-20270411-ind-nyk@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270411T220000Z
 DTEND:20270412T003000Z
 SUMMARY:NBA Pacers @ Knicks – Temporada regular
 LOCATION:New York (EUA)
-DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: E
- SPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasil (jogos 
- selecionados).
+DESCRIPTION:Temporada regular – NBA.\nHorário oficial.\nOnde assistir: N
+ BA League Pass.
 CATEGORIES:NBA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-803-play-in@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 SUMMARY:NBA Play-in – Torneio play-in (7º a 10º de cada conferência)
 LOCATION:EUA
 DESCRIPTION:Torneio play-in (7º a 10º de cada conferência) – NBA.\nCon
  frontos e horários definidos após 11/04.\nHorário ainda não divulgado:
-  o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Prime Video\; NBA 
- League Pass\; YouTube NBA Brasil (jogos selecionados).
+  o evento marca o dia.\nOnde assistir: Prime Video\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-804-inicio-dos-playoffs@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NBA Início dos playoffs – Playoffs 2027 – 1ª rodada
@@ -795,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2027-finais-jogo1@calendario-esportivo
-DTSTAMP:20261223T215754Z
+DTSTAMP:20261224T143935Z
 DTSTART:20270604T003000Z
 DTEND:20270604T030000Z
 SUMMARY:NBA NBA Finais – Final da temporada 2026-27 · melhor de 7
@@ -803,8 +748,7 @@ LOCATION:A definir (EUA)
 DESCRIPTION:Final da temporada 2026-27 · melhor de 7 – NBA.\nData estima
  da do Jogo 1 (a NBA ainda não divulgou). A série vai até cerca de 22/06
  .\nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde as
- sistir: ESPN e Disney+\; Prime Video\; NBA League Pass\; YouTube NBA Brasi
- l (jogos selecionados).
+ sistir: ESPN e Disney+\; NBA League Pass.
 CATEGORIES:NBA
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

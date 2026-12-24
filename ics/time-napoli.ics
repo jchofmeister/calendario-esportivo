@@ -1,0 +1,495 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Napoli 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:serie-a-2027-parma-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Serie A Parma x Napoli – Rodada 17
+LOCATION:Itália
+DESCRIPTION:Rodada 17 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-cagliari@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Serie A Napoli x Cagliari – Rodada 18
+LOCATION:Itália
+DESCRIPTION:Rodada 18 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-udinese-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Serie A Udinese x Napoli – Rodada 19
+LOCATION:Itália
+DESCRIPTION:Rodada 19 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-fiorentina@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Serie A Napoli x Fiorentina – Rodada 20
+LOCATION:Itália
+DESCRIPTION:Rodada 20 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r7-sabah-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270120T174500Z
+DTEND:20270120T194500Z
+SUMMARY:Champions Sabah x Napoli – Fase de liga · Rodada 7
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 7 – UEFA Champions League.\nHorário o
+ ficial.\nOnde assistir: TNT Sports e HBO Max (a confirmar para 2027)\; SBT
+  (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-como-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Serie A Como x Napoli – Rodada 21
+LOCATION:Itália
+DESCRIPTION:Rodada 21 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-r8-napoli-viking@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Champions Napoli x Viking – Fase de liga · Rodada 8 (18 jogos si
+ multâneos)
+LOCATION:
+DESCRIPTION:Fase de liga · Rodada 8 (18 jogos simultâneos) – UEFA Champ
+ ions League.\nHorário oficial.\nOnde assistir: TNT Sports e HBO Max (a co
+ nfirmar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-inter-de-milao@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Serie A Napoli x Inter de Milão – Rodada 22
+LOCATION:Itália
+DESCRIPTION:Rodada 22 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-lecce-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Serie A Lecce x Napoli – Rodada 23
+LOCATION:Itália
+DESCRIPTION:Rodada 23 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-juventus@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Serie A Napoli x Juventus – Rodada 24
+LOCATION:Itália
+DESCRIPTION:Rodada 24 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-37-playoffs-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Champions Playoffs – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-lazio-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Serie A Lazio x Napoli – Rodada 25
+LOCATION:Itália
+DESCRIPTION:Rodada 25 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-38-playoffs-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Champions Playoffs – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-frosinone-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Serie A Frosinone x Napoli – Rodada 26
+LOCATION:Itália
+DESCRIPTION:Rodada 26 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-parma@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Serie A Napoli x Parma – Rodada 27
+LOCATION:Itália
+DESCRIPTION:Rodada 27 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-39-oitavas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Champions Oitavas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-bologna-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Serie A Bologna x Napoli – Rodada 28
+LOCATION:Itália
+DESCRIPTION:Rodada 28 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-40-oitavas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Champions Oitavas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-venezia@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Serie A Napoli x Venezia – Rodada 29
+LOCATION:Itália
+DESCRIPTION:Rodada 29 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-cagliari-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Serie A Cagliari x Napoli – Rodada 30
+LOCATION:Itália
+DESCRIPTION:Rodada 30 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-41-quartas-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Champions Quartas – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-sassuolo@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Serie A Napoli x Sassuolo – Rodada 31
+LOCATION:Itália
+DESCRIPTION:Rodada 31 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-42-quartas-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Champions Quartas – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-milan-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Serie A Milan x Napoli – Rodada 32
+LOCATION:Itália
+DESCRIPTION:Rodada 32 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-udinese@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Serie A Napoli x Udinese – Rodada 33
+LOCATION:Itália
+DESCRIPTION:Rodada 33 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-43-semifinal-ida@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Champions Semifinal – ida – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-roma-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Serie A Roma x Napoli – Rodada 34
+LOCATION:Itália
+DESCRIPTION:Rodada 34 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-44-semifinal-volta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Champions Semifinal – volta – Mata-mata
+LOCATION:
+DESCRIPTION:Mata-mata – UEFA Champions League.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confir
+ mar para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-monza@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Serie A Napoli x Monza – Rodada 35
+LOCATION:Itália
+DESCRIPTION:Rodada 35 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-genoa@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Serie A Napoli x Genoa – Rodada 36
+LOCATION:Itália
+DESCRIPTION:Rodada 36 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-torino-napoli@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Serie A Torino x Napoli – Rodada 37
+LOCATION:Itália
+DESCRIPTION:Rodada 37 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-a-2027-napoli-atalanta@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Serie A Napoli x Atalanta – Rodada 38
+LOCATION:Itália
+DESCRIPTION:Rodada 38 – Serie A (Itália).\nData prevista da rodada\; o d
+ ia e o horário de cada jogo saem algumas semanas antes.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Caz
+ éTV (alguns jogos).
+CATEGORIES:Serie A (Itália)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-2027-45-final@calendario-esportivo
+DTSTAMP:20261224T143935Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Champions Final – Final
+LOCATION:Estádio Metropolitano\, Madri (Espanha)
+DESCRIPTION:Final – UEFA Champions League.\nHorário ainda não divulgado
+ : o evento marca o dia.\nOnde assistir: TNT Sports e HBO Max (a confirmar 
+ para 2027)\; SBT (a confirmar para 2027).
+CATEGORIES:UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

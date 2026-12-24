@@ -1,0 +1,1012 @@
+{
+ "nota": "Cores e siglas para os selos dos times (círculo com a sigla). Não são escudos oficiais.",
+ "nba": {
+  "ATL": [
+   "#e03a3e",
+   "#fff"
+  ],
+  "BOS": [
+   "#007a33",
+   "#fff"
+  ],
+  "BKN": [
+   "#000000",
+   "#fff"
+  ],
+  "CHA": [
+   "#1d1160",
+   "#00788c"
+  ],
+  "CHI": [
+   "#ce1141",
+   "#000"
+  ],
+  "CLE": [
+   "#860038",
+   "#fdbb30"
+  ],
+  "DAL": [
+   "#00538c",
+   "#b8c4ca"
+  ],
+  "DEN": [
+   "#0e2240",
+   "#fec524"
+  ],
+  "DET": [
+   "#c8102e",
+   "#1d42ba"
+  ],
+  "GSW": [
+   "#1d428a",
+   "#ffc72c"
+  ],
+  "HOU": [
+   "#ce1141",
+   "#fff"
+  ],
+  "IND": [
+   "#002d62",
+   "#fdbb30"
+  ],
+  "LAC": [
+   "#c8102e",
+   "#1d428a"
+  ],
+  "LAL": [
+   "#552583",
+   "#fdb927"
+  ],
+  "MEM": [
+   "#5d76a9",
+   "#12173f"
+  ],
+  "MIA": [
+   "#98002e",
+   "#f9a01b"
+  ],
+  "MIL": [
+   "#00471b",
+   "#eee1c6"
+  ],
+  "MIN": [
+   "#0c2340",
+   "#78be20"
+  ],
+  "NOP": [
+   "#0c2340",
+   "#c8102e"
+  ],
+  "NYK": [
+   "#006bb6",
+   "#f58426"
+  ],
+  "OKC": [
+   "#007ac1",
+   "#ef3b24"
+  ],
+  "ORL": [
+   "#0077c0",
+   "#c4ced4"
+  ],
+  "PHI": [
+   "#006bb6",
+   "#ed174c"
+  ],
+  "PHX": [
+   "#1d1160",
+   "#e56020"
+  ],
+  "POR": [
+   "#e03a3e",
+   "#000"
+  ],
+  "SAC": [
+   "#5a2d81",
+   "#63727a"
+  ],
+  "SAS": [
+   "#000000",
+   "#c4ced4"
+  ],
+  "TOR": [
+   "#ce1141",
+   "#000"
+  ],
+  "UTA": [
+   "#002b5c",
+   "#f9a01b"
+  ],
+  "WAS": [
+   "#002b5c",
+   "#e31837"
+  ]
+ },
+ "nfl": {
+  "ARI": [
+   "#97233f",
+   "#fff"
+  ],
+  "ATL": [
+   "#a71930",
+   "#000"
+  ],
+  "BAL": [
+   "#241773",
+   "#9e7c0c"
+  ],
+  "BUF": [
+   "#00338d",
+   "#c60c30"
+  ],
+  "CAR": [
+   "#0085ca",
+   "#101820"
+  ],
+  "CHI": [
+   "#0b162a",
+   "#c83803"
+  ],
+  "CIN": [
+   "#fb4f14",
+   "#000"
+  ],
+  "CLE": [
+   "#311d00",
+   "#ff3c00"
+  ],
+  "DAL": [
+   "#003594",
+   "#869397"
+  ],
+  "DEN": [
+   "#fb4f14",
+   "#002244"
+  ],
+  "DET": [
+   "#0076b6",
+   "#b0b7bc"
+  ],
+  "GB": [
+   "#203731",
+   "#ffb612"
+  ],
+  "HOU": [
+   "#03202f",
+   "#a71930"
+  ],
+  "IND": [
+   "#002c5f",
+   "#fff"
+  ],
+  "JAX": [
+   "#006778",
+   "#d7a22a"
+  ],
+  "KC": [
+   "#e31837",
+   "#ffb81c"
+  ],
+  "LV": [
+   "#000000",
+   "#a5acaf"
+  ],
+  "LAC": [
+   "#0080c6",
+   "#ffc20e"
+  ],
+  "LAR": [
+   "#003594",
+   "#ffa300"
+  ],
+  "MIA": [
+   "#008e97",
+   "#fc4c02"
+  ],
+  "MIN": [
+   "#4f2683",
+   "#ffc62f"
+  ],
+  "NE": [
+   "#002244",
+   "#c60c30"
+  ],
+  "NO": [
+   "#101820",
+   "#d3bc8d"
+  ],
+  "NYG": [
+   "#0b2265",
+   "#a71930"
+  ],
+  "NYJ": [
+   "#125740",
+   "#fff"
+  ],
+  "PHI": [
+   "#004c54",
+   "#a5acaf"
+  ],
+  "PIT": [
+   "#101820",
+   "#ffb612"
+  ],
+  "SF": [
+   "#aa0000",
+   "#b3995d"
+  ],
+  "SEA": [
+   "#002244",
+   "#69be28"
+  ],
+  "TB": [
+   "#d50a0a",
+   "#34302b"
+  ],
+  "TEN": [
+   "#0c2340",
+   "#4b92db"
+  ],
+  "WSH": [
+   "#5a1414",
+   "#ffb612"
+  ]
+ },
+ "futebol": {
+  "ARSENAL": [
+   "#ef0107",
+   "#fff",
+   "ARS"
+  ],
+  "ASTON-VILLA": [
+   "#670e36",
+   "#95bfe5",
+   "AVL"
+  ],
+  "BOURNEMOUTH": [
+   "#da291c",
+   "#000",
+   "BOU"
+  ],
+  "BRENTFORD": [
+   "#e30613",
+   "#fff",
+   "BRE"
+  ],
+  "BRIGHTON": [
+   "#0057b8",
+   "#fff",
+   "BHA"
+  ],
+  "CHELSEA": [
+   "#034694",
+   "#fff",
+   "CHE"
+  ],
+  "COVENTRY": [
+   "#59cbe8",
+   "#fff",
+   "COV"
+  ],
+  "CRYSTAL-PALACE": [
+   "#1b458f",
+   "#c4122e",
+   "CRY"
+  ],
+  "EVERTON": [
+   "#003399",
+   "#fff",
+   "EVE"
+  ],
+  "FULHAM": [
+   "#000000",
+   "#fff",
+   "FUL"
+  ],
+  "HULL-CITY": [
+   "#f5971d",
+   "#000",
+   "HUL"
+  ],
+  "IPSWICH": [
+   "#0044a9",
+   "#fff",
+   "IPS"
+  ],
+  "LEEDS": [
+   "#ffffff",
+   "#1d428a",
+   "LEE"
+  ],
+  "LIVERPOOL": [
+   "#c8102e",
+   "#fff",
+   "LIV"
+  ],
+  "MANCHESTER-CITY": [
+   "#6cabdd",
+   "#1c2c5b",
+   "MCI"
+  ],
+  "MANCHESTER-UNITED": [
+   "#da291c",
+   "#fbe122",
+   "MUN"
+  ],
+  "NEWCASTLE": [
+   "#241f20",
+   "#fff",
+   "NEW"
+  ],
+  "NOTTINGHAM-FOREST": [
+   "#dd0000",
+   "#fff",
+   "NFO"
+  ],
+  "SUNDERLAND": [
+   "#eb172b",
+   "#fff",
+   "SUN"
+  ],
+  "TOTTENHAM": [
+   "#132257",
+   "#fff",
+   "TOT"
+  ],
+  "ALAVES": [
+   "#0761af",
+   "#fff",
+   "ALA"
+  ],
+  "ATHLETIC-CLUB": [
+   "#ee2523",
+   "#fff",
+   "ATH"
+  ],
+  "ATLETICO-DE-MADRID": [
+   "#cb3524",
+   "#272e61",
+   "ATM"
+  ],
+  "BARCELONA": [
+   "#a50044",
+   "#004d98",
+   "BAR"
+  ],
+  "CELTA": [
+   "#8ac3ee",
+   "#e5254e",
+   "CEL"
+  ],
+  "DEPORTIVO-LA-CORUNA": [
+   "#0060aa",
+   "#fff",
+   "DEP"
+  ],
+  "ELCHE": [
+   "#05642c",
+   "#fff",
+   "ELC"
+  ],
+  "ESPANYOL": [
+   "#007fc8",
+   "#fff",
+   "ESP"
+  ],
+  "GETAFE": [
+   "#005999",
+   "#fff",
+   "GET"
+  ],
+  "LEVANTE": [
+   "#0a1f8f",
+   "#b4053f",
+   "LEV"
+  ],
+  "MALAGA": [
+   "#0054a6",
+   "#fff",
+   "MAL"
+  ],
+  "OSASUNA": [
+   "#d91a21",
+   "#0a346f",
+   "OSA"
+  ],
+  "RACING-SANTANDER": [
+   "#007f3e",
+   "#fff",
+   "RAC"
+  ],
+  "RAYO-VALLECANO": [
+   "#ffffff",
+   "#e53027",
+   "RAY"
+  ],
+  "REAL-BETIS": [
+   "#00954c",
+   "#fff",
+   "BET"
+  ],
+  "REAL-MADRID": [
+   "#ffffff",
+   "#febe10",
+   "RMA"
+  ],
+  "REAL-SOCIEDAD": [
+   "#0067b1",
+   "#fff",
+   "RSO"
+  ],
+  "SEVILLA": [
+   "#ffffff",
+   "#d4021d",
+   "SEV"
+  ],
+  "VALENCIA": [
+   "#ffffff",
+   "#ee3524",
+   "VAL"
+  ],
+  "VILLARREAL": [
+   "#ffe667",
+   "#005187",
+   "VIL"
+  ],
+  "ATALANTA": [
+   "#1e71b8",
+   "#000",
+   "ATA"
+  ],
+  "BOLOGNA": [
+   "#1a2f48",
+   "#a21c26",
+   "BOL"
+  ],
+  "CAGLIARI": [
+   "#a50f26",
+   "#002350",
+   "CAG"
+  ],
+  "COMO": [
+   "#003e7e",
+   "#fff",
+   "COM"
+  ],
+  "FIORENTINA": [
+   "#482e92",
+   "#fff",
+   "FIO"
+  ],
+  "FROSINONE": [
+   "#ffd700",
+   "#0033a0",
+   "FRO"
+  ],
+  "GENOA": [
+   "#a7192f",
+   "#002b5c",
+   "GEN"
+  ],
+  "INTER-DE-MILAO": [
+   "#010e80",
+   "#000",
+   "INT"
+  ],
+  "JUVENTUS": [
+   "#000000",
+   "#fff",
+   "JUV"
+  ],
+  "LAZIO": [
+   "#87d8f7",
+   "#fff",
+   "LAZ"
+  ],
+  "LECCE": [
+   "#ffd700",
+   "#d71920",
+   "LEC"
+  ],
+  "MILAN": [
+   "#fb090b",
+   "#000",
+   "MIL"
+  ],
+  "MONZA": [
+   "#e30613",
+   "#fff",
+   "MON"
+  ],
+  "NAPOLI": [
+   "#12a0d7",
+   "#fff",
+   "NAP"
+  ],
+  "PARMA": [
+   "#ffd200",
+   "#1b4094",
+   "PAR"
+  ],
+  "ROMA": [
+   "#8e1f2f",
+   "#f0bc42",
+   "ROM"
+  ],
+  "SASSUOLO": [
+   "#00a752",
+   "#000",
+   "SAS"
+  ],
+  "TORINO": [
+   "#8a1e03",
+   "#fff",
+   "TOR"
+  ],
+  "UDINESE": [
+   "#000000",
+   "#fff",
+   "UDI"
+  ],
+  "VENEZIA": [
+   "#000000",
+   "#f68b1f",
+   "VEN"
+  ],
+  "AUGSBURG": [
+   "#ba3733",
+   "#46714d",
+   "AUG"
+  ],
+  "BAYER-LEVERKUSEN": [
+   "#e32221",
+   "#000",
+   "B04"
+  ],
+  "BAYERN-DE-MUNIQUE": [
+   "#dc052d",
+   "#fff",
+   "BAY"
+  ],
+  "BORUSSIA-DORTMUND": [
+   "#fde100",
+   "#000",
+   "BVB"
+  ],
+  "BORUSSIA-M-GLADBACH": [
+   "#000000",
+   "#fff",
+   "BMG"
+  ],
+  "COLONIA": [
+   "#ed1c24",
+   "#fff",
+   "KOE"
+  ],
+  "EINTRACHT-FRANKFURT": [
+   "#e1000f",
+   "#000",
+   "SGE"
+  ],
+  "ELVERSBERG": [
+   "#000000",
+   "#fff",
+   "ELV"
+  ],
+  "FREIBURG": [
+   "#000000",
+   "#e2001a",
+   "SCF"
+  ],
+  "HAMBURGO": [
+   "#0a3f86",
+   "#fff",
+   "HSV"
+  ],
+  "HOFFENHEIM": [
+   "#1961b5",
+   "#fff",
+   "TSG"
+  ],
+  "MAINZ": [
+   "#c3141e",
+   "#fff",
+   "M05"
+  ],
+  "PADERBORN": [
+   "#005ca9",
+   "#000",
+   "SCP"
+  ],
+  "RB-LEIPZIG": [
+   "#dd0741",
+   "#fff",
+   "RBL"
+  ],
+  "SCHALKE-04": [
+   "#004d9d",
+   "#fff",
+   "S04"
+  ],
+  "STUTTGART": [
+   "#e32219",
+   "#fff",
+   "VFB"
+  ],
+  "UNION-BERLIN": [
+   "#eb1923",
+   "#ffd700",
+   "FCU"
+  ],
+  "WERDER-BREMEN": [
+   "#1d9053",
+   "#fff",
+   "SVW"
+  ],
+  "ANGERS": [
+   "#000000",
+   "#fff",
+   "ANG"
+  ],
+  "AUXERRE": [
+   "#ffffff",
+   "#0055a4",
+   "AUX"
+  ],
+  "BREST": [
+   "#e30613",
+   "#fff",
+   "BRE"
+  ],
+  "LE-HAVRE": [
+   "#1b3a6b",
+   "#87ceeb",
+   "HAC"
+  ],
+  "LE-MANS": [
+   "#e30613",
+   "#ffd700",
+   "LMA"
+  ],
+  "LENS": [
+   "#ffd200",
+   "#e30613",
+   "RCL"
+  ],
+  "LILLE": [
+   "#e01e13",
+   "#20325f",
+   "LOS"
+  ],
+  "LORIENT": [
+   "#f58220",
+   "#000",
+   "FCL"
+  ],
+  "LYON": [
+   "#ffffff",
+   "#1b3c8c",
+   "OL"
+  ],
+  "MONACO": [
+   "#e51b22",
+   "#fff",
+   "ASM"
+  ],
+  "NICE": [
+   "#e1000f",
+   "#000",
+   "NIC"
+  ],
+  "OLYMPIQUE-DE-MARSELHA": [
+   "#2faee0",
+   "#fff",
+   "OM"
+  ],
+  "PARIS-FC": [
+   "#1a1f3c",
+   "#fff",
+   "PFC"
+  ],
+  "PARIS-SAINT-GERMAIN": [
+   "#004170",
+   "#da291c",
+   "PSG"
+  ],
+  "RENNES": [
+   "#e13327",
+   "#000",
+   "REN"
+  ],
+  "STRASBOURG": [
+   "#009fe3",
+   "#fff",
+   "RCS"
+  ],
+  "TOULOUSE": [
+   "#5b2d8e",
+   "#fff",
+   "TFC"
+  ],
+  "TROYES": [
+   "#0061ae",
+   "#fff",
+   "TRO"
+  ],
+  "AEK-ATENAS": [
+   "#ffd700",
+   "#000",
+   "AEK"
+  ],
+  "BOD-GLIMT": [
+   "#ffd700",
+   "#000",
+   "BOD"
+  ],
+  "CLUB-BRUGGE": [
+   "#0066b3",
+   "#000",
+   "BRU"
+  ],
+  "FENERBAHCE": [
+   "#ffed00",
+   "#002d72",
+   "FEN"
+  ],
+  "FEYENOORD": [
+   "#ee1b24",
+   "#fff",
+   "FEY"
+  ],
+  "GALATASARAY": [
+   "#a90432",
+   "#fdb912",
+   "GAL"
+  ],
+  "LASK": [
+   "#000000",
+   "#fff",
+   "LAS"
+  ],
+  "PSV": [
+   "#ed1c24",
+   "#fff",
+   "PSV"
+  ],
+  "PORTO": [
+   "#003893",
+   "#fff",
+   "POR"
+  ],
+  "SABAH": [
+   "#e30613",
+   "#fff",
+   "SAB"
+  ],
+  "SHAKHTAR-DONETSK": [
+   "#f58220",
+   "#000",
+   "SHA"
+  ],
+  "SLAVIA-PRAGA": [
+   "#d71920",
+   "#fff",
+   "SLA"
+  ],
+  "SLOVAN-BRATISLAVA": [
+   "#0066b3",
+   "#fff",
+   "SLO"
+  ],
+  "SPORTING": [
+   "#008057",
+   "#fff",
+   "SCP"
+  ],
+  "VIKING": [
+   "#002f6c",
+   "#fff",
+   "VIK"
+  ],
+  "ATHLETICO-PR": [
+   "#c8102e",
+   "#000",
+   "CAP"
+  ],
+  "ATLETICO-MG": [
+   "#000000",
+   "#fff",
+   "CAM"
+  ],
+  "BAHIA": [
+   "#0047ab",
+   "#e30613",
+   "BAH"
+  ],
+  "BRAGANTINO": [
+   "#ffffff",
+   "#d0021b",
+   "RBB"
+  ],
+  "CORINTHIANS": [
+   "#000000",
+   "#fff",
+   "COR"
+  ],
+  "CORITIBA": [
+   "#00613c",
+   "#fff",
+   "CFC"
+  ],
+  "CRUZEIRO": [
+   "#003da5",
+   "#fff",
+   "CRU"
+  ],
+  "FLAMENGO": [
+   "#c8102e",
+   "#000",
+   "FLA"
+  ],
+  "FLUMINENSE": [
+   "#7a0026",
+   "#00613c",
+   "FLU"
+  ],
+  "FORTALEZA": [
+   "#0047ab",
+   "#e30613",
+   "FOR"
+  ],
+  "GREMIO": [
+   "#0d80bf",
+   "#000",
+   "GRE"
+  ],
+  "JUVENTUDE": [
+   "#00843d",
+   "#fff",
+   "JUV"
+  ],
+  "MIRASSOL": [
+   "#ffd200",
+   "#00843d",
+   "MIR"
+  ],
+  "NOVORIZONTINO": [
+   "#ffd200",
+   "#000",
+   "NOV"
+  ],
+  "PALMEIRAS": [
+   "#006437",
+   "#fff",
+   "PAL"
+  ],
+  "SANTOS": [
+   "#ffffff",
+   "#000",
+   "SAN"
+  ],
+  "SAO-PAULO": [
+   "#ffffff",
+   "#e30613",
+   "SAO"
+  ],
+  "VASCO": [
+   "#000000",
+   "#fff",
+   "VAS"
+  ],
+  "VILA-NOVA": [
+   "#c8102e",
+   "#fff",
+   "VIL"
+  ],
+  "VITORIA": [
+   "#c8102e",
+   "#000",
+   "VIT"
+  ],
+  "ATLETICO-GO": [
+   "#c8102e",
+   "#000",
+   "ACG"
+  ],
+  "ATHLETIC-MG": [
+   "#000000",
+   "#fff",
+   "ATH"
+  ],
+  "BOTAFOGO": [
+   "#000000",
+   "#fff",
+   "BOT"
+  ],
+  "BOTAFOGO-SP": [
+   "#c8102e",
+   "#fff",
+   "BSP"
+  ],
+  "CEARA": [
+   "#000000",
+   "#fff",
+   "CEA"
+  ],
+  "CHAPECOENSE": [
+   "#00843d",
+   "#fff",
+   "CHA"
+  ],
+  "CRB": [
+   "#c8102e",
+   "#fff",
+   "CRB"
+  ],
+  "CRICIUMA": [
+   "#ffd200",
+   "#000",
+   "CRI"
+  ],
+  "CUIABA": [
+   "#00843d",
+   "#ffd200",
+   "CUI"
+  ],
+  "FERROVIARIA": [
+   "#7a0026",
+   "#fff",
+   "FER"
+  ],
+  "GOIAS": [
+   "#00613c",
+   "#fff",
+   "GOI"
+  ],
+  "INTER-LIMEIRA": [
+   "#000000",
+   "#fff",
+   "INL"
+  ],
+  "INTERNACIONAL": [
+   "#e30613",
+   "#fff",
+   "INT"
+  ],
+  "MARINGA": [
+   "#000000",
+   "#fff",
+   "MAR"
+  ],
+  "NAUTICO": [
+   "#c8102e",
+   "#fff",
+   "NAU"
+  ],
+  "OPERARIO-PR": [
+   "#000000",
+   "#fff",
+   "OPE"
+  ],
+  "REMO": [
+   "#0a1e5c",
+   "#fff",
+   "REM"
+  ],
+  "SANTA-CRUZ": [
+   "#c8102e",
+   "#000",
+   "STA"
+  ],
+  "SAO-BERNARDO": [
+   "#ffd200",
+   "#000",
+   "SBE"
+  ],
+  "SPORT": [
+   "#c8102e",
+   "#000",
+   "SPT"
+  ]
+ }
+}
