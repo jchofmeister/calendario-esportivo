@@ -264,7 +264,9 @@ details.gav[open] summary i{transform:rotate(-135deg);margin-top:4px}
 .ht[aria-pressed=true]{color:var(--tx);border-bottom-color:var(--red)}
 .ht i{display:none;width:7px;height:7px;border-radius:50%;background:var(--live)}
 .ht.temvivo i{display:inline-block;animation:pulsa 1.4s infinite}.ht.temvivo{color:var(--live)}
-.hrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:0;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden}
+.hrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));}
+@media (max-width:600px){.hrow{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+.hrow{gap:0;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden}
 .hc{padding:10px 12px;border-right:1px solid var(--bd);border-bottom:1px solid var(--bd);cursor:pointer;display:flex;flex-direction:column;gap:2px;position:relative}
 .hc:hover{background:var(--card2)}
 .hc.vivo{box-shadow:inset 0 3px 0 var(--live)}
@@ -1546,7 +1548,7 @@ function pagina(id){
   const temEst = evs.some(e=>e.horario_estimado);
   const BR = /Bortoleto|Câmara|Camara/;
   const sp = ESPS[c.esporte] || {icone:'', nome:'', id:c.esporte, categoria:c.tipo};
-  return `${trilha([['Agenda','#agenda'], crumbCat(c.tipo), crumbEsp(sp), [esc(c.sigla)]])}
+  return `${trilha([['Agenda','#agenda'], crumbCat(c.tipo), ...(ESP_UNICA[c.esporte] ? [] : [crumbEsp(sp)]), [esc(c.sigla)]])}
   <header class="top"><div class="logo cor b-${esc(id)}" aria-hidden="true" style="font-size:12px;position:relative">${esc(c.sigla.slice(0,4))}${(LG.competicoes||{})[id] ? `<img src="${esc(logoSrc(LG.competicoes[id]))}" alt="" onload="this.parentNode.classList.add('lg')" onerror="this.remove()">` : ''}</div><div><h1>${esc(c.nome)} 2027</h1><p class="sub">${esc(c.temporada)} · <span class="badge ${status[0]}">${esc(status[1])}</span></p></div></header>
   <div class="card"><div style="font-size:15px">${esc(c.descricao)}</div>
   ${evs.length ? `<div class="acoes">${verAgenda(`data-va-comp="${esc(id)}"`)}</div>` : ''}
