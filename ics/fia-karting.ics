@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIA Karting 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fia-karting-2027-01-prova@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:FIA Karting Prova – Europeu OK e Júnior – Etapa 1 · Zuera
+LOCATION:Zuera (Espanha)
+DESCRIPTION:Etapa 1 – FIA Karting – Mundial e Europeu 2027.\nHorário a
+ inda não divulgado: o evento marca o dia.\nOnde assistir: FIA Karting (Yo
+ uTube oficial\, grátis).
+CATEGORIES:FIA Karting – Mundial e Europeu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-2027-02-prova@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:FIA Karting Prova – Europeu OK e Júnior – Etapa 2 · Silversto
+ ne
+LOCATION:Silverstone (Reino Unido)
+DESCRIPTION:Etapa 2 – FIA Karting – Mundial e Europeu 2027.\nHorário a
+ inda não divulgado: o evento marca o dia.\nOnde assistir: FIA Karting (Yo
+ uTube oficial\, grátis).
+CATEGORIES:FIA Karting – Mundial e Europeu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-2027-04-mundial@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:FIA Karting Mundial – Mundial de Kart KZ · Ugento (data exata a 
+ divulgar)
+LOCATION:Pista Salentina\, Ugento (Itália)
+DESCRIPTION:Etapa 4 – FIA Karting – Mundial e Europeu 2027.\nA FIA conf
+ irmou outubro\; a data exata ainda não foi divulgada.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: FIA Karting (YouTube of
+ icial\, grátis).
+CATEGORIES:FIA Karting – Mundial e Europeu
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-2027-03-prova@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:FIA Karting Prova – Copa do Mundo Arrive & Drive · Tashkent
+LOCATION:Tashkent (Uzbequistão)
+DESCRIPTION:Etapa 3 – FIA Karting – Mundial e Europeu 2027.\nSujeito à
+  homologação do circuito.\nHorário ainda não divulgado: o evento marca
+  o dia.\nOnde assistir: FIA Karting (YouTube oficial\, grátis).
+CATEGORIES:FIA Karting – Mundial e Europeu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-2027-05-mundial@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:FIA Karting Mundial – Mundial de Kart OK e Júnior · Sakhir (dat
+ a exata a divulgar)
+LOCATION:Sakhir (Bahrein)
+DESCRIPTION:Etapa 5 – FIA Karting – Mundial e Europeu 2027.\nA FIA conf
+ irmou novembro\; a data exata ainda não foi divulgada.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: FIA Karting (YouTube 
+ oficial\, grátis).
+CATEGORIES:FIA Karting – Mundial e Europeu
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

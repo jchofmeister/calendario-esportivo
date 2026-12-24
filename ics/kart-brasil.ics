@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kart BR 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:kart-brasil-2027-01-copa-brasil@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270801
+SUMMARY:Kart BR Copa Brasil – 28ª Copa Brasil de Kart (sede e data a div
+ ulgar)
+LOCATION:Brasil (sede a definir)
+DESCRIPTION:Etapa 1 – Kart Brasil – grandes provas 2027.\nData estimada
+  pelo padrão dos últimos anos (fim de julho). A CBA ainda não divulgou.
+ \nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: CBA
+  (YouTube)\; Kartódromo Granja Viana e Parc Fermé TV (YouTube\, 500 Milh
+ as).
+CATEGORIES:Kart Brasil – grandes provas
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kart-brasil-2027-02-500-milhas@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Kart BR 500 Milhas – 500 Milhas de Kart Granja Viana
+LOCATION:Kartódromo Granja Viana\, Cotia (SP)
+DESCRIPTION:Etapa 2 – Kart Brasil – grandes provas 2027.\nProva de cerc
+ a de 12 horas\; horário de largada a divulgar.\nHorário ainda não divul
+ gado: o evento marca o dia.\nOnde assistir: CBA (YouTube)\; Kartódromo Gr
+ anja Viana e Parc Fermé TV (YouTube\, 500 Milhas).
+CATEGORIES:Kart Brasil – grandes provas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

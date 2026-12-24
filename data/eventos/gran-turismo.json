@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "tipo": "evento",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "competicao": "gran-turismo",
+  "etapa": 1,
+  "evento": "GT World Series 2027 – Etapa 1 · Nürburgring",
+  "sessao": "Etapa ao vivo",
+  "inicio": "2027-06-19",
+  "fim": "2027-06-20",
+  "local": "Nürburgring (Alemanha)",
+  "obs": "Dentro da festa de 100 anos do Nürburgring (19–20/06)."
+ }
+]

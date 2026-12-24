@@ -1,0 +1,28 @@
+[
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "competicao": "kart-brasil",
+  "etapa": 1,
+  "evento": "28ª Copa Brasil de Kart (sede e data a divulgar)",
+  "sessao": "Copa Brasil",
+  "inicio": "2027-07-22",
+  "fim": "2027-08-01",
+  "local": "Brasil (sede a definir)",
+  "obs": "Data estimada pelo padrão dos últimos anos (fim de julho). A CBA ainda não divulgou."
+ },
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "competicao": "kart-brasil",
+  "etapa": 2,
+  "evento": "500 Milhas de Kart Granja Viana",
+  "sessao": "500 Milhas",
+  "inicio": "2027-12-18",
+  "fim": "2027-12-19",
+  "local": "Kartódromo Granja Viana, Cotia (SP)",
+  "obs": "Prova de cerca de 12 horas; horário de largada a divulgar."
+ }
+]

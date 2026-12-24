@@ -178,5 +178,10 @@
   "competicao": "f1",
   "busca": "GP de Abu Dhabi|Corrida",
   "titulo": "F1 – GP de Abu Dhabi (última etapa)"
+ },
+ {
+  "competicao": "fia-karting",
+  "busca": "Mundial de Kart OK",
+  "titulo": "Mundial de Kart (OK e Júnior)"
  }
 ]

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GT World Series 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gran-turismo-2027-01-etapa-ao-vivo@calendario-esportivo
+DTSTAMP:20261224T152002Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:GT World Series Etapa ao vivo – GT World Series 2027 – Etapa 1 
+ · Nürburgring
+LOCATION:Nürburgring (Alemanha)
+DESCRIPTION:GT World Series 2027 – Etapa 1 · Nürburgring – Gran Turis
+ mo World Series.\nDentro da festa de 100 anos do Nürburgring (19–20/06)
+ .\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: Gr
+ an Turismo TV (YouTube e Twitch oficiais).
+CATEGORIES:Gran Turismo World Series
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+[
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "competicao": "fia-karting",
+  "etapa": 1,
+  "evento": "Europeu OK e Júnior – Etapa 1 · Zuera",
+  "sessao": "Prova",
+  "inicio": "2027-04-01",
+  "fim": "2027-04-05",
+  "local": "Zuera (Espanha)"
+ },
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "competicao": "fia-karting",
+  "etapa": 2,
+  "evento": "Europeu OK e Júnior – Etapa 2 · Silverstone",
+  "sessao": "Prova",
+  "inicio": "2027-05-13",
+  "fim": "2027-05-17",
+  "local": "Silverstone (Reino Unido)"
+ },
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "competicao": "fia-karting",
+  "etapa": 3,
+  "evento": "Copa do Mundo Arrive & Drive · Tashkent",
+  "sessao": "Prova",
+  "inicio": "2027-10-15",
+  "fim": "2027-10-18",
+  "local": "Tashkent (Uzbequistão)",
+  "obs": "Sujeito à homologação do circuito."
+ },
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "competicao": "fia-karting",
+  "etapa": 4,
+  "evento": "Mundial de Kart KZ · Ugento (data exata a divulgar)",
+  "sessao": "Mundial",
+  "inicio": "2027-10-07",
+  "fim": "2027-10-11",
+  "local": "Pista Salentina, Ugento (Itália)",
+  "obs": "A FIA confirmou outubro; a data exata ainda não foi divulgada."
+ },
+ {
+  "tipo": "corrida",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "competicao": "fia-karting",
+  "etapa": 5,
+  "evento": "Mundial de Kart OK e Júnior · Sakhir (data exata a divulgar)",
+  "sessao": "Mundial",
+  "inicio": "2027-11-04",
+  "fim": "2027-11-08",
+  "local": "Sakhir (Bahrein)",
+  "obs": "A FIA confirmou novembro; a data exata ainda não foi divulgada."
+ }
+]

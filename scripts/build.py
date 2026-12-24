@@ -11,6 +11,26 @@ from datetime import datetime, timezone, timedelta
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT_ICS = ROOT / "ics"
+def logos_para_saida():
+    """Logos do site. Na versão do artifact usa arquivos locais; tira os que ainda não têm arquivo."""
+    if not (DATA / "logos.json").exists():
+        return {}
+    lg = json.loads((DATA / "logos.json").read_text(encoding="utf-8"))
+    art = os.environ.get("ARTIFACT")
+    if not art:
+        return lg
+    import re
+    pasta = pathlib.Path(art).parent / "logos"
+    def local(u):
+        if "/i/" in u:
+            return "logos/" + u.split("/i/")[1].replace("/", "_").replace(".png", ".webp")
+        return "logos/wm_" + re.sub(r"[^A-Za-z0-9]", "_", u.split("/")[-1]) + ".webp"
+    for grupo, m in lg.items():
+        if isinstance(m, dict):
+            lg[grupo] = {k: u for k, u in m.items() if not isinstance(u, str) or (pasta.parent / local(u)).exists()}
+    return lg
+
+
 PRESETS_BOLA = [
     ("", "Tudo", {"jogo", "playoff", "evento"}),
     ("-playoffs", "Só playoffs e finais", {"playoff"}),
@@ -310,7 +330,7 @@ def main():
         "opcoes_feed": opcoes,
         "esportes": esportes,
         "times_feed": times_feed,
-        "logos": json.loads((DATA / "logos.json").read_text(encoding="utf-8")) if (DATA / "logos.json").exists() else {},
+        "logos": logos_para_saida(),
         "logos_local": bool(os.environ.get("ARTIFACT")),
         "cores_times": json.loads((DATA / "cores_times.json").read_text(encoding="utf-8")) if (DATA / "cores_times.json").exists() else {},
     }
