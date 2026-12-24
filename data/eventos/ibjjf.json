@@ -1,0 +1,52 @@
+[
+ {
+  "competicao": "ibjjf",
+  "etapa": 1,
+  "evento": "Europeu IBJJF de Jiu-Jitsu",
+  "sessao": "Europeu",
+  "tipo": "evento",
+  "inicio": "2027-01-13",
+  "fim": "2027-01-24",
+  "local": "Pavilhão Multiusos de Odivelas, Lisboa (Portugal)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "ibjjf",
+  "etapa": 2,
+  "evento": "Pan IBJJF de Jiu-Jitsu",
+  "sessao": "Pan",
+  "tipo": "evento",
+  "inicio": "2027-03-16",
+  "fim": "2027-03-22",
+  "local": "Kissimmee (EUA)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "ibjjf",
+  "etapa": 3,
+  "evento": "Brasileiro de Jiu-Jitsu (data estimada)",
+  "sessao": "Brasileiro",
+  "tipo": "evento",
+  "inicio": "2027-04-23",
+  "fim": "2027-05-03",
+  "local": "Barueri (SP)",
+  "horario_estimado": true,
+  "dia_inteiro": true,
+  "obs": "A IBJJF ainda não divulgou as datas de 2027; estimado pelo padrão dos últimos anos (fim de abril a início de maio)."
+ },
+ {
+  "competicao": "ibjjf",
+  "etapa": 4,
+  "evento": "Mundial IBJJF de Jiu-Jitsu (data estimada)",
+  "sessao": "Mundial",
+  "tipo": "playoff",
+  "inicio": "2027-05-27",
+  "fim": "2027-05-31",
+  "local": "Long Beach (EUA)",
+  "horario_estimado": true,
+  "dia_inteiro": true,
+  "obs": "A IBJJF ainda não divulgou as datas de 2027; estimado pelo padrão dos últimos anos (fim de maio)."
+ }
+]

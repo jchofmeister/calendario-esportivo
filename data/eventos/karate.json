@@ -1,0 +1,86 @@
+[
+ {
+  "competicao": "karate",
+  "etapa": 1,
+  "evento": "Karate 1 Premier League · Istambul",
+  "sessao": "Premier League",
+  "tipo": "evento",
+  "inicio": "2027-01-29",
+  "fim": "2027-02-01",
+  "local": "Istambul (Turquia)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 2,
+  "evento": "Karate 1 Premier League · Roma",
+  "sessao": "Premier League",
+  "tipo": "evento",
+  "inicio": "2027-03-11",
+  "fim": "2027-03-15",
+  "local": "Roma (Itália)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 3,
+  "evento": "Pan-Americano de Karatê (PKF)",
+  "sessao": "Pan-Americano",
+  "tipo": "evento",
+  "inicio": "2027-04-01",
+  "fim": "2027-04-05",
+  "local": "Cidade do México (México)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 4,
+  "evento": "Karate 1 Premier League · Astana",
+  "sessao": "Premier League",
+  "tipo": "evento",
+  "inicio": "2027-05-07",
+  "fim": "2027-05-10",
+  "local": "Astana (Cazaquistão)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 5,
+  "evento": "Karate 1 Premier League · Final em Rabat",
+  "sessao": "Premier League",
+  "tipo": "evento",
+  "inicio": "2027-06-04",
+  "fim": "2027-06-07",
+  "local": "Rabat (Marrocos)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 6,
+  "evento": "Mundial de Karatê · classificatória",
+  "sessao": "Mundial",
+  "tipo": "evento",
+  "inicio": "2027-10-08",
+  "fim": "2027-10-11",
+  "local": "Rabat (Marrocos)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ },
+ {
+  "competicao": "karate",
+  "etapa": 7,
+  "evento": "Mundial de Karatê · fase final",
+  "sessao": "Mundial",
+  "tipo": "playoff",
+  "inicio": "2027-11-11",
+  "fim": "2027-11-15",
+  "local": "Milão/Bérgamo (Itália)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ }
+]

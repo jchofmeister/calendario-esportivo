@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UFC 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ufc-2027-01-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Dallas · Yair Rodriguez x S
+ teve Garcia
+LOCATION:American Airlines Center\, Dallas (EUA)
+DESCRIPTION:UFC Fight Night Dallas · Yair Rodriguez x Steve Garcia – UFC
+ .\nHorário oficial.\nOnde assistir: Paramount+ (exclusivo no Brasil)\; Ca
+ nal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-02-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Las Vegas · Gabriel Bonfim 
+ x Sean Brady
+LOCATION:Meta Apex\, Las Vegas (EUA)
+DESCRIPTION:UFC Fight Night Las Vegas · Gabriel Bonfim x Sean Brady – UF
+ C.\nHorário oficial.\nOnde assistir: Paramount+ (exclusivo no Brasil)\; C
+ anal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-03-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:UFC Card principal – UFC 336 · Joshua Van x Manel Kape (cinturã
+ o peso-mosca)
+LOCATION:Scotiabank Arena\, Toronto (Canadá)
+DESCRIPTION:UFC 336 · Joshua Van x Manel Kape (cinturão peso-mosca) – U
+ FC.\nHorário oficial.\nOnde assistir: Paramount+ (exclusivo no Brasil)\; 
+ Canal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-04-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Sydney · Quillan Salkilld x
+  Benoît Saint Denis
+LOCATION:Sydney (Austrália)
+DESCRIPTION:UFC Fight Night Sydney · Quillan Salkilld x Benoît Saint Deni
+ s – UFC.\nHorário oficial.\nOnde assistir: Paramount+ (exclusivo no Bra
+ sil)\; Canal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-05-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270214T010000Z
+DTEND:20270214T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Cleveland · Joe Pyfer x Bo 
+ Nickal
+LOCATION:Cleveland (EUA)
+DESCRIPTION:UFC Fight Night Cleveland · Joe Pyfer x Bo Nickal – UFC.\nHo
+ rário oficial.\nOnde assistir: Paramount+ (exclusivo no Brasil)\; Canal U
+ FC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-06-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:UFC Card principal – UFC 337 · Sean Strickland x Nassourdine Ima
+ vov 2 (cinturão peso-médio)
+LOCATION:Kia Center\, Orlando (EUA)
+DESCRIPTION:UFC 337 · Sean Strickland x Nassourdine Imavov 2 (cinturão pe
+ so-médio) – UFC.\nHorário oficial.\nOnde assistir: Paramount+ (exclusi
+ vo no Brasil)\; Canal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-07-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270228T010000Z
+DTEND:20270228T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Las Vegas · luta principal 
+ a anunciar
+LOCATION:Meta Apex\, Las Vegas (EUA)
+DESCRIPTION:UFC Fight Night Las Vegas · luta principal a anunciar – UFC.
+ \nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde ass
+ istir: Paramount+ (exclusivo no Brasil)\; Canal UFC na Pluto TV (grátis\,
+  parte dos eventos).
+CATEGORIES:UFC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-08-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270307T010000Z
+DTEND:20270307T040000Z
+SUMMARY:UFC Card principal – UFC Fight Night Las Vegas · luta principal 
+ a anunciar
+LOCATION:Meta Apex\, Las Vegas (EUA)
+DESCRIPTION:UFC Fight Night Las Vegas · luta principal a anunciar – UFC.
+ \nHorário ESTIMADO: confirme na programação oficial da etapa.\nOnde ass
+ istir: Paramount+ (exclusivo no Brasil)\; Canal UFC na Pluto TV (grátis\,
+  parte dos eventos).
+CATEGORIES:UFC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-09-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270320T200000Z
+DTEND:20270320T230000Z
+SUMMARY:UFC Card principal – UFC Fight Night Londres · luta principal a 
+ anunciar
+LOCATION:The O2\, Londres (Reino Unido)
+DESCRIPTION:UFC Fight Night Londres · luta principal a anunciar – UFC.\n
+ Horário ESTIMADO: confirme na programação oficial da etapa.\nOnde assis
+ tir: Paramount+ (exclusivo no Brasil)\; Canal UFC na Pluto TV (grátis\, p
+ arte dos eventos).
+CATEGORIES:UFC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-10-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270328T020000Z
+DTEND:20270328T050000Z
+SUMMARY:UFC Card principal – UFC Fight Night Japão · luta principal a a
+ nunciar
+LOCATION:IG Arena\, Nagoya (Japão)
+DESCRIPTION:UFC Fight Night Japão · luta principal a anunciar – UFC.\nH
+ orário ESTIMADO: confirme na programação oficial da etapa.\nOnde assist
+ ir: Paramount+ (exclusivo no Brasil)\; Canal UFC na Pluto TV (grátis\, pa
+ rte dos eventos).
+CATEGORIES:UFC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

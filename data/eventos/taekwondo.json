@@ -1,0 +1,14 @@
+[
+ {
+  "competicao": "taekwondo",
+  "etapa": 1,
+  "evento": "Campeonato Mundial de Taekwondo",
+  "sessao": "Mundial",
+  "tipo": "playoff",
+  "inicio": "2027-07-07",
+  "fim": "2027-07-14",
+  "local": "Astana (Cazaquistão)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ }
+]

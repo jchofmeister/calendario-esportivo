@@ -183,5 +183,20 @@
   "competicao": "fia-karting",
   "busca": "Mundial de Kart OK",
   "titulo": "Mundial de Kart (OK e Júnior)"
+ },
+ {
+  "competicao": "ibjjf",
+  "busca": "Mundial IBJJF",
+  "titulo": "Mundial de Jiu-Jitsu"
+ },
+ {
+  "competicao": "judo",
+  "busca": "Mundial de Judô",
+  "titulo": "Mundial de Judô"
+ },
+ {
+  "competicao": "ufc",
+  "busca": "UFC 337",
+  "titulo": "UFC 337 – Strickland x Imavov 2"
  }
 ]

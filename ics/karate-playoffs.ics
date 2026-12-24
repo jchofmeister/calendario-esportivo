@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WKF 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:karate-2027-07-mundial@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:WKF Mundial – Mundial de Karatê · fase final
+LOCATION:Milão/Bérgamo (Itália)
+DESCRIPTION:Mundial de Karatê · fase final – Karatê WKF – Premier Le
+ ague e Mundial.\nHorário ainda não divulgado: o evento marca o dia.\nOnd
+ e assistir: WKF (YouTube oficial).
+CATEGORIES:Karatê WKF – Premier League e Mundial
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

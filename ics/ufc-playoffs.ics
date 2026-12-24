@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UFC 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ufc-2027-03-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:UFC Card principal – UFC 336 · Joshua Van x Manel Kape (cinturã
+ o peso-mosca)
+LOCATION:Scotiabank Arena\, Toronto (Canadá)
+DESCRIPTION:UFC 336 · Joshua Van x Manel Kape (cinturão peso-mosca) – U
+ FC.\nHorário oficial.\nOnde assistir: Paramount+ (exclusivo no Brasil)\; 
+ Canal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-06-card-principal@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:UFC Card principal – UFC 337 · Sean Strickland x Nassourdine Ima
+ vov 2 (cinturão peso-médio)
+LOCATION:Kia Center\, Orlando (EUA)
+DESCRIPTION:UFC 337 · Sean Strickland x Nassourdine Imavov 2 (cinturão pe
+ so-médio) – UFC.\nHorário oficial.\nOnde assistir: Paramount+ (exclusi
+ vo no Brasil)\; Canal UFC na Pluto TV (grátis\, parte dos eventos).
+CATEGORIES:UFC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Judô 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:judo-2027-01-mundial@calendario-esportivo
+DTSTAMP:20261224T162856Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270615
+SUMMARY:Judô Mundial – Campeonato Mundial de Judô
+LOCATION:Astana (Cazaquistão)
+DESCRIPTION:Campeonato Mundial de Judô – Mundial de Judô.\nHorário ain
+ da não divulgado: o evento marca o dia.\nOnde assistir: JudoTV\; SporTV (
+ a confirmar).
+CATEGORIES:Mundial de Judô
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

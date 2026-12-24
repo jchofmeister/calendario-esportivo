@@ -1,0 +1,14 @@
+[
+ {
+  "competicao": "judo",
+  "etapa": 1,
+  "evento": "Campeonato Mundial de Judô",
+  "sessao": "Mundial",
+  "tipo": "playoff",
+  "inicio": "2027-06-07",
+  "fim": "2027-06-15",
+  "local": "Astana (Cazaquistão)",
+  "horario_estimado": false,
+  "dia_inteiro": true
+ }
+]

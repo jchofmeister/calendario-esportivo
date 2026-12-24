@@ -730,7 +730,7 @@ a.nesp{text-decoration:none}
 <script>
 const D = JSON.parse(document.getElementById('dados').textContent);
 const TZ = 'America/Sao_Paulo';
-const TIPOS = {motor:'A motor', bola:'Com bola', raquete:'Raquete', radicais:'Radicais', resistencia:'Ciclismo / resistência', precisao:'Golfe', eletronicos:'eSports / sim', multi:'Multiesportivos'};
+const TIPOS = {motor:'A motor', bola:'Com bola', raquete:'Raquete', radicais:'Radicais', resistencia:'Ciclismo / resistência', precisao:'Golfe', eletronicos:'eSports / sim', luta:'Lutas', multi:'Multiesportivos'};
 const PAISES_BAND = [['Arábia Saudita','🇸🇦'],['Reino Unido','🇬🇧'],['Ilha de Man','🇮🇲'],['Inglaterra','🏴󠁧󠁢󠁥󠁮󠁧󠁿'],['Escócia','🏴󠁧󠁢󠁳󠁣󠁴󠁿'],['Brasil','🇧🇷'],['Itália','🇮🇹'],['Espanha','🇪🇸'],['Alemanha','🇩🇪'],['França','🇫🇷'],['EUA','🇺🇸'],['Bolívia','🇧🇴'],['Peru','🇵🇪'],['Áustria','🇦🇹'],['Holanda','🇳🇱'],['Austrália','🇦🇺'],['Canadá','🇨🇦'],['Bélgica','🇧🇪'],['Hungria','🇭🇺'],['Mônaco','🇲🇨'],['Suécia','🇸🇪'],['Quênia','🇰🇪'],['Croácia','🇭🇷'],['Japão','🇯🇵'],['Grécia','🇬🇷'],['Estônia','🇪🇪'],['Finlândia','🇫🇮'],['Paraguai','🇵🇾'],['Chile','🇨🇱'],['Catar','🇶🇦'],['Bahrein','🇧🇭'],['Portugal','🇵🇹'],['Marrocos','🇲🇦'],['México','🇲🇽'],['Argentina','🇦🇷']];
 const CIDADES_BAND = [[/toronto/i,'🇨🇦'],[/sakhir/i,'🇧🇭'],[/jeddah/i,'🇸🇦'],[/melbourne|adelaide/i,'🇦🇺'],[/suzuka|motegi|fuji/i,'🇯🇵'],[/xangai/i,'🇨🇳'],[/miami|austin|las vegas|daytona|\(casa\)|melhor campanha/i,'🇺🇸'],[/montreal|calgary|markham|bowmanville/i,'🇨🇦'],[/monte carlo/i,'🇲🇨'],[/portimão/i,'🇵🇹'],[/silverstone|brands hatch/i,'🇬🇧'],[/spielberg/i,'🇦🇹'],[/\bspa\b|spa-franco/i,'🇧🇪'],[/hungaroring/i,'🇭🇺'],[/monza|mugello|misano|ímola/i,'🇮🇹'],[/madri|barcelona|jerez|valência|aragón/i,'🇪🇸'],[/baku/i,'🇦🇿'],[/istambul/i,'🇹🇷'],[/marina bay/i,'🇸🇬'],[/hermanos rodríguez|cidade do méxico/i,'🇲🇽'],[/lusail/i,'🇶🇦'],[/yas marina/i,'🇦🇪'],[/buriram/i,'🇹🇭'],[/buenos aires/i,'🇦🇷'],[/le mans|paris/i,'🇫🇷'],[/assen|zandvoort/i,'🇳🇱'],[/sachsenring|nürburg/i,'🇩🇪'],[/brno/i,'🇨🇿'],[/sepang/i,'🇲🇾'],[/mandalika/i,'🇮🇩'],[/interlagos|goiânia|maracanã|rio de janeiro|são paulo|autódromo|velopark|cristais|-[A-Z]{2}\b|\((?:SP|RS|PR|SC|MT|MG|GO|RJ|BA|CE|PE|DF|ES|AL|RO|TO|PA|MS|AP|AC|RN)\)/,'🇧🇷']];
 function bandeiras(txt){ const t = String(txt||''); if (!t || /a definir/i.test(t)) return ''; const fs = [];
@@ -817,7 +817,7 @@ const norm = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').
 const _txt = new Map();
 function textoEv(e){ let t = _txt.get(e); if (t===undefined){ const c = comps[e.competicao]; t = norm([e.evento,e.sessao,e.local,e.obs,c.nome,c.sigla,TIPOS[c.tipo],(ESPS[c.esporte]||{}).nome,...(e.times||[]).map(x=>x+' '+nomeTime(e.competicao,x))].join(' ')); _txt.set(e,t); } return t; }
 function casaBusca(e){ const q = norm(st.busca).trim(); if (!q) return true; const t = textoEv(e); return q.split(/\s+/).every(p => t.includes(p)); }
-const URL_SERV = {"xsports": "https://xsports.com.br/", "globo": "https://globoplay.globo.com/", "sbt": "https://www.sbt.com.br/", "band": "https://www.band.com.br/", "record": "https://recordtv.r7.com/", "redetv": "https://www.redetv.uol.com.br/", "cultura": "https://cultura.uol.com.br/", "caze": "https://www.youtube.com/@CazeTV", "getv": "https://www.youtube.com/@getv", "goat": "https://www.youtube.com/@canalgoatbr", "cbftv": "https://www.youtube.com/@CBFTV", "nbayt": "https://www.youtube.com/@NBABrasil", "sportv": "https://ge.globo.com/sportv/", "espn": "https://www.espn.com.br/", "bandsports": "https://www.band.com.br/bandsports", "tnt": "https://www.tntsports.com.br/", "premiere": "https://premiere.globo.com/", "combate": "https://combate.globo/", "nsports": "https://www.youtube.com/results?search_query=N+Sports+ao+vivo", "prime": "https://www.primevideo.com/", "disney": "https://www.disneyplus.com/pt-br", "max": "https://www.max.com/br/pt", "paramount": "https://www.paramountplus.com/br/", "dazn": "https://www.dazn.com/pt-BR/", "netflix": "https://www.netflix.com/br/", "onefootball": "https://onefootball.com/pt-br/", "f1tv": "https://f1tv.formula1.com/", "nbalp": "https://www.nba.com/watch/league-pass-stream", "nflgp": "https://www.dazn.com/pt-BR/", "motogp": "https://www.motogp.com/en/videopass", "rallytv": "https://rally.tv/", "ttplus": "https://www.iomttraces.com/"};
+const URL_SERV = {"flog": "https://www.flograppling.com/", "judotv": "https://www.judotv.com/", "xsports": "https://xsports.com.br/", "globo": "https://globoplay.globo.com/", "sbt": "https://www.sbt.com.br/", "band": "https://www.band.com.br/", "record": "https://recordtv.r7.com/", "redetv": "https://www.redetv.uol.com.br/", "cultura": "https://cultura.uol.com.br/", "caze": "https://www.youtube.com/@CazeTV", "getv": "https://www.youtube.com/@getv", "goat": "https://www.youtube.com/@canalgoatbr", "cbftv": "https://www.youtube.com/@CBFTV", "nbayt": "https://www.youtube.com/@NBABrasil", "sportv": "https://ge.globo.com/sportv/", "espn": "https://www.espn.com.br/", "bandsports": "https://www.band.com.br/bandsports", "tnt": "https://www.tntsports.com.br/", "premiere": "https://premiere.globo.com/", "combate": "https://combate.globo/", "nsports": "https://www.youtube.com/results?search_query=N+Sports+ao+vivo", "prime": "https://www.primevideo.com/", "disney": "https://www.disneyplus.com/pt-br", "max": "https://www.max.com/br/pt", "paramount": "https://www.paramountplus.com/br/", "dazn": "https://www.dazn.com/pt-BR/", "netflix": "https://www.netflix.com/br/", "onefootball": "https://onefootball.com/pt-br/", "f1tv": "https://f1tv.formula1.com/", "nbalp": "https://www.nba.com/watch/league-pass-stream", "nflgp": "https://www.dazn.com/pt-BR/", "motogp": "https://www.motogp.com/en/videopass", "rallytv": "https://rally.tv/", "ttplus": "https://www.iomttraces.com/"};
 const NOTA_SERV = {globo:'grátis · também ao vivo no app Globoplay',sportv:'também no Globoplay com canais ao vivo',premiere:'também no Globoplay com Premiere',caze:'grátis',getv:'grátis',goat:'grátis',nsports:'Claro, Vivo, Sky+ · parte grátis no YouTube, Samsung TV Plus e RecordPlus',band:'grátis · também ao vivo no app Bandplay',cbftv:'grátis',nbayt:'grátis, jogos às segundas',pictv:'app do PicPay · grátis',ytof:'grátis'};
 const GRUPOS_TV = [['aberta','TV aberta','grátis'],['online','YouTube','grátis'],['fechada','TV por assinatura',''],['streaming','Streaming',''],['passes','Outras plataformas','']];
 const SERV = [
@@ -825,7 +825,7 @@ const SERV = [
   ['caze','CazéTV','online',/caz[eé]/i],['getv','ge tv','online',/getv|ge tv/i],['goat','Canal GOAT','online',/goat/i],['cbftv','CBF TV','online',/cbf ?tv/i],['nbayt','NBA Brasil','online',/youtube nba/i],['ytof','Canais oficiais dos clubes e ligas','online',null],
   ['sportv','SporTV','fechada',/sportv/i],['espn','ESPN','fechada',/espn/i],['bandsports','BandSports','fechada',/bandsports/i],['tnt','TNT Sports','fechada',/tnt/i],['premiere','Premiere','fechada',/premiere/i],['combate','Combate','fechada',/combate/i],['nsports','N Sports','fechada',/n sports/i],
   ['prime','Prime Video','streaming',/prime video|amazon/i],['disney','Disney+','streaming',/disney/i],['max','HBO Max','streaming',/hbo|\bmax\b/i],['paramount','Paramount+','streaming',/paramount/i],['dazn','DAZN','streaming',/dazn/i],['netflix','Netflix','streaming',/netflix/i],['onefootball','OneFootball','streaming',/onefootball/i],
-  ['f1tv','F1 TV Pro','passes',/f1 tv/i],['nbalp','NBA League Pass','passes',/league pass/i],['nflgp','NFL Game Pass','passes',/game pass/i],['motogp','MotoGP VideoPass','passes',/videopass/i],['rallytv','Rally.TV (WRC)','passes',/rally\.tv/i],['ttplus','TT+ (Isle of Man)','passes',/tt\+/i]];
+  ['f1tv','F1 TV Pro','passes',/f1 tv/i],['nbalp','NBA League Pass','passes',/league pass/i],['nflgp','NFL Game Pass','passes',/game pass/i],['motogp','MotoGP VideoPass','passes',/videopass/i],['rallytv','Rally.TV (WRC)','passes',/rally\.tv/i],['ttplus','TT+ (Isle of Man)','passes',/tt\+/i],['flog','FloGrappling','passes',/flograppling/i],['judotv','JudoTV','passes',/judo ?tv/i]];
 const NOME_SERV = Object.fromEntries(SERV.map(s => [s[0], s[1]]));
 const GRUPO_SERV = Object.fromEntries(SERV.map(s => [s[0], s[2]]));
 const GRATIS = new Set(SERV.filter(s => s[2]==='aberta' || s[2]==='online').map(s => s[0]));
@@ -1148,7 +1148,7 @@ function chips(grupo, mapa, presentes){
   }).join('');
 }
 const ESPS = {}; (D.esportes||[]).forEach(s => ESPS[s.id] = s);
-const ICONE_CAT = {motor:'🏁', bola:'⚽', raquete:'🎾', radicais:'🪂', resistencia:'🚴', precisao:'⛳', eletronicos:'🎮', multi:'🏅'};
+const ICONE_CAT = {motor:'🏁', bola:'⚽', raquete:'🎾', radicais:'🪂', resistencia:'🚴', precisao:'⛳', eletronicos:'🎮', luta:'🥋', multi:'🏅'};
 const ORDEM_CAT = Object.keys(TIPOS);
 const espsOrdem = () => (D.esportes||[]).filter(s => D.competicoes.some(c=>c.esporte===s.id)).sort((a,b) => ORDEM_CAT.indexOf(a.categoria) - ORDEM_CAT.indexOf(b.categoria));
 function trilha(itens){
@@ -1184,7 +1184,7 @@ function assinHTML(){
 }
 let assinAberto = false;
 function contaTV(k){ const agora = Date.now(); return D.eventos.filter(e => new Date(e.fim).getTime() >= agora && compVisivel(comps[e.competicao]) && (!st.dest || e.destaque || ehMeu(e)) && canaisEv(e).has(k)).length; }
-const CAT_CURTO = {motor:'Motor', bola:'Bola', raquete:'Tênis', radicais:'Radicais', resistencia:'Ciclismo', precisao:'Golfe', eletronicos:'eSports', multi:'Multi'};
+const CAT_CURTO = {motor:'Motor', bola:'Bola', raquete:'Tênis', radicais:'Radicais', resistencia:'Ciclismo', precisao:'Golfe', eletronicos:'eSports', luta:'Lutas', multi:'Multi'};
 function filtrosHTML(){
   const cats = Object.keys(TIPOS).filter(k => D.competicoes.some(c=>c.tipo===k));
   const cat = [...st.tipo][0] || '';
@@ -1231,7 +1231,7 @@ function paginaEsporte(id){
   const prox = proximos(id, 8);
   const tabs = cs.filter(c=>c.tabelas && c.tabelas.length);
   const feed = 'esporte-'+id;
-  return `${trilha([['Agenda','#agenda'], crumbCat(s.categoria), [`${s.icone} ${esc(s.nome)}`]])}
+  return `${trilha([['Agenda','#agenda'], ...(TIPOS[s.categoria]===s.nome ? [] : [crumbCat(s.categoria)]), [`${s.icone} ${esc(s.nome)}`]])}
   <header class="top"><div class="logo cor s-${esc(s.id)}" aria-hidden="true" style="font-size:26px">${s.icone}</div><div><h1>${esc(s.nome)}</h1><p class="sub">${esc(TIPOS[s.categoria])} · ${cs.length} competiç${cs.length>1?'ões':'ão'} · ${contaEv(c=>c.esporte===id)} eventos a partir de hoje</p></div></header>
   <div class="card">${esc(s.descricao)}</div>
   ${s.contagem ? (()=>{const d=Math.ceil((new Date(s.contagem.data+'T12:00:00-03:00')-Date.now())/864e5);return `<div class="card contagem"><b>${esc(s.contagem.titulo)}</b><span class="num">${d>0?d:0}</span><span>dias · ${esc(s.contagem.texto)}</span></div>`})() : ''}
@@ -1471,7 +1471,7 @@ const NAV_ICO = {agenda:'🏠','ao-vivo':'🔴',grandes:'🏆',esportes:'🏟️
 const NAV = [['agenda','Início'],['ao-vivo','Ao vivo'],['grandes','Grandes eventos'],['esportes','Esportes'],['meus-times','Meus times'],['assinar','Minha agenda']];
 const GRUPOS = [['futebol','Futebol'],['nfl','NFL'],['nba','NBA'],['tenis','Tênis'],['f1','F1']];
 function rotaAtual(){ const id = location.hash.slice(1) || 'agenda'; return id === 'inicio' ? 'agenda' : (typeof ESP_UNICA!=='undefined' && ESP_UNICA[id]) || id; }
-const CURTO_ESP = {automobilismo:'Automobilismo',motociclismo:'Motos','corrida-aerea':'Aéreo',basquete:'Basquete','futebol-americano':'Fut. Americano',futebol:'Futebol',tenis:'Tênis',radicais:'Radicais',ciclismo:'Ciclismo',golfe:'Golfe',esports:'eSports',multiesportivos:'Multi'};
+const CURTO_ESP = {automobilismo:'Automobilismo',motociclismo:'Motos','corrida-aerea':'Aéreo',basquete:'Basquete','futebol-americano':'Fut. Americano',futebol:'Futebol',tenis:'Tênis',radicais:'Radicais',ciclismo:'Ciclismo',golfe:'Golfe',esports:'eSports',lutas:'Lutas',multiesportivos:'Multi'};
 const ESP_UNICA = {basquete:'nba','futebol-americano':'nfl'};
 function topnavHTML(){
   const r = rotaAtual(); const vivos = D.eventos.some(agoraEv);
@@ -1548,7 +1548,7 @@ function pagina(id){
   const temEst = evs.some(e=>e.horario_estimado);
   const BR = /Bortoleto|Câmara|Camara/;
   const sp = ESPS[c.esporte] || {icone:'', nome:'', id:c.esporte, categoria:c.tipo};
-  return `${trilha([['Agenda','#agenda'], crumbCat(c.tipo), ...(ESP_UNICA[c.esporte] ? [] : [crumbEsp(sp)]), [esc(c.sigla)]])}
+  return `${trilha([['Agenda','#agenda'], ...(TIPOS[c.tipo]===sp.nome ? [] : [crumbCat(c.tipo)]), ...(ESP_UNICA[c.esporte] ? [] : [crumbEsp(sp)]), [esc(c.sigla)]])}
   <header class="top"><div class="logo cor b-${esc(id)}" aria-hidden="true" style="font-size:12px;position:relative">${esc(c.sigla.slice(0,4))}${(LG.competicoes||{})[id] ? `<img src="${esc(logoSrc(LG.competicoes[id]))}" alt="" onload="this.parentNode.classList.add('lg')" onerror="this.remove()">` : ''}</div><div><h1>${esc(c.nome)} 2027</h1><p class="sub">${esc(c.temporada)} · <span class="badge ${status[0]}">${esc(status[1])}</span></p></div></header>
   <div class="card"><div style="font-size:15px">${esc(c.descricao)}</div>
   ${evs.length ? `<div class="acoes">${verAgenda(`data-va-comp="${esc(id)}"`)}</div>` : ''}
