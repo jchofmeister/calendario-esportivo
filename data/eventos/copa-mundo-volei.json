@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "copa-mundo-volei",
+  "etapa": 1,
+  "evento": "Copa do Mundo de Vôlei feminina",
+  "sessao": "Feminino",
+  "tipo": "playoff",
+  "inicio": "2027-08-20",
+  "fim": "2027-09-06",
+  "local": "EUA e Canadá (final em Anaheim)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "copa-mundo-volei",
+  "etapa": 2,
+  "evento": "Copa do Mundo de Vôlei masculina",
+  "sessao": "Masculino",
+  "tipo": "playoff",
+  "inicio": "2027-09-09",
+  "fim": "2027-09-27",
+  "local": "Polônia",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ }
+]

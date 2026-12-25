@@ -1,0 +1,26 @@
+[
+ {
+  "competicao": "mundial-handebol",
+  "etapa": 1,
+  "evento": "Mundial de Handebol masculino",
+  "sessao": "Masculino",
+  "tipo": "playoff",
+  "inicio": "2027-01-13",
+  "fim": "2027-02-01",
+  "local": "Alemanha (final em Colônia)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-handebol",
+  "etapa": 2,
+  "evento": "Mundial de Handebol feminino",
+  "sessao": "Feminino",
+  "tipo": "playoff",
+  "inicio": "2027-11-30",
+  "fim": "2027-12-20",
+  "local": "Hungria (fase final em Budapeste)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ }
+]

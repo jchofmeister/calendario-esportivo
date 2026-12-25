@@ -198,5 +198,40 @@
   "competicao": "ufc",
   "busca": "UFC 337",
   "titulo": "UFC 337 – Strickland x Imavov 2"
+ },
+ {
+  "competicao": "mundial-handebol",
+  "busca": "Handebol masculino",
+  "titulo": "Mundial de Handebol"
+ },
+ {
+  "competicao": "copa-mundo-volei",
+  "busca": "masculina",
+  "titulo": "Copa do Mundo de Vôlei masculina"
+ },
+ {
+  "competicao": "copa-mundo-volei",
+  "busca": "feminina",
+  "titulo": "Copa do Mundo de Vôlei feminina"
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "busca": "Mundial de Atletismo",
+  "titulo": "Mundial de Atletismo"
+ },
+ {
+  "competicao": "mundial-aquaticos",
+  "busca": "Natação",
+  "titulo": "Mundial de Natação"
+ },
+ {
+  "competicao": "wsl",
+  "busca": "Saquarema",
+  "titulo": "Surfe: etapa de Saquarema"
+ },
+ {
+  "competicao": "vnl",
+  "busca": "VNL masculina – finais",
+  "titulo": "Finais da Liga das Nações masculina"
  }
 ]

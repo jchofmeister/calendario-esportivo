@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aquáticos 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-01-polo-aquatico@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270710
+SUMMARY:Aquáticos Polo aquático – Mundial de Esportes Aquáticos – po
+ lo aquático
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – polo aquático – Mundial d
+ e Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca o di
+ a.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-02-maratona-aquatica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270709
+SUMMARY:Aquáticos Maratona aquática – Mundial de Esportes Aquáticos 
+ – maratona aquática
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – maratona aquática – Mundi
+ al de Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-03-nado-artistico@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270718
+SUMMARY:Aquáticos Nado artístico – Mundial de Esportes Aquáticos – n
+ ado artístico
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – nado artístico – Mundial 
+ de Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca o d
+ ia.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-04-natacao@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270719
+SUMMARY:Aquáticos Natação – Mundial de Natação (piscina)
+LOCATION:MVM Dome\, Budapeste (Hungria)
+DESCRIPTION:Mundial de Natação (piscina) – Mundial de Esportes Aquátic
+ os.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

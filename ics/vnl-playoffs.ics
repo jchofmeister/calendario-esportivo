@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VNL 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:vnl-2027-07-finais-femininas@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270726
+SUMMARY:VNL Finais femininas – VNL feminina – finais
+LOCATION:Sede a divulgar
+DESCRIPTION:VNL feminina – finais – Liga das Nações de Vôlei.\nHorá
+ rio ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e G
+ loboplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-08-finais-masculinas@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270802
+SUMMARY:VNL Finais masculinas – VNL masculina – finais
+LOCATION:Sede a divulgar
+DESCRIPTION:VNL masculina – finais – Liga das Nações de Vôlei.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

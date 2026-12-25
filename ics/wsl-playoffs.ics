@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WSL 2027 (só playoffs e finais)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wsl-2027-13-etapa-13@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271221
+SUMMARY:WSL Etapa 13 – Etapa 13 · Banzai Pipeline
+LOCATION:Banzai Pipeline\, Havaí (EUA)
+DESCRIPTION:Etapa 13 · Banzai Pipeline – Circuito Mundial de Surfe (WSL)
+ .\nJanela de competição\; as baterias rodam conforme as ondas.\nHorário
+  ainda não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube 
+ e app\, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

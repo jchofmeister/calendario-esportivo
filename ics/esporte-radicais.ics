@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:x-games-2027-01-x-games-aspen@calendario-esportivo
-DTSTAMP:20261225T145756Z
+DTSTAMP:20261225T150704Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:X Games X Games Aspen – Etapa 1
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:x-games-2027-02-x-games-calgary@calendario-esportivo
-DTSTAMP:20261225T145756Z
+DTSTAMP:20261225T150704Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:X Games X Games Calgary – Etapa 2
@@ -34,8 +34,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wsl-2027-01-etapa-1@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270405
+SUMMARY:WSL Etapa 1 – Etapa 1 · Bells Beach
+LOCATION:Bells Beach (Austrália)
+DESCRIPTION:Etapa 1 · Bells Beach – Circuito Mundial de Surfe (WSL).\nJa
+ nela de competição\; as baterias rodam conforme as ondas.\nHorário aind
+ a não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app
+ \, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:x-games-2027-03-x-games-ruka@calendario-esportivo
-DTSTAMP:20261225T145756Z
+DTSTAMP:20261225T150704Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:X Games X Games Ruka – Final da temporada
@@ -45,6 +60,186 @@ DESCRIPTION:Final da temporada – X Games (XGL Winter).\nHorário ainda n
  .
 CATEGORIES:X Games (XGL Winter)
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-02-etapa-2@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270420
+SUMMARY:WSL Etapa 2 – Etapa 2 · Margaret River
+LOCATION:Margaret River (Austrália)
+DESCRIPTION:Etapa 2 · Margaret River – Circuito Mundial de Surfe (WSL).\
+ nJanela de competição\; as baterias rodam conforme as ondas.\nHorário a
+ inda não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e 
+ app\, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-03-etapa-3@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270505
+SUMMARY:WSL Etapa 3 – Etapa 3 · Snapper Rocks
+LOCATION:Snapper Rocks\, Gold Coast (Austrália)
+DESCRIPTION:Etapa 3 · Snapper Rocks – Circuito Mundial de Surfe (WSL).\n
+ Janela de competição\; as baterias rodam conforme as ondas.\nHorário ai
+ nda não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e a
+ pp\, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-04-etapa-4@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270519
+SUMMARY:WSL Etapa 4 – Etapa 4 · Raglan
+LOCATION:Raglan (Nova Zelândia)
+DESCRIPTION:Etapa 4 · Raglan – Circuito Mundial de Surfe (WSL).\nJanela 
+ de competição\; as baterias rodam conforme as ondas.\nHorário ainda nã
+ o divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\, gr
+ átis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-05-etapa-5@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270614
+SUMMARY:WSL Etapa 5 – Etapa 5 · Punta Roca
+LOCATION:Punta Roca (El Salvador)
+DESCRIPTION:Etapa 5 · Punta Roca – Circuito Mundial de Surfe (WSL).\nJan
+ ela de competição\; as baterias rodam conforme as ondas.\nHorário ainda
+  não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\
+ , grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-06-etapa-6@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270627
+SUMMARY:WSL Etapa 6 – Etapa 6 · Saquarema
+LOCATION:Saquarema (RJ)
+DESCRIPTION:Etapa 6 · Saquarema – Circuito Mundial de Surfe (WSL).\nJane
+ la de competição\; as baterias rodam conforme as ondas.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\,
+  grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-07-etapa-7@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270821
+SUMMARY:WSL Etapa 7 – Etapa 7 · Cloudbreak
+LOCATION:Cloudbreak (Fiji)
+DESCRIPTION:Etapa 7 · Cloudbreak – Circuito Mundial de Surfe (WSL).\nJan
+ ela de competição\; as baterias rodam conforme as ondas.\nHorário ainda
+  não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\
+ , grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-08-etapa-8@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270906
+SUMMARY:WSL Etapa 8 – Etapa 8 · Teahupo'o
+LOCATION:Teahupo'o (Taiti)
+DESCRIPTION:Etapa 8 · Teahupo'o – Circuito Mundial de Surfe (WSL).\nJane
+ la de competição\; as baterias rodam conforme as ondas.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\,
+  grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-09-etapa-9@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270919
+SUMMARY:WSL Etapa 9 – Etapa 9 · Maresias
+LOCATION:Maresias\, São Sebastião (SP)
+DESCRIPTION:Etapa 9 · Maresias – Circuito Mundial de Surfe (WSL).\nJanel
+ a de competição\; as baterias rodam conforme as ondas.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\, 
+ grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-10-etapa-10@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271011
+SUMMARY:WSL Etapa 10 – Etapa 10 · Cloud 9
+LOCATION:Cloud 9\, Siargao (Filipinas)
+DESCRIPTION:Etapa 10 · Cloud 9 – Circuito Mundial de Surfe (WSL).\nJanel
+ a de competição\; as baterias rodam conforme as ondas.\nHorário ainda n
+ ão divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app\, 
+ grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-11-etapa-11@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271101
+SUMMARY:WSL Etapa 11 – Etapa 11 · Supertubos
+LOCATION:Supertubos\, Peniche (Portugal)
+DESCRIPTION:Etapa 11 · Supertubos – Circuito Mundial de Surfe (WSL).\nJa
+ nela de competição\; as baterias rodam conforme as ondas.\nHorário aind
+ a não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e app
+ \, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-12-etapa-12@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:WSL Etapa 12 – Etapa 12 · Surf Abu Dhabi
+LOCATION:Surf Abu Dhabi (Emirados Árabes)
+DESCRIPTION:Etapa 12 · Surf Abu Dhabi – Circuito Mundial de Surfe (WSL).
+ \nJanela de competição\; as baterias rodam conforme as ondas.\nHorário 
+ ainda não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube e
+  app\, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-13-etapa-13@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271221
+SUMMARY:WSL Etapa 13 – Etapa 13 · Banzai Pipeline
+LOCATION:Banzai Pipeline\, Havaí (EUA)
+DESCRIPTION:Etapa 13 · Banzai Pipeline – Circuito Mundial de Surfe (WSL)
+ .\nJanela de competição\; as baterias rodam conforme as ondas.\nHorário
+  ainda não divulgado: o evento marca o dia.\nOnde assistir: WSL (YouTube 
+ e app\, grátis)\; SporTV e Globoplay.
+CATEGORIES:Circuito Mundial de Surfe (WSL)
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,27 @@
+[
+ {
+  "competicao": "mundial-ginastica",
+  "etapa": 1,
+  "evento": "Mundial de Ginástica Rítmica",
+  "sessao": "Rítmica",
+  "tipo": "playoff",
+  "inicio": "2027-09-15",
+  "fim": "2027-09-20",
+  "local": "Baku (Azerbaijão)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-ginastica",
+  "etapa": 2,
+  "evento": "Mundial de Ginástica Artística (datas a confirmar)",
+  "sessao": "Artística",
+  "tipo": "playoff",
+  "inicio": "2027-09-29",
+  "fim": "2027-10-09",
+  "local": "Chengdu (China)",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "As datas divulgadas variam entre o fim de setembro e o começo de outubro."
+ }
+]

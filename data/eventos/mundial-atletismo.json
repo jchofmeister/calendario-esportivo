@@ -1,0 +1,86 @@
+[
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 1,
+  "evento": "Diamond League · Doha",
+  "sessao": "Diamond League",
+  "tipo": "evento",
+  "inicio": "2027-05-07",
+  "fim": "2027-05-08",
+  "local": "Doha (Catar)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 2,
+  "evento": "Diamond League · Xangai/Keqiao",
+  "sessao": "Diamond League",
+  "tipo": "evento",
+  "inicio": "2027-05-15",
+  "fim": "2027-05-16",
+  "local": "Xangai/Keqiao (China)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 3,
+  "evento": "Diamond League · Xiamen",
+  "sessao": "Diamond League",
+  "tipo": "evento",
+  "inicio": "2027-05-22",
+  "fim": "2027-05-23",
+  "local": "Xiamen (China)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 4,
+  "evento": "Diamond League · Roma",
+  "sessao": "Diamond League",
+  "tipo": "evento",
+  "inicio": "2027-05-27",
+  "fim": "2027-05-28",
+  "local": "Roma (Itália)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 5,
+  "evento": "Diamond League · Rabat",
+  "sessao": "Diamond League",
+  "tipo": "evento",
+  "inicio": "2027-05-30",
+  "fim": "2027-05-31",
+  "local": "Rabat (Marrocos)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 6,
+  "evento": "Diamond League – final em Zurique",
+  "sessao": "Final",
+  "tipo": "playoff",
+  "inicio": "2027-08-25",
+  "fim": "2027-08-27",
+  "local": "Zurique (Suíça)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-atletismo",
+  "etapa": 7,
+  "evento": "Mundial de Atletismo",
+  "sessao": "Mundial",
+  "tipo": "playoff",
+  "inicio": "2027-09-10",
+  "fim": "2027-09-20",
+  "local": "Estádio Nacional (Ninho de Pássaro), Pequim (China)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ }
+]

@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olímpicos – Calendário Esportivo
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mundial-handebol-2027-01-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270201
+SUMMARY:Handebol Masculino – Mundial de Handebol masculino
+LOCATION:Alemanha (final em Colônia)
+DESCRIPTION:Mundial de Handebol masculino – Mundial de Handebol.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: A confirmar 
+ no Brasil.
+CATEGORIES:Mundial de Handebol
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-01-diamond-league@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Atletismo Diamond League – Diamond League · Doha
+LOCATION:Doha (Catar)
+DESCRIPTION:Diamond League · Doha – Atletismo – Mundial e Diamond Leag
+ ue.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-02-diamond-league@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Atletismo Diamond League – Diamond League · Xangai/Keqiao
+LOCATION:Xangai/Keqiao (China)
+DESCRIPTION:Diamond League · Xangai/Keqiao – Atletismo – Mundial e Dia
+ mond League.\nHorário ainda não divulgado: o evento marca o dia.\nOnde a
+ ssistir: SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-03-diamond-league@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Atletismo Diamond League – Diamond League · Xiamen
+LOCATION:Xiamen (China)
+DESCRIPTION:Diamond League · Xiamen – Atletismo – Mundial e Diamond Le
+ ague.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir
+ : SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-04-diamond-league@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Atletismo Diamond League – Diamond League · Roma
+LOCATION:Roma (Itália)
+DESCRIPTION:Diamond League · Roma – Atletismo – Mundial e Diamond Leag
+ ue.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-05-diamond-league@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Atletismo Diamond League – Diamond League · Rabat
+LOCATION:Rabat (Marrocos)
+DESCRIPTION:Diamond League · Rabat – Atletismo – Mundial e Diamond Lea
+ gue.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir:
+  SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-01-polo-aquatico@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270710
+SUMMARY:Aquáticos Polo aquático – Mundial de Esportes Aquáticos – po
+ lo aquático
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – polo aquático – Mundial d
+ e Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca o di
+ a.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-02-maratona-aquatica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270709
+SUMMARY:Aquáticos Maratona aquática – Mundial de Esportes Aquáticos 
+ – maratona aquática
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – maratona aquática – Mundi
+ al de Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca 
+ o dia.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-03-nado-artistico@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270718
+SUMMARY:Aquáticos Nado artístico – Mundial de Esportes Aquáticos – n
+ ado artístico
+LOCATION:Budapeste (Hungria)
+DESCRIPTION:Mundial de Esportes Aquáticos – nado artístico – Mundial 
+ de Esportes Aquáticos.\nHorário ainda não divulgado: o evento marca o d
+ ia.\nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-aquaticos-2027-04-natacao@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270719
+SUMMARY:Aquáticos Natação – Mundial de Natação (piscina)
+LOCATION:MVM Dome\, Budapeste (Hungria)
+DESCRIPTION:Mundial de Natação (piscina) – Mundial de Esportes Aquátic
+ os.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay.
+CATEGORIES:Mundial de Esportes Aquáticos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-06-final@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Atletismo Final – Diamond League – final em Zurique
+LOCATION:Zurique (Suíça)
+DESCRIPTION:Diamond League – final em Zurique – Atletismo – Mundial e
+  Diamond League.\nHorário ainda não divulgado: o evento marca o dia.\nOn
+ de assistir: SporTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-atletismo-2027-07-mundial@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270920
+SUMMARY:Atletismo Mundial – Mundial de Atletismo
+LOCATION:Estádio Nacional (Ninho de Pássaro)\, Pequim (China)
+DESCRIPTION:Mundial de Atletismo – Atletismo – Mundial e Diamond League
+ .\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: Sp
+ orTV e Globoplay.
+CATEGORIES:Atletismo – Mundial e Diamond League
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-ginastica-2027-01-ritmica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270920
+SUMMARY:Ginástica Rítmica – Mundial de Ginástica Rítmica
+LOCATION:Baku (Azerbaijão)
+DESCRIPTION:Mundial de Ginástica Rítmica – Mundiais de Ginástica.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay.
+CATEGORIES:Mundiais de Ginástica
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-ginastica-2027-02-artistica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271009
+SUMMARY:Ginástica Artística – Mundial de Ginástica Artística (datas a
+  confirmar)
+LOCATION:Chengdu (China)
+DESCRIPTION:Mundial de Ginástica Artística (datas a confirmar) – Mundia
+ is de Ginástica.\nAs datas divulgadas variam entre o fim de setembro e o 
+ começo de outubro.\nHorário ainda não divulgado: o evento marca o dia.\
+ nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundiais de Ginástica
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-handebol-2027-02-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271220
+SUMMARY:Handebol Feminino – Mundial de Handebol feminino
+LOCATION:Hungria (fase final em Budapeste)
+DESCRIPTION:Mundial de Handebol feminino – Mundial de Handebol.\nHorário
+  ainda não divulgado: o evento marca o dia.\nOnde assistir: A confirmar n
+ o Brasil.
+CATEGORIES:Mundial de Handebol
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vôlei – Calendário Esportivo
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:superliga-2027-01-final-feminina@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Superliga Final feminina – Superliga feminina – final (data est
+ imada)
+LOCATION:Brasil (sede a definir)
+DESCRIPTION:Superliga feminina – final (data estimada) – Superliga de V
+ ôlei.\nA CBV ainda não divulgou a data\; estimada pelo calendário de 20
+ 26.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay\; GeTV (YouTube\, grátis – jogos selecionados)\; VBT
+ V (Volleyball World).
+CATEGORIES:Superliga de Vôlei
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superliga-2027-02-final-masculina@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Superliga Final masculina – Superliga masculina – final (data e
+ stimada)
+LOCATION:Brasil (sede a definir)
+DESCRIPTION:Superliga masculina – final (data estimada) – Superliga de 
+ Vôlei.\nEm 2026 a final masculina foi em 10/05\, em jogo único.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e Glo
+ boplay\; GeTV (YouTube\, grátis – jogos selecionados)\; VBTV (Volleybal
+ l World).
+CATEGORIES:Superliga de Vôlei
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-01-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270607
+SUMMARY:VNL Feminino – VNL feminina – semana 1
+LOCATION:Brasil\, Canadá e China
+DESCRIPTION:VNL feminina – semana 1 – Liga das Nações de Vôlei.\nEst
+ reia: Brasil x Itália\, no Brasil.\nHorário ainda não divulgado: o even
+ to marca o dia.\nOnde assistir: SporTV e Globoplay\; VBTV (Volleyball Worl
+ d).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-02-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270614
+SUMMARY:VNL Masculino – VNL masculina – semana 1
+LOCATION:Brasil\, Eslovênia e China
+DESCRIPTION:VNL masculina – semana 1 – Liga das Nações de Vôlei.\nHo
+ rário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV 
+ e Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-03-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+SUMMARY:VNL Feminino – VNL feminina – semana 2
+LOCATION:China\, EUA e Holanda
+DESCRIPTION:VNL feminina – semana 2 – Liga das Nações de Vôlei.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-04-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270628
+SUMMARY:VNL Masculino – VNL masculina – semana 2
+LOCATION:França\, Filipinas e Bulgária
+DESCRIPTION:VNL masculina – semana 2 – Liga das Nações de Vôlei.\nHo
+ rário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV 
+ e Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-05-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270712
+SUMMARY:VNL Feminino – VNL feminina – semana 3
+LOCATION:Brasil\, Turquia e Japão
+DESCRIPTION:VNL feminina – semana 3 – Liga das Nações de Vôlei.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-06-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270719
+SUMMARY:VNL Masculino – VNL masculina – semana 3
+LOCATION:Brasil\, EUA e Japão
+DESCRIPTION:VNL masculina – semana 3 – Liga das Nações de Vôlei.\nHo
+ rário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV 
+ e Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-07-finais-femininas@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270726
+SUMMARY:VNL Finais femininas – VNL feminina – finais
+LOCATION:Sede a divulgar
+DESCRIPTION:VNL feminina – finais – Liga das Nações de Vôlei.\nHorá
+ rio ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e G
+ loboplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnl-2027-08-finais-masculinas@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270802
+SUMMARY:VNL Finais masculinas – VNL masculina – finais
+LOCATION:Sede a divulgar
+DESCRIPTION:VNL masculina – finais – Liga das Nações de Vôlei.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay\; VBTV (Volleyball World).
+CATEGORIES:Liga das Nações de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-mundo-volei-2027-01-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270906
+SUMMARY:Copa Vôlei Feminino – Copa do Mundo de Vôlei feminina
+LOCATION:EUA e Canadá (final em Anaheim)
+DESCRIPTION:Copa do Mundo de Vôlei feminina – Copa do Mundo de Vôlei.\n
+ Horário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporT
+ V e Globoplay (a confirmar)\; VBTV (Volleyball World).
+CATEGORIES:Copa do Mundo de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-mundo-volei-2027-02-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270927
+SUMMARY:Copa Vôlei Masculino – Copa do Mundo de Vôlei masculina
+LOCATION:Polônia
+DESCRIPTION:Copa do Mundo de Vôlei masculina – Copa do Mundo de Vôlei.\
+ nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: Spor
+ TV e Globoplay (a confirmar)\; VBTV (Volleyball World).
+CATEGORIES:Copa do Mundo de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

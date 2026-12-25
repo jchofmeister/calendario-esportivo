@@ -1,0 +1,28 @@
+[
+ {
+  "competicao": "superliga",
+  "etapa": 1,
+  "evento": "Superliga feminina – final (data estimada)",
+  "sessao": "Final feminina",
+  "tipo": "playoff",
+  "inicio": "2027-05-02",
+  "fim": "2027-05-03",
+  "local": "Brasil (sede a definir)",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "A CBV ainda não divulgou a data; estimada pelo calendário de 2026."
+ },
+ {
+  "competicao": "superliga",
+  "etapa": 2,
+  "evento": "Superliga masculina – final (data estimada)",
+  "sessao": "Final masculina",
+  "tipo": "playoff",
+  "inicio": "2027-05-09",
+  "fim": "2027-05-10",
+  "local": "Brasil (sede a definir)",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Em 2026 a final masculina foi em 10/05, em jogo único."
+ }
+]

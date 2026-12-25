@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olympia 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mr-olympia-2027-01-olympia@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Olympia Olympia – Mr. Olympia – Olympia Weekend
+LOCATION:Orleans Arena\, Las Vegas (EUA)
+DESCRIPTION:Mr. Olympia – Olympia Weekend – Mr. Olympia.\nHorário aind
+ a não divulgado: o evento marca o dia.\nOnde assistir: Olympia (transmiss
+ ão online oficial).
+CATEGORIES:Mr. Olympia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

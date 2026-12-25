@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Superliga 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:superliga-2027-01-final-feminina@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Superliga Final feminina – Superliga feminina – final (data est
+ imada)
+LOCATION:Brasil (sede a definir)
+DESCRIPTION:Superliga feminina – final (data estimada) – Superliga de V
+ ôlei.\nA CBV ainda não divulgou a data\; estimada pelo calendário de 20
+ 26.\nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: 
+ SporTV e Globoplay\; GeTV (YouTube\, grátis – jogos selecionados)\; VBT
+ V (Volleyball World).
+CATEGORIES:Superliga de Vôlei
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superliga-2027-02-final-masculina@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Superliga Final masculina – Superliga masculina – final (data e
+ stimada)
+LOCATION:Brasil (sede a definir)
+DESCRIPTION:Superliga masculina – final (data estimada) – Superliga de 
+ Vôlei.\nEm 2026 a final masculina foi em 10/05\, em jogo único.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e Glo
+ boplay\; GeTV (YouTube\, grátis – jogos selecionados)\; VBTV (Volleybal
+ l World).
+CATEGORIES:Superliga de Vôlei
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

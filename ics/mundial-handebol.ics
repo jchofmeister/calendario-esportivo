@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Handebol 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mundial-handebol-2027-01-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270201
+SUMMARY:Handebol Masculino – Mundial de Handebol masculino
+LOCATION:Alemanha (final em Colônia)
+DESCRIPTION:Mundial de Handebol masculino – Mundial de Handebol.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: A confirmar 
+ no Brasil.
+CATEGORIES:Mundial de Handebol
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-handebol-2027-02-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271220
+SUMMARY:Handebol Feminino – Mundial de Handebol feminino
+LOCATION:Hungria (fase final em Budapeste)
+DESCRIPTION:Mundial de Handebol feminino – Mundial de Handebol.\nHorário
+  ainda não divulgado: o evento marca o dia.\nOnde assistir: A confirmar n
+ o Brasil.
+CATEGORIES:Mundial de Handebol
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

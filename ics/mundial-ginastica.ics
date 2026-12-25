@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ginástica 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mundial-ginastica-2027-01-ritmica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270920
+SUMMARY:Ginástica Rítmica – Mundial de Ginástica Rítmica
+LOCATION:Baku (Azerbaijão)
+DESCRIPTION:Mundial de Ginástica Rítmica – Mundiais de Ginástica.\nHor
+ ário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporTV e
+  Globoplay.
+CATEGORIES:Mundiais de Ginástica
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mundial-ginastica-2027-02-artistica@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271009
+SUMMARY:Ginástica Artística – Mundial de Ginástica Artística (datas a
+  confirmar)
+LOCATION:Chengdu (China)
+DESCRIPTION:Mundial de Ginástica Artística (datas a confirmar) – Mundia
+ is de Ginástica.\nAs datas divulgadas variam entre o fim de setembro e o 
+ começo de outubro.\nHorário ainda não divulgado: o evento marca o dia.\
+ nOnde assistir: SporTV e Globoplay.
+CATEGORIES:Mundiais de Ginástica
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LNF 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lnf-2027-01-abertura@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:LNF Abertura – LNF 2027 – início (data estimada)
+LOCATION:Brasil
+DESCRIPTION:LNF 2027 – início (data estimada) – Liga Nacional de Futsa
+ l.\nEm 2026 a temporada começou em 27/03.\nHorário ainda não divulgado:
+  o evento marca o dia.\nOnde assistir: XSports (TV aberta\, grátis)\; LNF
+  TV (YouTube\, grátis).
+CATEGORIES:Liga Nacional de Futsal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

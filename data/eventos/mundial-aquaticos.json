@@ -1,0 +1,50 @@
+[
+ {
+  "competicao": "mundial-aquaticos",
+  "etapa": 1,
+  "evento": "Mundial de Esportes Aquáticos – polo aquático",
+  "sessao": "Polo aquático",
+  "tipo": "evento",
+  "inicio": "2027-06-26",
+  "fim": "2027-07-10",
+  "local": "Budapeste (Hungria)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-aquaticos",
+  "etapa": 2,
+  "evento": "Mundial de Esportes Aquáticos – maratona aquática",
+  "sessao": "Maratona aquática",
+  "tipo": "evento",
+  "inicio": "2027-07-03",
+  "fim": "2027-07-09",
+  "local": "Budapeste (Hungria)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-aquaticos",
+  "etapa": 3,
+  "evento": "Mundial de Esportes Aquáticos – nado artístico",
+  "sessao": "Nado artístico",
+  "tipo": "evento",
+  "inicio": "2027-07-10",
+  "fim": "2027-07-18",
+  "local": "Budapeste (Hungria)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "mundial-aquaticos",
+  "etapa": 4,
+  "evento": "Mundial de Natação (piscina)",
+  "sessao": "Natação",
+  "tipo": "playoff",
+  "inicio": "2027-07-10",
+  "fim": "2027-07-19",
+  "local": "MVM Dome, Budapeste (Hungria)",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ }
+]

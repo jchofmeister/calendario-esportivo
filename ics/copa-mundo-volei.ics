@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa Vôlei 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:copa-mundo-volei-2027-01-feminino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270906
+SUMMARY:Copa Vôlei Feminino – Copa do Mundo de Vôlei feminina
+LOCATION:EUA e Canadá (final em Anaheim)
+DESCRIPTION:Copa do Mundo de Vôlei feminina – Copa do Mundo de Vôlei.\n
+ Horário ainda não divulgado: o evento marca o dia.\nOnde assistir: SporT
+ V e Globoplay (a confirmar)\; VBTV (Volleyball World).
+CATEGORIES:Copa do Mundo de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copa-mundo-volei-2027-02-masculino@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270927
+SUMMARY:Copa Vôlei Masculino – Copa do Mundo de Vôlei masculina
+LOCATION:Polônia
+DESCRIPTION:Copa do Mundo de Vôlei masculina – Copa do Mundo de Vôlei.\
+ nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: Spor
+ TV e Globoplay (a confirmar)\; VBTV (Volleyball World).
+CATEGORIES:Copa do Mundo de Vôlei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

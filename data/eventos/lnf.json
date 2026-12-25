@@ -1,0 +1,15 @@
+[
+ {
+  "competicao": "lnf",
+  "etapa": 1,
+  "evento": "LNF 2027 – início (data estimada)",
+  "sessao": "Abertura",
+  "tipo": "evento",
+  "inicio": "2027-03-26",
+  "fim": "2027-03-27",
+  "local": "Brasil",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Em 2026 a temporada começou em 27/03."
+ }
+]

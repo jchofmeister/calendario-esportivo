@@ -1,0 +1,99 @@
+[
+ {
+  "competicao": "vnl",
+  "etapa": 1,
+  "evento": "VNL feminina – semana 1",
+  "sessao": "Feminino",
+  "tipo": "evento",
+  "inicio": "2027-06-02",
+  "fim": "2027-06-07",
+  "local": "Brasil, Canadá e China",
+  "dia_inteiro": true,
+  "horario_estimado": false,
+  "obs": "Estreia: Brasil x Itália, no Brasil."
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 2,
+  "evento": "VNL masculina – semana 1",
+  "sessao": "Masculino",
+  "tipo": "evento",
+  "inicio": "2027-06-09",
+  "fim": "2027-06-14",
+  "local": "Brasil, Eslovênia e China",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 3,
+  "evento": "VNL feminina – semana 2",
+  "sessao": "Feminino",
+  "tipo": "evento",
+  "inicio": "2027-06-16",
+  "fim": "2027-06-21",
+  "local": "China, EUA e Holanda",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 4,
+  "evento": "VNL masculina – semana 2",
+  "sessao": "Masculino",
+  "tipo": "evento",
+  "inicio": "2027-06-23",
+  "fim": "2027-06-28",
+  "local": "França, Filipinas e Bulgária",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 5,
+  "evento": "VNL feminina – semana 3",
+  "sessao": "Feminino",
+  "tipo": "evento",
+  "inicio": "2027-07-07",
+  "fim": "2027-07-12",
+  "local": "Brasil, Turquia e Japão",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 6,
+  "evento": "VNL masculina – semana 3",
+  "sessao": "Masculino",
+  "tipo": "evento",
+  "inicio": "2027-07-14",
+  "fim": "2027-07-19",
+  "local": "Brasil, EUA e Japão",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 7,
+  "evento": "VNL feminina – finais",
+  "sessao": "Finais femininas",
+  "tipo": "playoff",
+  "inicio": "2027-07-21",
+  "fim": "2027-07-26",
+  "local": "Sede a divulgar",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ },
+ {
+  "competicao": "vnl",
+  "etapa": 8,
+  "evento": "VNL masculina – finais",
+  "sessao": "Finais masculinas",
+  "tipo": "playoff",
+  "inicio": "2027-07-28",
+  "fim": "2027-08-02",
+  "local": "Sede a divulgar",
+  "dia_inteiro": true,
+  "horario_estimado": false
+ }
+]

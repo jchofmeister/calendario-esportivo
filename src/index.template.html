@@ -674,6 +674,7 @@ h2[id],section[id],div[id=hoje]{scroll-margin-top:150px}
 .nesp .nlg.clx{font-size:8px!important;display:grid;place-items:center;color:#111}
 a.nesp{text-decoration:none}
 .nesp{font-size:11px!important;letter-spacing:.02em!important}
+@media (max-width:1440px){.nesp{padding:0 3px;min-width:52px;font-size:10px!important;letter-spacing:0!important}}
 .nesp i{display:none}
 .nesp[aria-expanded=true] i{transform:rotate(-135deg);margin-top:3px}
 .nesp:hover,.nesp[aria-expanded=true]{background:var(--nav2);color:#fff}
@@ -882,7 +883,7 @@ function linkGoogleEvento(e){
 }
 
 const CORES = {automobilismo:'#d32f2f', motociclismo:'#8e24aa', 'corrida-aerea':'#0288d1', futebol:'#2e7d32', basquete:'#ef6c00',
-  'futebol-americano':'#795548', tenis:'#9e9d24', ciclismo:'#f9a825', golfe:'#00897b', radicais:'#d81b60', esports:'#3949ab', multiesportivos:'#546e7a'};
+  'futebol-americano':'#795548', tenis:'#9e9d24', ciclismo:'#f9a825', golfe:'#00897b', radicais:'#d81b60', esports:'#3949ab', lutas:'#b71c1c', volei:'#1565c0', olimpicos:'#6a1b9a', fisiculturismo:'#5d4037', multiesportivos:'#546e7a'};
 (() => { const r = [];
   for (const [s, c] of Object.entries(CORES)) r.push(`.s-${s},[data-esp="${s}"]{--c:${c}}`);
   for (const c of D.competicoes) r.push(`.b-${c.id}{--c:${CORES[c.esporte]||'#888'}}`);
@@ -1489,8 +1490,8 @@ const NAV_ICO = {agenda:'🏠','ao-vivo':'🔴',grandes:'🏆',esportes:'🏟️
 const NAV = [['agenda','Início'],['ao-vivo','Ao vivo'],['grandes','Grandes eventos'],['esportes','Esportes'],['meus-times','Meus times'],['assinar','Minha agenda']];
 const GRUPOS = [['futebol','Futebol'],['nfl','NFL'],['nba','NBA'],['tenis','Tênis'],['f1','F1']];
 function rotaAtual(){ const id = location.hash.slice(1) || 'agenda'; return id === 'inicio' ? 'agenda' : (typeof ESP_UNICA!=='undefined' && ESP_UNICA[id]) || id; }
-const CURTO_ESP = {automobilismo:'Automobilismo',motociclismo:'Motos','corrida-aerea':'Aéreo',basquete:'Basquete','futebol-americano':'Fut. Americano',futebol:'Futebol',tenis:'Tênis',radicais:'Radicais',ciclismo:'Ciclismo',golfe:'Golfe',esports:'eSports',lutas:'Lutas',multiesportivos:'Multi'};
-const ESP_UNICA = {basquete:'nba','futebol-americano':'nfl'};
+const CURTO_ESP = {automobilismo:'Automobilismo',motociclismo:'Motos','corrida-aerea':'Aéreo',basquete:'Basquete','futebol-americano':'Fut. Americano',futebol:'Futebol',tenis:'Tênis',radicais:'Radicais',ciclismo:'Ciclismo',golfe:'Golfe',esports:'eSports',lutas:'Lutas',volei:'Vôlei',olimpicos:'Olímpicos',fisiculturismo:'Fisicult.',multiesportivos:'Multi'};
+const ESP_UNICA = {'futebol-americano':'nfl'};
 function topnavHTML(){
   const r = rotaAtual(); const vivos = D.eventos.some(agoraEv);
   const espAt = ESPS[r] ? r : comps[r] ? comps[r].esporte : null;

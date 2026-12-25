@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBB 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nbb-2027-01-playoffs@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:NBB Playoffs – NBB – início dos playoffs (data estimada)
+LOCATION:Brasil
+DESCRIPTION:NBB – início dos playoffs (data estimada) – NBB – Novo B
+ asquete Brasil.\nEm 2026 os playoffs começaram em 21/04.\nHorário ainda 
+ não divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; XSp
+ orts (TV aberta\, grátis)\; YouTube NBB (grátis).
+CATEGORIES:NBB – Novo Basquete Brasil
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nbb-2027-02-final@calendario-esportivo
+DTSTAMP:20261225T150704Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:NBB Final – NBB – finais (data estimada)
+LOCATION:Brasil
+DESCRIPTION:NBB – finais (data estimada) – NBB – Novo Basquete Brasil
+ .\nSérie final melhor de cinco\; datas a divulgar pela LNB.\nHorário ain
+ da não divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; 
+ XSports (TV aberta\, grátis)\; YouTube NBB (grátis).
+CATEGORIES:NBB – Novo Basquete Brasil
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+[
+ {
+  "competicao": "nbb",
+  "etapa": 1,
+  "evento": "NBB – início dos playoffs (data estimada)",
+  "sessao": "Playoffs",
+  "tipo": "evento",
+  "inicio": "2027-04-20",
+  "fim": "2027-04-21",
+  "local": "Brasil",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Em 2026 os playoffs começaram em 21/04."
+ },
+ {
+  "competicao": "nbb",
+  "etapa": 2,
+  "evento": "NBB – finais (data estimada)",
+  "sessao": "Final",
+  "tipo": "playoff",
+  "inicio": "2027-05-25",
+  "fim": "2027-05-26",
+  "local": "Brasil",
+  "dia_inteiro": true,
+  "horario_estimado": true,
+  "obs": "Série final melhor de cinco; datas a divulgar pela LNB."
+ }
+]
