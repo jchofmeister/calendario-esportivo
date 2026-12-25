@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-bayern-de-munique@calendario-esport
  ivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bundesliga Borussia M'gladbach x Bayern de Munique – Rodada 15
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-augsburg-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Bundesliga Augsburg x Borussia M'gladbach – Rodada 16
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-union-berlin@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Bundesliga Borussia M'gladbach x Union Berlin – Rodada 17
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-rb-leipzig@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Bundesliga Borussia M'gladbach x RB Leipzig – Rodada 18
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-elversberg-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Bundesliga Elversberg x Borussia M'gladbach – Rodada 19
@@ -80,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-freiburg@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bundesliga Borussia M'gladbach x Freiburg – Rodada 20
@@ -94,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-mainz-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Bundesliga Mainz x Borussia M'gladbach – Rodada 21
@@ -108,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-colonia@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Bundesliga Borussia M'gladbach x Colônia – Rodada 22
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-hoffenheim-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Bundesliga Hoffenheim x Borussia M'gladbach – Rodada 23
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-stuttgart@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Bundesliga Borussia M'gladbach x Stuttgart – Rodada 24
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-paderborn-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bundesliga Paderborn x Borussia M'gladbach – Rodada 25
@@ -164,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-hamburgo@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bundesliga Borussia M'gladbach x Hamburgo – Rodada 26
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-dortmund-borussia-m-gladbach@calendario-esport
  ivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Bundesliga Borussia Dortmund x Borussia M'gladbach – Rodada 27
@@ -193,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-werder-bremen@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bundesliga Borussia M'gladbach x Werder Bremen – Rodada 28
@@ -208,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-bayer-leverkusen@calendario-esporti
  vo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Bundesliga Borussia M'gladbach x Bayer Leverkusen – Rodada 29
@@ -223,7 +223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-eintracht-frankfurt-borussia-m-gladbach@calendario-espo
  rtivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Bundesliga Eintracht Frankfurt x Borussia M'gladbach – Rodada 30
@@ -237,7 +237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-schalke-04@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Bundesliga Borussia M'gladbach x Schalke 04 – Rodada 31
@@ -252,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-bayern-de-munique-borussia-m-gladbach@calendario-esport
  ivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bundesliga Bayern de Munique x Borussia M'gladbach – Rodada 32
@@ -266,7 +266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-borussia-m-gladbach-augsburg@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Bundesliga Borussia M'gladbach x Augsburg – Rodada 33
@@ -280,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2027-union-berlin-borussia-m-gladbach@calendario-esportivo
-DTSTAMP:20261225T143509Z
+DTSTAMP:20261225T143535Z
 DTSTART:20270522T133000Z
 DTEND:20270522T153000Z
 SUMMARY:Bundesliga Union Berlin x Borussia M'gladbach – Rodada 34
