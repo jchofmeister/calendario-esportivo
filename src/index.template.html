@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JP Sports</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230b2a5b'/%3E%3Cg transform='skewX(-10) translate(7,0)'%3E%3Crect x='4' y='4' width='36' height='36' rx='9' fill='%23fff'/%3E%3Cpath d='M26 9.5 H30 Q37.5 9.5 37.5 16.5 Q37.5 23.5 30 23.5 H26' fill='none' stroke='%23e4002b' stroke-width='6'/%3E%3Cpath d='M23 7.5 V28 Q23 36 15.5 36 Q10 36 8.5 31' fill='none' stroke='%230b2a5b' stroke-width='6.5' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="claude:search" content="Calendário esportivo de 2027 com horários de Brasília para automobilismo (Fórmula 1, MotoGP, Stock Car, WEC, NASCAR e mais), futebol (Brasileirão, Libertadores, Champions), NBA, NFL, tênis, ciclismo, golfe, radicais, eSports e Pan 2027. A pessoa filtra por tipo de esporte, região, popularidade e competição, abre páginas com calendário, equipes e classificação, e assina cada categoria no Google Agenda, Outlook ou iPhone. Lista de eventos em cartões por mês, visual limpo com destaque em vermelho.">
 <meta name="description" content="Calendário esportivo 2027 com horários de Brasília, filtros e assinatura em 1 clique no Google Agenda, Outlook e iPhone.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:"Twemoji Country Flags";unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F;src:url("fontes/TwemojiCountryFlags.woff2") format("woff2");font-display:swap}
-:root{--bg:#eef0f2;--card:#fff;--card2:#f6f7f8;--tx:#121314;--tx2:#4a4d52;--tx3:#73777d;--bd:#dfe2e6;--bd2:#c9cdd2;--nav:#121314;--nav2:#1f2023;--red:#e4002b;--link:#1a5fd0;--live:#e4002b;--live-bg:#fde6ea;--ok:#0b7a3e;--ok-bg:#e3f4ea;--wa:#8a5a00;--wa-bg:#fdf1d8;--chip:#eceef1;--sel:#121314;--sel-tx:#fff;--r:6px;--fd:"Twemoji Country Flags","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--fb:"Twemoji Country Flags",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+:root{--bg:#eef2f8;--card:#fff;--card2:#f6f7f8;--tx:#0e1a2e;--tx2:#4a4d52;--tx3:#73777d;--bd:#dfe2e6;--bd2:#c9cdd2;--nav:#0b2a5b;--nav2:#163d7d;--red:#e4002b;--azul:#0b2a5b;--link:#1557c0;--live:#e4002b;--live-bg:#fde6ea;--ok:#0b7a3e;--ok-bg:#e3f4ea;--wa:#8a5a00;--wa-bg:#fdf1d8;--chip:#e8edf5;--sel:#0b2a5b;--sel-tx:#fff;--r:6px;--fd:"Twemoji Country Flags","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--fb:"Twemoji Country Flags",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -55,9 +56,7 @@ h3{font-size:16px;font-weight:700}
 .tkmais{flex:none;display:flex;align-items:center;padding:0 16px;font:700 12px/1.3 var(--fd);text-transform:uppercase;color:var(--link);text-decoration:none;white-space:nowrap}
 .navbar{display:flex;align-items:center;gap:6px;height:52px;padding:0 12px 0 0;color:#fff}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;flex:none;height:100%}
-.marca-l{height:100%;display:flex;align-items:center;padding:0 18px 0 16px;background:var(--red);font:900 italic 22px/1 var(--fd);letter-spacing:-.02em;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
-.marca-l b{font-weight:900;color:#fff;opacity:.75;margin-left:1px}
-.marca-t{font:900 italic 20px/1 var(--fd);text-transform:uppercase;letter-spacing:.01em}
+.marca-svg{height:38px;width:auto;display:block;margin-left:12px}
 .topnav{display:flex;align-items:stretch;height:100%;overflow-x:auto;scrollbar-width:none;flex:1;margin-left:10px}
 .topnav::-webkit-scrollbar{display:none}
 .topnav a{flex:none;display:flex;align-items:center;gap:6px;padding:0 12px;color:#e6e7e9;text-decoration:none;font:700 15px/1 var(--fd);text-transform:uppercase;letter-spacing:.02em;border-bottom:3px solid transparent;border-top:3px solid transparent}
@@ -107,7 +106,7 @@ h3{font-size:16px;font-weight:700}
 .rlinks small{margin-left:auto;font-weight:700;color:var(--tx3)}
 
 /* ===== destaque principal ===== */
-.hero{position:relative;overflow:hidden;display:flex;align-items:center;gap:20px;min-height:200px;padding:26px 28px;border-radius:var(--r);color:#fff;cursor:pointer;background:linear-gradient(115deg,#121314 0%,#121314 45%,color-mix(in srgb,var(--c,#e4002b) 85%,#000) 100%)}
+.hero{position:relative;overflow:hidden;display:flex;align-items:center;gap:20px;min-height:200px;padding:26px 28px;border-radius:var(--r);color:#fff;cursor:pointer;background:linear-gradient(115deg,var(--azul) 0%,var(--azul) 45%,color-mix(in srgb,var(--c,#e4002b) 85%,#000) 100%)}
 .hero::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.03) 22px 44px);pointer-events:none}
 .hero-ico{position:absolute;right:120px;top:50%;transform:translateY(-50%) rotate(-8deg);font-size:150px;opacity:.16;filter:grayscale(.2)}
 .hero-tx{flex:1;position:relative;z-index:1}
@@ -374,7 +373,7 @@ details.tabd summary span[aria-hidden]{margin-left:auto}
 .duelo .q{grid-column:1/-1;text-align:center;font:800 12px/1 var(--fd);text-transform:uppercase;color:#ff8a4c}
 .duelo a{grid-column:1/-1;text-align:center;font-size:13px;color:#8fb8ff}
 /* grandes eventos */
-.gdest{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 26px;border-radius:var(--r);margin:0 0 6px;cursor:pointer;color:#fff;background:linear-gradient(115deg,#121314 45%,color-mix(in srgb,var(--c) 85%,#000))}
+.gdest{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 26px;border-radius:var(--r);margin:0 0 6px;cursor:pointer;color:#fff;background:linear-gradient(115deg,var(--azul) 45%,color-mix(in srgb,var(--c) 85%,#000))}
 .gdest h2{margin:6px 0;font-size:36px}.gdest p{margin:0;color:#d9dbde;font-size:14px}
 .gk{display:inline-block;background:var(--red);color:#fff;font:800 12px/1 var(--fd);text-transform:uppercase;letter-spacing:.05em;padding:5px 8px}
 .gnum{text-align:center;flex:none}.gnum b{display:block;font:900 64px/1 var(--fd)}.gnum span{font-size:13px;color:#d9dbde}
@@ -413,7 +412,7 @@ h2[id],section[id],div[id=hoje]{scroll-margin-top:150px}
   .layout{grid-template-columns:minmax(0,1fr);padding:12px 12px 0}
   .ham{display:grid}
   .topnav{display:none}
-  .marca-t{font-size:15px}
+  .marca-svg{height:32px;margin-left:4px}
   .navbar{height:50px}
   .side{position:fixed;top:0;left:0;bottom:0;max-height:none;width:min(86vw,320px);z-index:70;border-radius:0;transform:translateX(-102%);transition:transform .22s,visibility .22s;visibility:hidden}
   body.menu .side{transform:none;visibility:visible;box-shadow:8px 0 30px rgba(0,0,0,.35)}
@@ -571,7 +570,7 @@ h2[id],section[id],div[id=hoje]{scroll-margin-top:150px}
 .mtq:focus{outline:2px solid var(--red);outline-offset:-1px}
 .mtabs{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}
 .mtab{font:600 13px var(--fb);padding:7px 14px;border-radius:16px;border:1px solid var(--bd2);background:var(--card);color:var(--tx2);cursor:pointer}
-.mtab.on{background:#121314;border-color:#121314;color:#fff}
+.mtab.on{background:var(--azul);border-color:var(--azul);color:#fff}
 .mtg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
 .mtc{display:flex;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--card);cursor:pointer;font-family:var(--fb);color:var(--tx)}
 .mtc:hover{border-color:var(--bd2);background:var(--bg2,#f6f6f6)}
@@ -637,12 +636,12 @@ h2[id],section[id],div[id=hoje]{scroll-margin-top:150px}
 .gvs{display:flex;align-items:center;gap:8px;margin:4px 0 2px;font-size:15px}.gvs span{color:var(--tx3)}.gvs .tm{width:26px;height:26px}
 .tbvs{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.tbvs i{font-style:normal;color:var(--tx3)}.tbvs .tm{width:22px;height:22px}
 .seguir{display:inline-flex;align-items:center;gap:6px}.seguir .tm{width:20px;height:20px}
-.agbtn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:#121314;color:#fff;text-decoration:none;font:700 14px var(--fd);text-transform:uppercase;letter-spacing:.03em;padding:12px 18px;border-radius:4px}
+.agbtn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:var(--azul);color:#fff;text-decoration:none;font:700 14px var(--fd);text-transform:uppercase;letter-spacing:.03em;padding:12px 18px;border-radius:4px}
 .agbtn:hover{background:var(--red)}
 .agctl{display:flex;flex-direction:column;gap:12px;padding:14px;margin-bottom:8px}
 .agv,.ages{display:flex;gap:6px;flex-wrap:wrap}
 .agv button,.ages button{font:600 13px var(--fb);padding:7px 13px;border-radius:16px;border:1px solid var(--bd2);background:var(--card);color:var(--tx2);cursor:pointer}
-.agv button[aria-pressed=true]{background:#121314;border-color:#121314;color:#fff}
+.agv button[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
 .ages button[aria-pressed=true]{border-color:var(--red);color:var(--red);background:#fff5f6}
 #ag-time{font:500 14px var(--fb);padding:9px 10px;border:1px solid var(--bd2);border-radius:6px;background:var(--card);color:var(--tx);max-width:360px}
 .gmes small{font:500 13px var(--fb);color:var(--tx3);text-transform:none;margin-left:6px}
@@ -714,7 +713,7 @@ a.nesp{text-decoration:none}
   <div class="ticker" id="ticker" aria-label="Jogos de hoje e amanhã"></div>
   <div class="navbar">
     <button class="ham" id="ham" aria-label="Abrir menu" aria-expanded="false" aria-controls="side"><span></span><span></span><span></span></button>
-    <a class="marca" href="#agenda"><span class="marca-l">JP</span><span class="marca-t">Sports</span></a>
+    <a class="marca" href="#agenda" aria-label="JP Sports – início"><svg class="marca-svg" viewBox="0 0 176 44" aria-hidden="true"><g transform="skewX(-10) translate(9,0)"><rect x="2" y="2" width="40" height="40" rx="10" fill="#fff"/><path d="M26 8.5 H31 Q39.5 8.5 39.5 16 Q39.5 23.5 31 23.5 H26" fill="none" stroke="#e4002b" stroke-width="6.5"/><path d="M23 6 V28.5 Q23 37 15 37 Q9 37 7.5 31.5" fill="none" stroke="#0b2a5b" stroke-width="7" stroke-linecap="round"/></g><text x="52" y="29" fill="#fff" font-family="Roboto Condensed,Arial Narrow,Arial,sans-serif" font-weight="900" font-style="italic" font-size="26" letter-spacing=".3">SPORTS</text><path d="M38 38.5 Q105 32 174 34.5 Q105 37.5 38 42.5 Z" fill="#e4002b"/></svg></a>
     <nav class="topnav" id="topnav" aria-label="Principal"></nav>
     <button class="tbusca" id="tbusca" aria-label="Procurar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>

@@ -197,7 +197,7 @@ def tv_brasil(eventos):
         k = frozenset(e["times"])
         canal = mapa_nfl.get((dia(e), k)) or mapa_nfl.get((dia(e, -1), k))
         if canal:
-            e["tv"] = [canal] if "Netflix" in canal else [canal, "NFL Game Pass (DAZN)"]
+            e["tv"] = [canal, "NFL Game Pass (DAZN)"]
             e.pop("obs", None)
 
 
