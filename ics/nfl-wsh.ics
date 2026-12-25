@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nfl-20261227-wsh-min@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20261227T010000Z
 DTEND:20261227T043000Z
 SUMMARY:NFL Commanders @ Vikings – Temporada regular · Semana 16
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-33-commanders-jaguars@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:NFL Commanders @ Jaguars – Temporada regular · Semana 17
@@ -30,14 +30,15 @@ LOCATION:Jacksonville Jaguars (casa)
 DESCRIPTION:Temporada regular · Semana 17 – NFL.\nJogo flexível: sábad
  o 02/01 ou domingo 03/01\, horário a definir pela NFL.\nHorário ainda n
  ão divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; Spor
- TV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ TV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecionados)\; Net
+ flix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-46-cowboys-commanders@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:NFL Cowboys @ Commanders – Temporada regular · Semana 18
@@ -45,14 +46,15 @@ LOCATION:Washington Commanders (casa)
 DESCRIPTION:Temporada regular · Semana 18 – NFL.\nA NFL define dia (sáb
  ado 09 ou domingo 10/01) e horário após a semana 17.\nHorário ainda nã
  o divulgado: o evento marca o dia.\nOnde assistir: ESPN e Disney+\; SporTV
- \, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+  e Globoplay\; GeTV (YouTube\, grátis – só jogos selecionados)\; Netfl
+ ix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-50-wild-card-jogo-1@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270116T213000Z
 DTEND:20270117T010000Z
 SUMMARY:NFL Wild Card Jogo 1 – Playoffs · confronto a definir
@@ -60,14 +62,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-51-wild-card-jogo-2@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270117T010000Z
 DTEND:20270117T043000Z
 SUMMARY:NFL Wild Card Jogo 2 – Playoffs · confronto a definir
@@ -75,14 +78,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-52-wild-card-jogo-3@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270117T180000Z
 DTEND:20270117T213000Z
 SUMMARY:NFL Wild Card Jogo 3 – Playoffs · confronto a definir
@@ -90,14 +94,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-53-wild-card-jogo-4@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270117T213000Z
 DTEND:20270118T010000Z
 SUMMARY:NFL Wild Card Jogo 4 – Playoffs · confronto a definir
@@ -105,14 +110,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-54-wild-card-jogo-5@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270118T011500Z
 DTEND:20270118T044500Z
 SUMMARY:NFL Wild Card Jogo 5 – Playoffs · confronto a definir
@@ -120,14 +126,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-55-wild-card-jogo-6@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270119T011500Z
 DTEND:20270119T044500Z
 SUMMARY:NFL Wild Card Jogo 6 – Playoffs · confronto a definir
@@ -135,14 +142,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-56-divisional-jogo-1@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270123T213000Z
 DTEND:20270124T010000Z
 SUMMARY:NFL Divisional Jogo 1 – Playoffs · confronto a definir
@@ -150,14 +158,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-57-divisional-jogo-2@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270124T011500Z
 DTEND:20270124T044500Z
 SUMMARY:NFL Divisional Jogo 2 – Playoffs · confronto a definir
@@ -165,14 +174,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-58-divisional-jogo-3@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270124T200000Z
 DTEND:20270124T233000Z
 SUMMARY:NFL Divisional Jogo 3 – Playoffs · confronto a definir
@@ -180,14 +190,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-59-divisional-jogo-4@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270124T233000Z
 DTEND:20270125T030000Z
 SUMMARY:NFL Divisional Jogo 4 – Playoffs · confronto a definir
@@ -195,14 +206,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-60-final-da-nfc@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270131T200000Z
 DTEND:20270131T233000Z
 SUMMARY:NFL Final da NFC – Playoffs · confronto a definir
@@ -210,14 +222,15 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-61-final-da-afc@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270131T233000Z
 DTEND:20270201T030000Z
 SUMMARY:NFL Final da AFC – Playoffs · confronto a definir
@@ -225,21 +238,23 @@ LOCATION:Casa do time de melhor campanha
 DESCRIPTION:Playoffs · confronto a definir – NFL.\nJanela habitual\; a N
  FL confirma confronto e horário após a rodada anterior.\nHorário ESTIMA
  DO: confirme na programação oficial da etapa.\nOnde assistir: ESPN e Dis
- ney+\; SporTV\, GeTV (YouTube) e Globoplay\; NFL Game Pass (DAZN).
+ ney+\; SporTV e Globoplay\; GeTV (YouTube\, grátis – só jogos selecion
+ ados)\; Netflix (jogos de Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-2027-62-super-bowl-lxi@calendario-esportivo
-DTSTAMP:20261224T163704Z
+DTSTAMP:20261225T143509Z
 DTSTART:20270214T233000Z
 DTEND:20270215T033000Z
 SUMMARY:NFL Super Bowl LXI – Campeão da AFC x campeão da NFC
 LOCATION:SoFi Stadium\, Inglewood (EUA)
 DESCRIPTION:Campeão da AFC x campeão da NFC – NFL.\nTV nos EUA: ESPN/AB
- C.\nHorário oficial.\nOnde assistir: ESPN e Disney+\; SporTV\, GeTV (YouT
- ube) e Globoplay\; NFL Game Pass (DAZN).
+ C.\nHorário oficial.\nOnde assistir: ESPN e Disney+\; SporTV e Globoplay\
+ ; GeTV (YouTube\, grátis – só jogos selecionados)\; Netflix (jogos de 
+ Natal)\; NFL Game Pass (DAZN).
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
