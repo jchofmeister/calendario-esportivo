@@ -912,18 +912,22 @@ function bate(nosso, deles){ const a = nn(nosso), b = new Set(deles.flatMap(nn))
 async function buscarPlacar(){
   if (liveOK === false) return;
   const agora = Date.now();
-  const alvo = D.eventos.filter(e => ESPN[e.competicao] && !e.dia_inteiro && Math.abs(new Date(e.inicio).getTime() - agora) < 20*3600e3);
+  const alvo = D.eventos.filter(e => { if (!ESPN[e.competicao] || e.dia_inteiro) return false; const t = new Date(e.inicio).getTime(); return t > agora - 40*3600e3 && t < agora + 20*3600e3; });
   if (!alvo.length) return;
   const ymd = d => new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(d).replaceAll('-','');
-  const datas = [...new Set([ymd(new Date(agora - 864e5)), ymd(new Date(agora))])].join('-');
+  // a API da ESPN não aceita intervalo de datas (responde 400): uma chamada por dia
+  const datas = [...new Set([ymd(new Date(agora - 864e5)), ymd(new Date(agora))])];
   let mudou = false;
   for (const cid of [...new Set(alvo.map(e => e.competicao))]) {
-    let j;
-    try {
-      const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${ESPN[cid]}/scoreboard?dates=${datas}&limit=200`);
-      if (!r.ok) throw 0; j = await r.json(); liveOK = true;
-    } catch (_) { if (liveOK !== true) { liveOK = false; return; } continue; }
-    for (const ev of j.events || []) {
+    const evs = [];
+    for (const dt of datas) {
+      try {
+        const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${ESPN[cid]}/scoreboard?dates=${dt}&limit=200`);
+        liveOK = true; if (!r.ok) continue;
+        evs.push(...((await r.json()).events || []));
+      } catch (_) { if (liveOK !== true) { liveOK = false; return; } }
+    }
+    for (const ev of evs) {
       const cp = ev.competitions?.[0]; if (!cp) continue;
       const casa = cp.competitors.find(x => x.homeAway === 'home'), fora = cp.competitors.find(x => x.homeAway === 'away');
       const t0 = new Date(ev.date).getTime();
@@ -994,7 +998,7 @@ function tickerTile(e){
   const sc = p && p.st !== 'pre' ? [p.a, p.b] : ['', ''];
   const pz = (e.times||[]).map(t => posTime(e.competicao, t));
   const status = es==='vivo' ? `<span class="tkv"><i></i>${esc(p && p.st==='in' && p.det ? p.det : 'AO VIVO')}</span>` : es==='fim' ? '<span class="tkf">FINAL</span>' : `<span>${esc(e.dia_inteiro ? 'HOJE' : hora(e))}</span>`;
-  const linhas = partes ? partes.map((n,i) => `<div class="tkr${es!=='pre' && sc[0]!=='' && Number(sc[i]) > Number(sc[1-i]) ? ' ganha' : ''}"><span>${seloEv(e,i,n)}${esc(n)}</span><b${sc[i] ? '' : ' class="rec"'}>${esc(sc[i] || (pz[i] ? pz[i].r : ''))}</b></div>`).join('')
+  const linhas = partes ? partes.map((n,i) => `<div class="tkr${es!=='pre' && sc[0]!=='' && Number(sc[i]) > Number(sc[1-i]) ? ' ganha' : ''}"><span>${seloEv(e,i,n)}${esc(n)}</span><b${sc[i] ? '' : ' class="rec"'}>${esc(sc[i] || (pz[i] && es==='pre' ? pz[i].r : ''))}</b></div>`).join('')
     : `<div class="tkr tk1"><span>${esc(e.sessao)}</span></div><div class="tkr tk2"><span>${esc(e.evento)}</span></div>`;
   const tv = tvTag(e) || (e.tv||[])[0];
   return `<div class="tk s-${esc(c.esporte)}${es==='vivo'?' vivo':''}" data-ev="${e._i}" role="button" tabindex="0" aria-label="${esc(c.sigla+' '+e.sessao)}"><div class="tkh">${status}${cBadge(c,'tkb')}</div>${linhas}<div class="tkt${tv && possoVer(e) ? ' ok' : ''}">${esc(tv || (c.onde_assistir||[])[0] || '')}</div></div>`;
@@ -1003,19 +1007,20 @@ let tkComp = '';
 function tickerHTML(){
   const ord = {vivo:0, pre:1, fim:2};
   const srt = l => l.sort((a,b) => (ord[estado(a)]-ord[estado(b)]) || (a.dia_inteiro - b.dia_inteiro) || a.inicio.localeCompare(b.inicio));
-  const h0 = eventosDia(0), a0 = eventosDia(1);
-  const presentes = [...new Set(h0.concat(a0).map(e => e.competicao))];
+  const h0 = eventosDia(0), a0 = eventosDia(1), o0 = eventosDia(-1).filter(e => !e.dia_inteiro);
+  const presentes = [...new Set(o0.concat(h0, a0).map(e => e.competicao))];
   if (tkComp && !presentes.includes(tkComp)) tkComp = '';
   const fil = l => tkComp ? l.filter(e => e.competicao === tkComp) : l;
-  const h = srt(fil(h0)).slice(0,40), a = srt(fil(a0)).slice(0,30);
+  const h = srt(fil(h0)).slice(0,40), a = srt(fil(a0)).slice(0,30), o = fil(o0).sort((x,y) => x.inicio.localeCompare(y.inicio)).slice(-30);
   const nv = h0.filter(e => estado(e)==='vivo').length;
   const sel = `<div class="tksel"><select id="tksel" aria-label="Escolher competição"><option value="">${nv ? '● Ao vivo e hoje' : 'Todos'}</option>${presentes.map(k => `<option value="${esc(k)}"${k===tkComp?' selected':''}>${esc(comps[k].sigla)}</option>`).join('')}</select></div>`;
   const dia = (off, txt) => { const d = new Date(Date.now() - 6*3600e3 + off*864e5); const f = o => new Intl.DateTimeFormat('pt-BR', Object.assign({timeZone:TZ}, o)).format(d).replace('.','').toUpperCase(); return `<div class="tkd"><b>${txt}</b><span>${f({weekday:'short'})} ${f({day:'2-digit'})} ${f({month:'short'})}</span></div>`; };
   if (!h.length && !a.length) return '<div class="tkd"><b>HOJE</b><span>sem jogos</span></div>';
   tkComp = '';
-  return `<div class="tkin">${dia(0,'HOJE')}${h.map(tickerTile).join('') || '<div class="tkvazio">Nada hoje com seus filtros</div>'}${a.length ? dia(1,'AMANHÃ') + a.map(tickerTile).join('') : ''}</div>`;
+  return `<div class="tkin">${o.length ? dia(-1,'ONTEM') + o.map(tickerTile).join('') : ''}<span id="tkhoje"></span>${dia(0,'HOJE')}${h.map(tickerTile).join('') || '<div class="tkvazio">Nada hoje com seus filtros</div>'}${a.length ? dia(1,'AMANHÃ') + a.map(tickerTile).join('') : ''}</div>`;
 }
-function atualizarTicker(){ const t = document.getElementById('ticker'); if (!t) return; const x = t.scrollLeft; t.innerHTML = tickerHTML(); t.scrollLeft = x; const se = document.getElementById('tksel'); if (se) se.onchange = () => { tkComp = se.value; atualizarTicker(); document.getElementById('ticker').scrollLeft = 0; }; }
+function atualizarTicker(){ const t = document.getElementById('ticker'); if (!t) return; const x = t.scrollLeft; t.innerHTML = tickerHTML(); const mk = document.getElementById('tkhoje');
+  if (!atualizarTicker.ja || (mk && x === 0 && !atualizarTicker.mexeu)) { t.scrollLeft = mk ? mk.offsetLeft : 0; atualizarTicker.ja = true; if (!t.onscroll) t.onscroll = () => { if (Math.abs(t.scrollLeft - ((document.getElementById('tkhoje')||{}).offsetLeft||0)) > 4) atualizarTicker.mexeu = true; }; } else t.scrollLeft = x; const se = document.getElementById('tksel'); if (se) se.onchange = () => { tkComp = se.value; atualizarTicker(); document.getElementById('ticker').scrollLeft = 0; }; }
 function artEvento(cid){
   if (cid === 'dakar' || cid === 'sertoes') return `<svg class="evart" viewBox="0 0 640 220" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2994a"/><stop offset=".55" stop-color="#f6c27a"/><stop offset="1" stop-color="#fbe3b0"/></linearGradient><linearGradient id="esc" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient><radialGradient id="sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4"/><stop offset=".6" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
 <rect width="640" height="220" fill="url(#ceu)"/><circle cx="340" cy="88" r="70" fill="url(#sol)"/><circle cx="340" cy="88" r="30" fill="#fff1c2"/>
@@ -1057,14 +1062,14 @@ function railHTML(){
 let verHoje = false;
 function hojeHTML(){
   const ordem = {vivo:0, pre:1, fim:2};
-  const hoje = eventosDia(0), amanha = eventosDia(1);
+  const hoje = eventosDia(0), amanha = eventosDia(1), ontem = eventosDia(-1).filter(e => !e.dia_inteiro);
   const vivos = hoje.filter(e => estado(e)==='vivo');
-  const lista = hojeAba==='vivo' ? vivos : hojeAba==='amanha' ? amanha : hoje;
+  const lista = hojeAba==='vivo' ? vivos : hojeAba==='amanha' ? amanha : hojeAba==='ontem' ? ontem : hoje;
   lista.sort((a,b) => (ordem[estado(a)]-ordem[estado(b)]) || (a.dia_inteiro - b.dia_inteiro) || a.inicio.localeCompare(b.inicio));
   const tab = (k, txt, n, extra='') => `<button class="ht${extra}" data-hoje="${k}" aria-pressed="${hojeAba===k}">${txt} <small>${n}</small></button>`;
   return `<section class="hoje" aria-label="Jogos de hoje">
-    <div class="hhead"><h2>Jogos e eventos</h2><div class="htabs">${tab('vivo','<i></i>Ao vivo',vivos.length,vivos.length?' temvivo':'')}${tab('hoje','Hoje',hoje.length)}${tab('amanha','Amanhã',amanha.length)}</div></div>
-    ${lista.length ? `<div class="hrow">${lista.map(cardHoje).join('')}</div>` : `<div class="hvazio">${hojeAba==='vivo' ? 'Nenhum jogo acontecendo agora.' + (hoje.length ? ' Veja os de hoje.' : '') : 'Nada marcado' + (hojeAba==='amanha'?' para amanhã':' para hoje') + ' com os filtros atuais.'}</div>`}
+    <div class="hhead"><h2>Jogos e eventos</h2><div class="htabs">${tab('vivo','<i></i>Ao vivo',vivos.length,vivos.length?' temvivo':'')}${tab('ontem','Ontem',ontem.length)}${tab('hoje','Hoje',hoje.length)}${tab('amanha','Amanhã',amanha.length)}</div></div>
+    ${lista.length ? `<div class="hrow">${lista.map(cardHoje).join('')}</div>` : `<div class="hvazio">${hojeAba==='vivo' ? 'Nenhum jogo acontecendo agora.' + (hoje.length ? ' Veja os de hoje.' : '') : 'Nada marcado' + (hojeAba==='amanha'?' para amanhã':hojeAba==='ontem'?' ontem':' para hoje') + ' com os filtros atuais.'}</div>`}
     ${liveOK===false && vivos.length ? '<p class="hnota">Placar com números aparece quando o site estiver publicado; aqui o selo indica que o jogo está em andamento.</p>' : ''}
   </section>`;
 }
