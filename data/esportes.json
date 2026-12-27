@@ -15,6 +15,12 @@
     ],
     "noticias": [
       {
+        "titulo": "Das corridas na avenida ao sonho da Fórmula 1, relembre a trajetória do automobilismo em Passo Fundo",
+        "fonte": "GZH",
+        "data": "27/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNNi1kT3NNNmJkbU91SXh6eGllc3NmTjN6dm1NeUJ2OU9TNFRmTjctX3hsR1Z6Wkp1ZjVtX3E3YWJIRVNIUWRyenF6bUxRNXFDblRLSU1mMXllZ0tQcjM0ckpvVnpwVXRjUlFXUktJZ2RZY2RJdk5hMzRZYnE3SkFpaDNudHRsU2tpMmd6RHU0ZUdnWktDb0c5VW9tYkVDbmRCVTQyXzZRMmV1MWZaS2tBNzQ4SFNmTDZrclpBRV90WFVMY2htSkN3bXJja1ZsTWRzT29iaS00b3pNYjRPaFVtWkJQWE9Xd3pwaXluM1BUQnl4VUdWdU5Za1VfM3VuYmx0MlctUmFVYlhJMW1EaUFPek5vX3BQZ2xNOGx4dWIyS0NLYzZV?oc=5"
+      },
+      {
         "titulo": "Campo Grande fica sem etapas da Stock Car e das corridas de caminhões em 2027",
         "fonte": "Campo Grande News",
         "data": "23/12/2026",
@@ -33,16 +39,10 @@
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclpGNEluYmptUWxqXzQ5V3U2ZGE3XzlmYjhsWTJUY3oyZmJQNGFzdWVRWUJDbG8tNGZvSUpJLWNtMUd6d3FjbVRQOVJSd3dMc2dDS1FkTlY4VXA4LV94OUV6Nks5dU1OdnhBUkxPdzVsWllNRGprbEZFcFJhMHVXN0dSVDhVcDJXaWRKZDRPd2xjbWhxZnhUbHVPaVhOTEFqMjI2N0wtVDBYMjdQQklmNG9EejdkWmRwMUJmUUd4RlJqcEN3bmhxbw?oc=5"
       },
       {
-        "titulo": "Verstappen detona F1 atual: \"O paddock virou um zoológico...\"",
-        "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-        "data": "25/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUV2bWc2Qk9ReWxVRlVFeG9zX2V6NUgwN056MWZjdmVERG9lcFQ1NHFTUURINTZySWtQb2xEU2ZqOWFXRHExZkVhWlYyMEcyZFNFZVhCbTE3OExmTThOUGVpLWhkMlh0YkhWakI1c2xjdWViZVZGcDc4Vk9YcmpjVThlblQ4ZmkyVUVfQzRpNllHajM4UVdwLUVvRkpKX2FIYlV0cDdB?oc=5"
-      },
-      {
-        "titulo": "De campeões mundiais a promessas do automobilismo: a história do Brasil na Fórmula E",
-        "fonte": "ESPN Brasil",
-        "data": "21/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVFxd0hkamNBOHpGRGxXcnFUOG9OcWNENnV6TUJoM3Y3ZjA4UDMxMk43ajFEeG9CYjJXSnFXTnNCRTdjTl9vSXl5X2RJbEVZSHdFSWlUT1pJSG43cXlhZDUxWmswemxtWHNqZVNfVE5SZ09FWHhOVXVheWowaWVmeV9MbVhhTzBtSGtqakp3MmQ4bmF4Z0lpaTk1TkVOVlFqcVFucjhSbkdhZFpDLS1GLVJWajI2eTM5dDV6QWR6dy1pYnJkWGlhTDgwNWU?oc=5"
+        "titulo": "BYD na Fórmula 1: o que se sabe e os caminhos",
+        "fonte": "Portal IN - Pompeu Vasconcelos",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQVFxRENLOWU2UnhHWno0UGJ1ZERjeEI0cnR5TUZCTzREbnZFbTZ6bk5mN0pSenNHR3NCNGpGc1pJVGJ3UnRQa1RzSHVMUjR3ODNMRmNkc1dxdkZXeG1CaVphSWxmeTBsZ3RWdDl5R3R5Y3NCQlRqdDh2VEkyNk5nWU9qTXlGWHc0ZHNKZDZKSFpwWE5TTFNTTWx1OTBsTGh0UVNDSi1nWjlycWhaRFZ6b2hWVmtoWEFYQ2I4YXFR?oc=5"
       }
     ],
     "busca_noticias": "Fórmula 1 OR Stock Car OR automobilismo"
@@ -59,10 +59,10 @@
     ],
     "noticias": [
       {
-        "titulo": "MotoGP: Raúl Fernández é confirmado como piloto da Ducati a partir de 2027",
+        "titulo": "Como obter as motos de Márquez, Quartararo e outros nomes da MotoGP no GTA 6",
         "fonte": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-        "data": "20/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1pOOThOd1RKb1hrT1dLanFQU2FJOUd2MkFnVUFxMV9PYWxIOEJobGF2SFJvb3J0YWU0SkRvTmZ1SFU2QmNqY1ptNUhyVmR4SDItUFpJZGN4YTc0TVRMV0ZFbE55NktqTGt2aERHMWotY1VtbEw2XzlPVUV2STVqNlJtLTVud0JsMTg3M3BOb2VKR1NjU1VCTGRMVUdZeTNfVFpCbGs3NVBnTi1NUWRFSE1maHppZWxGR1JzdU85aC1ILWs?oc=5"
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlZMa2k3WmxSQnNaeGxBUDhGcWw3WW5LTjR0NEdSX1U2N0tGMjM3cXc2dFFBQzdpak9GZ1R2d25qS2FrVm4yTTgtc1AybTBZTEtrMXlQUTduR04xNUM0X3Q2QmQwVTJBVzlEM0o1ZWgtWU0xaWtmcm50SDY5Um10Um56bG5uMTk5UXpFUVdsc0tNb1ZrOVo2SzR1Ynhra2h2VXNDMWhKX0IxRzlQdnk4NG1YVm95VFBpclJxRTdYRGh1UjJzQkE?oc=5"
       },
       {
         "titulo": "MotoGP – Retomada",
@@ -71,10 +71,10 @@
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wX2tWUXdNYm9mY1NQSjBXVmwxV0YxQkxqUUhDdFBILWVyRDFVb1VfTVk0MlA2eTZNUm5BUkZEMHJ5MV92dmRoTkstUEprYVZUb09tOA?oc=5"
       },
       {
-        "titulo": "Grid da MotoGP em 2027 (quase) fechado!",
+        "titulo": "Tardozzi elogia o trabalho da Ducati em 2026: \"Estamos muito orgulhosos\"",
         "fonte": "www.motogp.com",
-        "data": "23/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmVNUE9MSFlCOGx5QlpFRnBfMTZob3NUeU5UY25LejdLaUFQQjdlR3NFWGoxZ1BGd1FhaGgybGRxV0VVbEptZk95ZTYyZGJ5Tk9PQjMzTWJPS2JqODNFSG5xZmxSMXVqdE5Jd2dibFlTYklRa3dZUGdXeGNzUXFfQWRHYjBDaU9RQV9Ec0djNlc3d084cWc?oc=5"
+        "data": "21/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sWVp4c0c5VWtKakxSd2ozZ09odmRYS1VjRndyV1FuYXVXekU2WHVBT01kN1ZCVll3UXJiN0ttaGtxR0MyUlIwQmdOYl8tZ2x6bksxUUVpd2QxMmRsMWc?oc=5"
       },
       {
         "titulo": "Mulher morre em acidente durante obras em circuito da MotoGP na Austrália",
@@ -114,10 +114,10 @@
     ],
     "noticias": [
       {
-        "titulo": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
-        "fonte": "ge",
-        "data": "26/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0NFdl9TV2RIYmdoVVV4d2lPVWxJTWREa2xKdXN2aVpTM0xkUnNaZzEzdjl4bjVNWlotZ0VzSXdRT3BCaTB6OG5tMkdHbWQ0Sm9aRWh2dG8zMTVfTjRveUoxMlJEbDZkaFZHb2Q3UTJOMFgwNm5hMmdkMWgwVmFVMmpPZmFaMWtseDlZdGNUZEZEcjdxQnphMkxyQlpDbHhHRFZ3QzM2d2RkMHd4VmtTRUJKNTctWTBhMlhyaVZGXy1KcHU0WlB2Ukl1eUd5aVlwNXFWeUh1YzHSAecBQVVfeXFMT0pMN1pWeTZUUTh3Qk1rb0YxVE9zQUVhWHltalNnMnEyYnVzNzZvakxoU3JRYk1zWWhLeGJPMkU4bnQwSjhrVEpId1dQWDFDdVhVSGNjMS1hUGFiQnJpeDVpRmd3VWNNUTlONTdMRnRyd2laeUR3TGIzVWR1OFpWeGdmVko3N0I3X1BENmkyc2xndFdPN0VVNkdhTndpRlpSd2VUaVdIdnkxNElreWNWMWx4d0ZkdjBHXzd4di1XOUJzMzlOazl6eFVic3ptQnBMaG53a1ZnWDk1a1NIWG1mVGoxR1liaEpn?oc=5"
+        "titulo": "NBA anuncia nova franquia em Las Vegas e liga chega a 31 times",
+        "fonte": "CNN Brasil",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTYxZlpBR2xiVEdCcDFxNWp6YV83N0RCWTdGMUoySkhWSVhzVnJPUE5SdDJRaE1LWjd6aUVpZS1xRWhWYmRacUFBYkFVUEhyWU5sUU8xT0MtSHVSS214N2ZVY1dGVzhQbXZrd1ItTTlyTjRjWHI3RTBURDZzT2t6NnNSXzBSM2RiYlhOQnhVOE1xblhqdXo4WDFZc0gxbnNSLS1vNEhmTjFkVlFIeGxr?oc=5"
       },
       {
         "titulo": "Jogos de Natal da NBA: quando surgiu, tradições e a programação completa do dia mais especial da temporada",
@@ -126,22 +126,22 @@
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWplX3RhNGlTNFpUcmJMUWJzZ19ZWWNoN2w4Wl9wam1fTWJxbHdSRkxYcXBOb2g1cTNCYVJmV0Q2cUtFUFQ3OGNteHFRbms3R2lMY0UwdFVibXM5OTlsMlhJZjhNRlNkSW93VWRSUE9BdVllcGFTZndSZ2dOeTVDUHFMRmFOSHQtZWlvUUxDUXRjZkV5a0EwOEdpU1doYU5oeE5NUlZEVGppS0dvTFp4SDVUOTl0NGhiejcxSFRyZHVvN2dRZ1czSWE2Y0puY0Z6MzBJ?oc=5"
       },
       {
-        "titulo": "Dançarina sofre convulsão durante apresentação de Natal em jogo da NBA",
-        "fonte": "CNN Brasil",
-        "data": "24/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRHRIOEpMQU1PRUhOVURGVFJNT2RnQlM4TFRzeG42WHFXS0ZPOFJFckFBbm9jRm5aVGM4YjVESmZiQ0duNDZLRWRMMkNDNFJUQ2RaZ0pNaUpiSl9KQ25xY25qYzVlaDh1VE1ibzQtUTJyd1pYN0dlUC15WE9rVmlyUDN3ekVTS0M2eEh1QlZ6Qm5pcm5TM2VmRFhEb0VVMlphdkxhVGd1VnFGQ2FDZ3c5SUNjQzVST2tnQkE?oc=5"
+        "titulo": "Rodada de Natal da NBA: onde assistir ao vivo, horários e partidas",
+        "fonte": "Estadão",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUJqNjdhSWJ1VGRCSW16VFBTQTluWVItSV9vUTdCaC0xNXZzTUpGNzl6dVlST3lDbTRpSl9fNlJ4LWFJTlFUblJXeVI5aER4LUZ3dWxYQUdxaFBrQ1VfRVlpMVA2MmN4ZU9JaG94UnRIYkdTWGhqdjFDRk9uVS1BNzMyWFdJd0RITF9HSHhVWXhPa3dBSGl2UE9GamEtRWs1V3BlRXRHZzFlZUJPOGNZ0gG0AUFVX3lxTE5oY3liNWJnUE1tZTgwcUdkQ2VpVHhmekZPdzZneGJucFVZR3YybHdLOG9RMFE0c2hlV3VTVFNTRGF6djYzVGV0QzVaVFNEYkVOeUdIQVJ6NG9vaXVmeWlMUEllWk15OFVRSjIyd1FpNUg4alZic3dXS185ME5TZ3JlbDJDZHNWUGwtZ2F4OUpmeWZRZGRFZk9xNE5KRWtGdnZyVEt1ZS00dVY4UmlOQkM4N1BLMA?oc=5"
+      },
+      {
+        "titulo": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
+        "fonte": "ge",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0NFdl9TV2RIYmdoVVV4d2lPVWxJTWREa2xKdXN2aVpTM0xkUnNaZzEzdjl4bjVNWlotZ0VzSXdRT3BCaTB6OG5tMkdHbWQ0Sm9aRWh2dG8zMTVfTjRveUoxMlJEbDZkaFZHb2Q3UTJOMFgwNm5hMmdkMWgwVmFVMmpPZmFaMWtseDlZdGNUZEZEcjdxQnphMkxyQlpDbHhHRFZ3QzM2d2RkMHd4VmtTRUJKNTctWTBhMlhyaVZGXy1KcHU0WlB2Ukl1eUd5aVlwNXFWeUh1YzHSAecBQVVfeXFMT0pMN1pWeTZUUTh3Qk1rb0YxVE9zQUVhWHltalNnMnEyYnVzNzZvakxoU3JRYk1zWWhLeGJPMkU4bnQwSjhrVEpId1dQWDFDdVhVSGNjMS1hUGFiQnJpeDVpRmd3VWNNUTlONTdMRnRyd2laeUR3TGIzVWR1OFpWeGdmVko3N0I3X1BENmkyc2xndFdPN0VVNkdhTndpRlpSd2VUaVdIdnkxNElreWNWMWx4d0ZkdjBHXzd4di1XOUJzMzlOazl6eFVic3ptQnBMaG53a1ZnWDk1a1NIWG1mVGoxR1liaEpn?oc=5"
       },
       {
         "titulo": "NBA e NFL 2026/27: veja a programação e onde assistir à rodada de Natal",
         "fonte": "Olympics",
         "data": "26/12/2026",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTVfY1hNb09jdEpxSGZJbXBqYVZZazJhRzB1S09rUWJ4X1FtZVcwTnJpTm5TWFpucmV2cHNOdEhyOU5RZGl5d0tqSmw4Yy1EQWwyb3pnSnRWWUZ4cXZLY203M2JKWW1HRWdjbXJRWjR6OFhJZnpvMWY1NXpIM2lUcklNa3I3RHQwVmNteFNYWkdEcC01RF9rM2kxV3FDNHc?oc=5"
-      },
-      {
-        "titulo": "Rodada de Natal da NBA: onde assistir ao vivo, horários e partidas",
-        "fonte": "Estadão",
-        "data": "25/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUJqNjdhSWJ1VGRCSW16VFBTQTluWVItSV9vUTdCaC0xNXZzTUpGNzl6dVlST3lDbTRpSl9fNlJ4LWFJTlFUblJXeVI5aER4LUZ3dWxYQUdxaFBrQ1VfRVlpMVA2MmN4ZU9JaG94UnRIYkdTWGhqdjFDRk9uVS1BNzMyWFdJd0RITF9HSHhVWXhPa3dBSGl2UE9GamEtRWs1V3BlRXRHZzFlZUJPOGNZ0gG0AUFVX3lxTE5oY3liNWJnUE1tZTgwcUdkQ2VpVHhmekZPdzZneGJucFVZR3YybHdLOG9RMFE0c2hlV3VTVFNTRGF6djYzVGV0QzVaVFNEYkVOeUdIQVJ6NG9vaXVmeWlMUEllWk15OFVRSjIyd1FpNUg4alZic3dXS185ME5TZ3JlbDJDZHNWUGwtZ2F4OUpmeWZRZGRFZk9xNE5KRWtGdnZyVEt1ZS00dVY4UmlOQkM4N1BLMA?oc=5"
       }
     ],
     "busca_noticias": "NBA basquete"
@@ -156,12 +156,6 @@
       "Liga profissional"
     ],
     "noticias": [
-      {
-        "titulo": "NFL 2026/27: onde assistir aos jogos da liga de futebol americano",
-        "fonte": "Olympics",
-        "data": "21/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0xuMlhkTUYtRnNIVWJKMjdoZlVGdmdmYlpxU2pYVU16OUxVMWYxQ0xLM3RlQ3Q4SlNsSnRPRkVZTzJSbFF3UjdoOEJJaDQxUURYS0wtY1V2SUR0dmtsQ1N0REc4WEZlMkNUTHJCN001M1loNnRKZTlUZEg0SFlpZ1hxVTdNX3JI?oc=5"
-      },
       {
         "titulo": "Entenda por que a NFL organiza jogos no Natal e terá sequência inédita em 2026",
         "fonte": "ge",
@@ -181,10 +175,16 @@
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeU4zRVpkY0Zxd2gzUmdFS0VmWi1Wb1VObEpCTXNoY1huTmplaXVQcHpvaHVPVGZNWE1NaElkaXJWMTZsektmbDV5YVRRZF9UNmNlcTNRUzgzWlFRYURDcW9icmJWRjlSSjZHQWRDUDNEVVFadTRoV0VkOUs1czAwTzN6TFIyNXQ2RThoalROR1dyaklyTXZYVXJjSW51Yk94cC1tanVtMGZsQVB5UlU5MXplYTkwc3FiN3dpbVhfYWI1YmF1MDNEOWFXVXd4Qmw2N2x0Q05Zcmk1bVcybjc1aUw1UXpDazZSU1hZ?oc=5"
       },
       {
-        "titulo": "NFL tem domingo (20) de jogos decisivos na corrida pelos playoffs; veja agenda",
-        "fonte": "Rádio Itatiaia",
-        "data": "20/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR3djZ0toVnVrRkhVY2dJOGVqUjg3d19oWWkzaFF0RVpaTUY3d09YcUlCVXF4cGw3eUVHaDF3ekRRbmlCSUlVUElFNm9UM0h3b0xRQWx6RUNZQVpkSTNZRExmZUJBVFRLTXJ0eW1nWDU2QkdCZzhqRWtYZDFaSk1QaGlnakpma1QtYTRNS2tqV09QOENmc2N6N3RYbFFRNU5haDdTZ0FJYjU4SUx6WGsxQ0F4dlBuZVBQLUZidklTeVRpbDY1SEM1WkpMZ2M4ZjlP?oc=5"
+        "titulo": "Jogos de hoje da NFL: especial de Natal, onde assistir e horários",
+        "fonte": "Revista Oeste",
+        "data": "25/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90bFc0UnJPOENkeS12Wm45T25wQlNXV2ljRzRROGIxUE1iXzJmTXRtdkhaQVh2X0tnS0ZJcHU1UnRwSU1pTFdXNVNvajJ0UXdLTnhZN3ZINzJ2TTBHV2xBVnlQZDdpT2Fja3pFME5IQV9NSnM?oc=5"
+      },
+      {
+        "titulo": "Rodada de Natal da NFL: veja os jogos, horários e onde assistir",
+        "fonte": "VEJA",
+        "data": "25/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSm5MUzRlQTRzQW1OQm1JekU1OVlJanF6bmRMYXE2ekFDYjJWMUhrczlURlEyQzg2TUJzMFdzcDRLZDdyQ0VzMkVHdXlJa0FmajFzY2thVW8yVFRtYWQyOWNhOXdFV2xFOHlTUkZ2R3VaNmVSdHVReGhaa1U5OG53TTY5cVZISkxBVVpLRFZCZUNCYngxdkhFN01HOHQ?oc=5"
       }
     ],
     "busca_noticias": "NFL futebol americano"
@@ -211,28 +211,28 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1RuN295Nkc5UUpacExTakVxYlVoVExnWHRydVVJUVZsbEk4QWlBenZ4TFkxRzRaN2NubjFuUzRvdmJIWmRVbks3ek9CSGU2NkJrWGYyTmdvR1A1UzZLWUlzRHJERHZfM25jWkk4bWlFUkRZcHE3R29qNTB1SlRWYXo5TGw0ZDdRSm1JeW1HMlVUeU5Oei0xN2J0eV9xakVQVDRSTzZ5OXl1VXM?oc=5"
       },
       {
-        "titulo": "Brasileirão 2027: CBF divulga tabela",
+        "titulo": "Libertadores: HBO Max transmitirá jogos a partir de 2027",
+        "fonte": "CNN Brasil",
+        "data": "21/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS2swUlVRM0REOGdzbmJIcDhvVFNUQ0ZfSGVjQkJVTjVPemd3N1ExY0d5cEZnZVFrQzRDdFRwWGVXUnNfVDdONC03Ym1wOUtFZW5nM1diTURsR0dhNjdkdUpCMFF1eW0yLVhxU2R1dmp4XzF1SEM0TmhBR00wSkdkZXRJSXBBV0xLblFOZjhnVlFURTJpT3JNZFZpRk9NZnFGd0ZzSlVaTURDUHFjRk1GRHVtYkhrQUg1RW54YkZsTks2amE5RmFRd2tYMWh4NGZZRVlOSnBTOEtlX0szNEM5d0FB?oc=5"
+      },
+      {
+        "titulo": "Santos no Brasileirão 2027: veja quando o time estreia, as datas dos clássicos e a reta final",
         "fonte": "ge",
-        "data": "19/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS19YNmpoM2dLUzhxNF9JbUJ3VWdIRnVOdXk5emRWLTRCdkJZc3ZrRlpyWEJCLVNKWVROaGpCN19oenNZbUkxMHo3TWlPSkRkQmhqajhFT2U2SjFEdUVRR3JIUXZGeEN0NnlrQXFpaWNaMHlKbE9nVV9DOHZlZTZDWHhSMW1kNXBNVkJ3Zl9kOXdoUHM2ZnZiemxlblpfVnZHSUJrYkYwZklySklTY1HSAbwBQVVfeXFMTTdIT0pIVWdtRFlnYTFodGFaWmRJYzFGVUhFQmZ4MzJQUTdTNjBEWkZYUTBtQTZ0MGxKT1FJSmp1TXI1NjlqUS1XeHNMSlNkR3dMZ0hlUFZCd29hYi1fbTJHTzk5d2J3emxzbmljUkdWOWluQloxdnNPWFpxYzE2YzgxLU1zN0FjZE5ia2UtdWsyVFFFeXNwRkotRFBzejl5VUxlZnMzYU9idE9NVGJwZ05zUkxBZlhGdjJVRkc?oc=5"
-      },
-      {
-        "titulo": "CBF define tabela do Brasileirão 2027",
-        "fonte": "Home - SPFC",
         "data": "20/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZVg1YXBSc1pYeDdzUHJrc3pKSzR1YVR1RkFmNDFRbi1Wd25PVWNEbksydG9DeHY3dGlRdVpzbUdYeE1iZmNnZThRMkZtN3VQazZzRm15OExNdmM0TVpNc2ZzQU8yaWdlZkZXS0lDQW80UEE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZllHbHVDR0V0VjcyUDUwUmtrQm9tUFpyX25OTjNZZy1vVFhXb2Ixc3ZKR3h6eWhmR216bWkybnkyLUMwOVEtWG1Zc1F0eHRFZTlhbm5SeXB5WWNhZG50U01sQjV1UlJjS1hIRlVZLTByaWlFaE1sR1QyLVJjRUFjU3hZUU5Tb0xDTjRlQzVmUzAzZDRzSUVVZTBIZURrTzVmdldmVWk5alN0aVR3MGh0REpxYUZaVVBPZnlUdGlLdW9KY2k1SmJKdzFyNlhGdjlaN2hlZnRwdVJOcXlIRE5oWEk1WHB6MGF2OVlTUVJIRUJyNjVvaEtWZ0dZZTBKN1g0UUhJa3BDYTA?oc=5"
       },
       {
-        "titulo": "​HBO herda direitos da Paramount e vai transmitir a Libertadores no Brasil",
-        "fonte": "Sport Insider",
+        "titulo": "HBO Max transmitirá 41 jogos da Libertadores por ano no Brasil a partir de 2027",
+        "fonte": "Máquina do Esporte",
         "data": "23/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnd0UG40aThpRnZuX3h3WVZVY3VPVE85VlBPQTI0NXZHVU13amMtclZhN3h3RUYyUldVaWM1Y1RUbTBNV1N5ZHhzUVdKS0hVOWRQSGRKaWFIR3JlWk5DNl9mR012VEdTa3Z6eWEzNjc3WF85MmFXOUl6Z3U4OE9FR25VWTZRWDYxdEZ5TXh0MFhpNUVrcjNvVDltTTI4bXBYTzRTMW5UcUphclFVdkp4ag?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX0dDQndIakxZQ1YySDNCNjdoSk1Wa3RESkVOaTcyRUNMXzhwSS1TZ0t2anplaWwtNkRBRDQ0V3ZlcEppTjhoc0FibUFaWUZ4MkZPVi1iaFpkLUdJd2h6d05XZElaTWRhci1WOV9fMjE1bmNXY2stMEFMYlRyZXZXRWVGWHhTbUxEZUFub3N5a3pUd3hPZVhHOGQyQkJlVHVTTURyMzIwYlN2a29PS3J1Q3NWdkhMZk0?oc=5"
       },
       {
-        "titulo": "Galo estreia em casa no Brasileirão 2027",
-        "fonte": "Clube Atlético Mineiro",
-        "data": "19/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZ05pYW9kUmZqYTVTWWZCNkZPdnliYnRFQWkwY2RLenFPcDFleGlKQzJQTDIzVG1GMUpLWXI5czVvVHNKSVJZSGp3ZHhTYnFyekJTWUs3SEpoUFNaV1VSZGJwZWlCdk8xaDFqSXpQeVU3RlE?oc=5"
+        "titulo": "Outro Canal: Após fusão com Paramount, HBO Max vai exibir 41 jogos da Libertadores por ano até 2030",
+        "fonte": "UOL",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWmlTWDNDNHlLcGhXQWE1RHNEMDdwQmljT0dYZVkxRjZsMTNGeGNyYkRKQ19tMlB5VjM2TmYxVm1JdUhYT1FnR3FsWHU0dzh1MkVBZjZmWUJsaVItN25pTkIxOFZxVFhMbjd0VDRCQ2hVU3JzM2JPYnctX3hJbXBsTjJtTlNUZjdYanFTUUtOdTc1UW45N0E5WmNfLW96RDhpNG1jV3E2UVE1bEQxZzZvUHpCc1JXbUZIYjNObmNILVFaVnlnNTdwWG4xRjVPRnA1VUVLSUFfb1F3OE5YU3p2WVpqeFc?oc=5"
       }
     ],
     "busca_noticias": "Brasileirão OR Libertadores OR \"Seleção Brasileira\""
@@ -272,10 +272,10 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmtRdFpCdkRTNHhzWGx3S2FYc0EzazJpMUpUVjhwd1BYMzYxMEpTVlNlX2ZORmVTYVIyRkVCR1lOQ01NRXVEUXpnMFpNVFdMbm1NbGw2V0lpYWZNZ2hqQnFmbUwwSkNxanE5Y3ZNMjBkQWdDSTJXbU84ZWZReURRY2hyQUFlVmNpSGU2Qm1KbGNoTEtqMmZ2eGU0YzBYS1RzOFhHQVdITkJtbFZKZC1uMllIYTRRb3lFTTVubzdYUUFyUdIBxwFBVV95cUxOR1ZJX1FaOTA3SHpockE1am16QlVUVVBUZ1BSbk1WWS1keTF4Y05abk9qdElCRE5sbXNvU0V6VFBnMVMtR2xCQmFyelJNX0txai1yR3BkZVlkOHhLXzE3a05ubjhocHNQSzF1WGN0RHRLR0xJcHUxSXFrQ1pCWTlEeWMtM3VjY3E2Q0E4WXlSa1hQNXppTW55ajRxcHk1a3hueFVidGd3U0dPREFISy11eVdULUpEdjRJQXpTRlkyaWt5RFB4N2tZ?oc=5"
       },
       {
-        "titulo": "Pietra Rivoli avalia 2026 como o ano de transição para o profissional",
-        "fonte": "Recreio da Juventude",
-        "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZVlfaXQ0VUdzbktyZnJySnBYY2JEMzNFVUQtX3A0eTQtTFp0YVlSNk52dGdyajRNRkh4bnRRYl9ac0lFM0h0YkdlQTJsblBFVExwSnljN0E1dFpQOXRDOWFlRi1WdE55OGhteUpBbFhvbjdHa2otVDE2STlUN1FvdXRuTlMzR3RyY1JZYXVsWHVkSWdIWHFzbTl6RkhwbDNpOVdxYW9ycnhpRzZNU1REMkU2YWhRYmV2US1sUGVITkZBQS1PSWt3aERQcjBfcXNC?oc=5"
+        "titulo": "Livas Damázio, de 16 anos, já treina para estrear em um Grand Slam na Austrália",
+        "fonte": "Diário da Manhã",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wRkxRLW5fa2JGTVlpX1pvSUNKX1laTDJ2WmxaZi1wWExTM2JfRlJrX0ZETE1yWnNiWEdXOVdTM2lGNVRRa2hoQ3Nxd3NWUVFyMUlINTBYdEdONTFzWVU0SUk4U2ZlY00wblJyNThEbXBBaUY4UVJrQ0xEYXBUc3M?oc=5"
       }
     ],
     "busca_noticias": "tênis Grand Slam"
@@ -297,10 +297,10 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanQ3blpaeEVwTTM1UnpHR1lSOFdmTHhpNFVEX0VsQ2tscU1ac2NYaEF5bkZXMlk0MkxxVS1kdTJQclNGZ0VERlFqcUxhTUgyZ01DOWFFWFdTWXhyLTAtQjkySHJDX0xHYkVQekVrOUdKdkZVeWJDX3M5Wk9PbmVvSjVKejdlckNlX3MxQ1ZsRVFUNDZXQkpB?oc=5"
       },
       {
-        "titulo": "Jonas Vingegaard perde um dos seus principais gregários no Tour de France \"toda oportunidade vem com um sacrifício\", assista o vídeo",
-        "fonte": "Giro do ciclismo",
-        "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSkNzNXhLMUVDdHY2V2cyYmN3RGNsOW1wb2dpOFJRVV9aQ3RxcjE2dVFJSGFBam1Bcnh4dVdMZ3lQYTE1UXh5Sjh6QTN4UVFLZXdyNFlFOGNrTkVmczRxU1M2YkVEODY5Z21BMHVma1R5aC16aUZfQUZ0M2xlUFo0RkloTm1FcXJmY0Q2VDM1SzdvTERHWFVzSUhYODZIVnltVUNNWnc5T0VXVk15dDBObzQ4X3A3YXNwNVZmLWplbXNQVnlYbHp6cGc2MGYtS3Z3NXBLR0UyZHFzRENJajF3ZFlYRUNyb0VmMnVGelVHR0ZqQQ?oc=5"
+        "titulo": "Tour de France feminino terá piso de paralelepípedos pela primeira vez em 2028",
+        "fonte": "Surto Olímpico",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXN0bWZFZUFPQkd2Y3VwdWN1RVc1NG5tcFR1TDVYSkVvbDZremxpODU3bTF0YzdwUVItZ3hKUjhHRzZESG83MFNPMUlQMWdUWWxKRmpSWElrbUgwYVhYQndQVkQ3WWVNbzM1Y0dMV0ZLU2Rua1RGSk5JZkh0TnhKbWF4SlhCLW9VT3VhMW1DWG5zd3RjMmlfb3h1eE1hRHAzS0M1QnNya1NMREVNdU9BZDJzUFI?oc=5"
       },
       {
         "titulo": "Os calendários evidenciam um dos grandes problemas do ciclismo: quando os melhores ciclistas do mundo vão se enfrentar em 2027?",
@@ -309,16 +309,16 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2dtRklCblhnN3FTY0JwWkRRX0hYeHNlcEQ2cW5hMS1NUFE3aU5pSGZ3cHJ6ZGRJS3JZa2dlNmxfR2ROSTM0TjQzZ0tDMG1FclZEUjFwb1FkeXdNSGN5VF9kbEpjejZOa2hHbWZtRzRLdzdxektkaS1tNHk0OHBhT1Rub2ZxLTR1RThMZzFKYVBSdnpDQXA3RVotRlNNQUlKZjBmX282eDR1Q0xjZUFIU3ZRRkw2bTZETWJua0NIQWFrdEh0QUFTM3FCZmJVeF9abTdscEtjWF9FLWV4YWhURkxfQQ?oc=5"
       },
       {
-        "titulo": "Matthew Brennan (Lease a Bike): \"Sonho vestir a amarela do Tour na minha terra\"",
-        "fonte": "TopCycling",
-        "data": "23/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjN1NHpBUVpnZU0tZ2oxMUNHYUN0XzVNWV9jYXU0OGJVb3hjOUlPTEF6RGJtYXU5R2ZTc01nVXRMOWtDdVdTZWRHbDJkMFcyTENrYkVVOGVKN2dsQXhTdThuMVp0dG53R25qS280Tm9nSzhud041T0VwQ2NlSm93LXNuVlgweE83c0lFRXg5b28yLVhuWE1UdG1RUkFsUGdfU1lN?oc=5"
-      },
-      {
         "titulo": "Jonas Vingegaard admite erro em preparação para o Tour de France \"não foi o melhor, mas isso não é tudo\"",
         "fonte": "Giro do ciclismo",
         "data": "24/12/2026",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObE90LWZmMnRlSkpVV05ucy1iclF2RTM2czMwcWNNaGxXcWZSdDZiYTRMTkl1aWgxRGJDb0labEZpZ044S3pBREJJdEdqcFBxamJIUTRyazU2QmpLLVlPbTNOS21yOG9vQ3NQbkhJM05zb1QxU2tfQndYTV9hd0ZTQ0xMZHRTZVR3V2U4bFVOVHdQYkdyXzNlOWtvSWFwaTNoTFg2cUJoM3pHamhHME52SDRsTGtQQXdqWTRTMHpPdmZCZXhBbC1iWkpkRHk?oc=5"
+      },
+      {
+        "titulo": "Matthew Brennan (Lease a Bike): \"Sonho vestir a amarela do Tour na minha terra\"",
+        "fonte": "TopCycling",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjN1NHpBUVpnZU0tZ2oxMUNHYUN0XzVNWV9jYXU0OGJVb3hjOUlPTEF6RGJtYXU5R2ZTc01nVXRMOWtDdVdTZWRHbDJkMFcyTENrYkVVOGVKN2dsQXhTdThuMVp0dG53R25qS280Tm9nSzhud041T0VwQ2NlSm93LXNuVlgweE83c0lFRXg5b28yLVhuWE1UdG1RUkFsUGdfU1lN?oc=5"
       }
     ],
     "busca_noticias": "ciclismo Tour de France OR Giro OR Vuelta"
@@ -355,28 +355,28 @@
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUE95aWpTMjdLQTM1cGwtZXhNUHpTWk1mc1E5MFFrYjJNa2EyaEZpbmlwcGZKemVFOTBxNjdOckhQM0ZMOVc5NTdzb3VsTEFGbGRGU2h1bDR6ZWR1Wk42Nmg0RmZWSXpUSGhmUEgyczRKeXpwa2lsSkVtU1NMaTVkaWNuVFFFMTltdjJGLXUwZmowZFYtMmNaRVJZdHdBTFlLSXZEOEpLbzU1S3VFWWlJejNMc1Nwdzl5eGVhQzJmeUl1MnpNRTUyeDJfQU85YmM2ZU5maVlndE13TGpLUGgzZTVyRjZQUQ?oc=5"
       },
       {
+        "titulo": "Motorola Moto X Play",
+        "fonte": "TudoCelular.com",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XYXVzN25NZlg4YVpZRnpLVmVmUmUtbVlLaThFaWRQXzRPY2tVMjA2ejZDM1VuN1JGZ0ZXR0ZXVE1RVU5sS1F6LUdjYWpaSXMxejRZOWJocDN0MW5lZDBN?oc=5"
+      },
+      {
         "titulo": "10 melhores jogos do Xbox Series X/S em 2026, segundo o Metacritic",
         "fonte": "TechTudo",
         "data": "22/12/2026",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2lJc3hMRFNKWFJqNEtxUEkxOGFUS00wdnI5c2w3NVR1aHkyTEZ6LWdKRzRzSnV5TWd5VnZLaWVrbFl5VktrTkhheklRak4tSTYxMmhHSm1CczhrajcwQlkxWllJVjBvQXhPQmVidEdrak1zMUYyOVNNRkFwWGxReFJsaWFENEJMemRCYVBtU2VSQnBwVmVyX2NoSlJabHp4dnM5WnFrTWNQbXJKLXN1MGhZV0J0RG1oZzZlLTF30gHMAUFVX3lxTE9KRHJuS2I5OXRUTVdzNS1lNVBXb080XzNsTExrWEpndFctTVJ5aGFsRE5IVjdpVy02QmxOUWpSTklhVXFJaUJFR2ktbTJvYlY3S251UFdZeUZRcW9Eemt5QThfc28yakNYdTNua0xIVUJVdGQ4R1JBZlhFakFnbENZMTZ2cmFvUi11U1h5blc3U182LXdpcUI4cUtIejVlLV9aTUxuLUZnOVpaXzl0SFZrVDVVVVFqejZ4a0ZVbFBLb09xaGM3Zm02SzNPVA?oc=5"
       },
       {
-        "titulo": "NBA 2026/27: onde assistir aos jogos de hoje? Veja horários e programação",
-        "fonte": "Olympics",
-        "data": "23/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFNCWmx4dlpoUjV2WVpkX1ZfTE5lYXlNdTdQSTZUXzhQLTRTWHQ2dmx1MEs0M0xGbDV0V2xNbWYzRmtNbzVnb0lWT0lNNzduUHJYUTI4WGlHdGI4UHNKcGlFRUs2cW1hcHB6QTNKaEZ6VTlPb18zenhJZkVJV3ZpMw?oc=5"
-      },
-      {
-        "titulo": "Motorola Moto X Play",
-        "fonte": "TudoCelular.com",
-        "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEWlpSeHFNcFVZWkFYcFlTVUwwbUxqUDM2VFVPTzA1dGEzcFE2WlQ1ZnVOSko2ektMak44MUlHenUybC1EWmdpR1Rha3RxQXBVdHJuMTNFWEFVRF9BN09UUQ?oc=5"
-      },
-      {
         "titulo": "Assista Everything You Need to Know About the 2026 Christmas Games ao vivo online | DAZN BR",
         "fonte": "DAZN",
         "data": "25/12/2026",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1lNVGN1Yml1Z2hjZEZ5RS1XUlVzLXBUaERqZVlnYkdUcXlrZ2pJQ295WF95LTdDVk5rNFB0NlNTbFNHUTBSdEw5QWl6X1pBcTkxMWpzMEYtdGQ3dFEzVlU0ZmtZT1h4UWFwMzJjMVBQaTNsN3l2RWhkSXh1czRNd2FHcjUzNVFGU3gtTzV6Wmswakhvby0xcTZBUQ?oc=5"
+      },
+      {
+        "titulo": "Jogos de PlayStation em oferta por menos de R$ 25 na Promoção de Férias",
+        "fonte": "Adrenaline",
+        "data": "25/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdEJBa1BPSmRPb2xmdXRhQzhfZzNmZnJrZ1U4ZXZWb0ZaMFdCQWJsNWpCbWNGVG42N3E0MmdpMURtOF9IM3ZyNkhxUF9WVW5SRnF2alJEX1BBVnlJVkRyQjViRnAwNFpBamZoTkZ1bVpWUVNueUhUVXcyYmhVVE9LQm1lYWRWRldMUEJyNVFUcS00c29Jb053WmtyeTh3bXFOU2FHcVNSMWx4YVFCWU9QS3dmQkszZkpXR3hlS2hR?oc=5"
       }
     ],
     "busca_noticias": "X Games OR paraquedismo OR wingsuit"
@@ -399,28 +399,28 @@
         "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSUJ1bElhUzBxZzRZUlJUU3pjM2JFMm1Bd3lRNFhXV09vbW5ON1lFcWV0N0EtS0V2T3FtZU9mNVJScUVMYkpqaDYwdkRCXzRxM05qMlJWeTU0bURRRF9RSllTSzgtbkExZUdiZEM1MDh2bGhRanU0Z2hwc3J5SDdVeEJFRm5jZ3FONjhKS1JIcGRJRDE5eVdvM01Ua214bjZiNXZ5a00zTTB5Tkd6eURZSkRCNHB5S2t2ei1MV2RTdVRnTFlyZWZFb3ljZ25TX00weVBvbWVtT2w0SjNKbjRqN0pQMVlFT2d0M3JxRnBKNjFxazlqNHJmUy1VOU1nYmIwRUgzSHVET3FNWjlWeGdLcURLZlZIbm9fNktvdGo0bF9IZw?oc=5"
       },
       {
-        "titulo": "How Round 7 of the Sim Racing World Championship panned out",
-        "fonte": "Formula 1",
-        "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUm1Tcm52aE1YWk1XbTAzeGRyeks2REsxMXVLdWRoYm9Qd011ZzdlTE1OeXFneGpaaUVVNnJpNXJtMUROOWFFN1ZwQ1l0WGg2b3lmS2lPdTRCaVRLUFhfbmx1TUJzX1FjNi1nOXJ5VjFVTTI2OW1tV3RnazJVYjFTM3MtTkk2cnZvcDhYb1V6MzJDWGlOVGczU1VDa2hsODNEV2VTUmNtb2wzSU1XbzNCUTRUZnlXdEZBcElKTnd1TWV5RWhJck91RnYxdUhEOTJF?oc=5"
-      },
-      {
         "titulo": "Lindblad diz que “seria injusto” Racing Bulls substituir Lawson por Tsolov para F1 2027",
         "fonte": "Grande Prêmio",
         "data": "26/12/2026",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1RYSzBsX3ZnVzdUUmlJWUNFUFJocmpwZUNoT0ZySjJQU2cxMUxIZ0pOdHlTQnc4M1FWZXBwMExKMlJxcUJWZmFJN0JfSU0yVl9PSzdEU281YjUwZlRjQno4RkVWNjRKVThVNmpVczhSM1BGdE05dUpMZVRMbDV4VDZoaTItTmJEemdJbDhWV2NXVE1RV0VjQVlsTkZrWGpPSmE2RjBxa1pmVEh1ODYzUktDdkFBQUVm?oc=5"
       },
       {
-        "titulo": "Há um novo valor da longevidade no mundo digital",
-        "fonte": "Oficina da Net",
-        "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0tmOEQ2NjlLYjVLSUJDTVNiRkZRZDZHZXk0MktmdGRWeEkwZTFCcEtkWk1wLXhrX2dDWmh5aUVtdkJaYWRJenppMnowdGlRd2NSWENnQWJ3dFd5em5lb0hfU1QzbGhENUZSMDJFQ3FHOUd6MmlxN2JaRDIxMkVRYlJ5VmFDSWhsM1NR0gGQAUFVX3lxTE5DR25GZE1yeUdDejFwMkVEX29TWmNyUGZCYlVzVFBVMWtLYmc5M240UUV0M2M4cXVWRFpUcmk1cTdLTm1HVVdBdlJhOGZPVEY3QWdVMmRua1B3bVVGNVEteWQ5OXUwQy01YkxMeElYRUtqZkZUV3czUDJodkNlcVNfV3JLUGppYUF3V0RWbFp1RA?oc=5"
-      },
-      {
         "titulo": "Yamaha NMAX 2027 chega ao Brasil com suspensão nova por R$ 23.590",
         "fonte": "TV Sim Brasil",
         "data": "25/12/2026",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGlLZ1dJbFBYbEUzWDQ1VlhpbzhvQjAycnA1cW9mVlhyZjRQYUdwVkVfbzB2YXV0TWlBbUpmM1hTYURRNmRjdEtYM3NKUllKLU5LTDdtUFVwa01FZGRFV2o0MUtzWHlidFQ3T25raDJSNnZuYmh0YjJBU1RqVkRabWhJbzNxaE9vVFkxVEtkZGwzWnB2d1JYSkMwRExndURlbUE5QnpGd0tsNXll?oc=5"
+      },
+      {
+        "titulo": "Palpite Racing Santander II x Bergantiños, Odds, Retrospecto H2H e Fase",
+        "fonte": "懂球帝",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUFuUWxWVGpFdWVRa2lSZV9SeHg0Q3lDbmtaM2ZBa1lQRDlYczdfTnFZUXozdloyUHh3dlhZZ3VyQkM4MFlVUWh3WHFuR25XQ1ZJMzBqX2JENTN5MGVuUkcyYXdieDJKQXhvUVZ5d0dZTTM5czZ1RDdBNGY0dkh6OVlITm1qQ2tmalM5aHdzV0tFUlpqb1E?oc=5"
+      },
+      {
+        "titulo": "Jarno Opmeer and Bari Broumand take victory in Rounds 10 and 11 of F1 Sim Racing World Championship",
+        "fonte": "Formula 1",
+        "data": "20/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQkZsRUFhLV82M000QmtOa2JqRWFPVzNoX1V0SEFVTGhkaDNHOGdUM3gtTlNnRzJNTVNzX3k2MzlzVW1ldlN4ekVqWXA3WVplOTE5ek5UajU2R2ZzZ2lDZVhFRGZiTTdQdXc0VC1rdm5kQWFhb0VrdXNqclEyTjNhTURFZVBrX0V6TzBiTzhBVW5KZEloRGJIekV6NjJxUDRPNWEyMDNZcW5WejV6VFE4MGV1WHVPVlgyU21KRUNRUGJVNjlpU3R0YTk2aGF6TGtHVnBFZDhxN3ppdFU?oc=5"
       }
     ],
     "busca_noticias": "sim racing OR \"Gran Turismo World Series\" OR \"drone racing\""
@@ -440,6 +440,12 @@
     ],
     "noticias": [
       {
+        "titulo": "Evento de wrestling no Natal é estrelado por Chimaev e 'desaposenta' Lyoto Machida; veja lutas",
+        "fonte": "ESPN Brasil",
+        "data": "24/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaVBqVXVvV2V4YW9Pb2Y0akdLV0RrY19OMGFLN055bTRRbU82R2c2QjhuVTlkX3p2R29zT1BBR2Vqc3VrV2E2cEMzODIxU1FtM2l0bDhiWklITXFPYTJ0MFBTeVh5V2tvd2J0b2VBVkJPb3FTV0ozdy1GTElIaHpNUGJjZEhhTC0tQkp5N3ladnExcUVxSXdQTmFYTVEta3ZUOG9KNUowOUtSNzdxT183M2JYSEdkYjlVY0kxb2VhS0c2YWJUUm4yRHphbl9fUmFVcE8tVV9SS0czelQx?oc=5"
+      },
+      {
         "titulo": "Ex-campeões do UFC, Deiveson Figueiredo e Brandon Moreno se enfrentam no jiu-jitsu",
         "fonte": "Ag. Fight",
         "data": "23/12/2026",
@@ -450,6 +456,12 @@
         "fonte": "GF Esporte",
         "data": "24/12/2026",
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTkFpWWkxSHpWSEtzdXFRSkxGdExEc0RXdk1DX3VaQ0NWUW9STGstdk1JUU5Cc3JSdy1KX1RRaUdvV194YzRUTEJGV1JLTmdhcl95czFRb1NIZHc0VUt4NjRjcUZJejA4UUtNSHlpQlF6ZzBVYW0zM09PYk5vMU04Nzk3TzhCWm1KU0RoN0dHcXdiMjRzMXZXREt3Zmc1SGRiTC1LMHlXamRxWllqYmU0TXNDbU1RRTFRRkY4TGx0ZnlvSjRCQmQ5Vko0Q18xYUR1UGVTeUMwOWVVbTVyOFlDX0lrTzViaElKLVBLd29JOA?oc=5"
+      },
+      {
+        "titulo": "Atleta de judô do PSG e irmão salvam esquiadores de tragédia na França",
+        "fonte": "LANCE!",
+        "data": "26/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzFYYXhHRTZwQlp1SkNQWENkTmJKTTRGMlVteENmYjlPYWFleXlUcUlyVmgtdFBHOGxGdVFSMVQ3WVRpelNhdUdkNkZfaTNtd2ZsX2pUVzVnMzlqcFJ2a3YwSVNDY3lQTHBrUDJuc2ZDYlZXeE5NVkpibHlONVJzZ3RxZ3I5TlhUd2tZQXllTGFTVG9LVVpBNHdTbVlfSm5CYVhxOFJEUEM5QQ?oc=5"
       },
       {
         "titulo": "BASE Instituto de Esportes ganha sede em Botafogo no Rio",
@@ -472,12 +484,6 @@
     ],
     "noticias": [
       {
-        "titulo": "Itambé Minas fecha o primeiro turno da Superliga diante do Norde Vôlei",
-        "fonte": "CBV - Confederação Brasileira de Voleibol",
-        "data": "21/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWV4cTlmQ0sxOVJTSVhsbzVJbnZJbV9hdkZ3VmtUYU1MOFk0RENBNUNwVllhMnhzVFRsbUJORTRPdENpXzlYcHRYNEJLaW1objFXRy0wWVFNV0k4bTRDcktLX3ZYRXVsbzVxZjVNZEJ1Y3hsREp0NkZIa045WG1Ebkd6TU9uY2REa0VkYTRyRXVZTkJLcXVZMGdtSHNZMWdYaGJOc3BNUVJuMjJkZFdxbXBIUTZTazNIaGl5YVZjdC1pRHM?oc=5"
-      },
-      {
         "titulo": "Tabela da Superliga Masculina 2026/27: classificação e resultados",
         "fonte": "Olympics",
         "data": "24/12/2026",
@@ -490,16 +496,22 @@
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmJEeXVqNWs4VnYzaVJnVmR5OWliRDJMTWY3VVE3NmVrdXI4MWI1OUkwOGFmQVRNVzZGTWc4c0VKNFNkb1h2MS16RkdQUlE3NFdZUmxiMDlvYVdrTVFEWnJGdnF5eW1Fa1pwbUF6RUlKMGFQUlFTSk5NRWVlNExTOU5icWhtclFRc0ljQVg4bWZDTGFaek91ZFJ4bi1HbUJRT0JzTmpMeTI4akkyS2t4THhpOW00cktxT0FNQkF1Y3dEUmZZR3FBdERfaVdsYjUtN0Z3Zk81SE91TWh1ell0XzVxUldzLXh5?oc=5"
       },
       {
+        "titulo": "Copa Brasil Feminina de vôlei 2027 tem os confrontos das quartas definidos; veja horários e datas",
+        "fonte": "ge",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXAzVTduQlNPMG1hM1JXbEFtUTYtUnpIVE1GS2hCWmN5V252OEhiNzFTOWV0TlZlbjRxc3BQYUhPNVJRSXNOX0hjVHFaMnZJZU80WnpkUFY0WnY4Y0NBdGJMaTUwbGxzSkh0cjJuUWtWY2ZFOEthNmhaWmcyU3IwSTNiWXlFbG9YWGRtU2U5blNhazdaY1prT3FMTXQ2clNhODQ2dTZrdEF4WVNCNEdWQVA2dDBLOGtxNF9JZnUwYno1VTU4OUpkcDJVc0RBRzlsZ210dU9fZ0Q5aVJmcmpzUEtB0gHwAUFVX3lxTE44QVBxOG1xWnhDMDc0elozSGU4cEgwTVpDaG16bWg1Qlh4TFN1dmt1Q2JrdlhwQzZma05JaWI3RklJM3BXRWM0amxuUTNTVFFuR2x1UzJEZ0szTnpvYjdSWE9JUU9LRVk0LTNheS15Y01FTlNqQjd1UUh2S3VlSXFKMVJzMWp0N05tQkRDeFE5Y0ZsS0FsSU5uZGg0SDlJZG1na1BudVFqVHlvT3g5Qzd5NkVBNF84UGUyNVdWZDdBalZ3OEFWMjE0MHk5RTUxZmRxU1R1VDdCSXFwWWJpeUx2WlY2N2JyMWJpNlBfVmMxVg?oc=5"
+      },
+      {
         "titulo": "Protagonismo na Superliga e foco fora das quadras: o ano de Bruninho",
         "fonte": "LANCE!",
         "data": "21/12/2026",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMWU0R3h0ODZfQ3ZILXhMMlRMZkE3bnZpV3BEekN4eTlEeFhEZzRleGpJMlFSa0FZTFVFYWJheTJMdHE1OGVYdmwxR3g2MTNZUXlwcUVDMl9BTURPTnhVZjkyV3M0ckxybUxlMkhjRHpjTHNqNU16aXM5LWlPSjRMLTVlQ0huOElYcENsby1sYjNfbnU4UnBBSWtOOXpoeHdoNnMtQUZ3?oc=5"
       },
       {
-        "titulo": "Monte Carmelo bate Goiás e fica com última vaga na Copa Brasil de Vôlei masculino",
-        "fonte": "ge",
+        "titulo": "Minas vence Norde fora de casa e soma 3ª seguida na Superliga",
+        "fonte": "TV Sim Brasil",
         "data": "22/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVW12eE9vUmdZd1Y0US1IeDlfX2NEaGlvUVgzR1VCU1VfdFdQRzN5TlUxUmpGWm56NmtyMkNvaUdER3UxSXRpUjhFT0lPLW15ZEI2ejhPUXloZ25MN1VGZUdOaWhqNzBnUU56LW5zZjRMamF5REdLWnV4a0lNY3k2TVpVbDZIU1RSRWdpS1FEWmlJMDBWYmJsWmJhNUtYdWxCY0VDV2JJamNCMVh3ZHRmM2hPYlZCSEZuQzRod3dQV1BxYVNZYkV0TTdYRVR6SjByMTkxcXRZUGxTemhESjZpdHhKRTRZazJCU2fSAfgBQVVfeXFMTXY4c0lncEN0bm5xR19BeDZqckJxaFUzWHltTEtFWGtYVl9saVB2cDZRdHVMMnc4VGJ2RnZEWk5BbENLb2lEVExsQ0ZSeFJ6eWVJY2ZEMEFkTjVrOEZLNXQxcEV2UGNWcXlqX2NCM2VzVG1nWDdXc3dOS3RyZV9KTkpQRWRTbllmaUtjUlJMSXgyb2E5LWtNSFR2cktJbVN3a2cyaU4tTnFOQTNCcUVQQ2sxa2JHNVlvM3JfTnVzak5lblNEZ054NHdSVmNyRVpWU3lqeHNuVkdKRV8xTW95S2lMbl9XOV9ZX2lCNmNWa2g5ZWdNamY5ek0?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmlENEYxcjFGcDhhR0ZpVU9RdlA4Wms0NlN6WWZtM3VHM0JFVm1lQ1cxeC1NRUZqVGlWV3YzT2k0a3NIY2Z4VmpTRl9UVzlRNzJuWmxqVzRzTmlfS0pEQXdIRG1UazRsNFFQaWJoYU1OS3U2ZkRkckhMaW5qdUlJd0ZGMWNwMUNscTdBdU5pU3Q5d3VBczdyQnhKLVg0UDlkS2VOdFJKR2QxYU5PeE02WG1pNDluRDA?oc=5"
       }
     ],
     "busca_noticias": "vôlei Superliga seleção brasileira"
@@ -580,10 +592,10 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVktmaGhXcDBnX2Z1cEl1a1l3OF9POGNLbXhZSEVrU3FUa2pncV9qVWJnUFBQY0RBN2tUeGxSeGZsSE14bTQ1R0NiMkcxdXYybDM1ZkkxRGRCMV91RHNqc1cxV2RyUHBKM09OdUh4MmQ0WndFcmd3Rm1BWWtiU2VJN2o4UmlBUVpZWHZFVnpFWnZ3bUhnYUJjQ3dhZjlMZnRMWEJ0NDRRckduOXE1LWRWQUxCR0V1TDZjZ2U2aHNXU1VJZw?oc=5"
       },
       {
-        "titulo": "Calendário do vôlei em 2027: veja datas da VNL, Copa do Mundo e principais torneios",
-        "fonte": "Olympics",
-        "data": "25/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONHI0akVqNWlFRVhIV2V4MnhZN2FXMktmYk4xVzJWWG9HWEJJT1pGY2ROaV9jMU1NNHUxSjBTd21nMHprWjZxYTV0RS16STBIemtaV2c0V2RzdGVmZ000REtTQk9OajItRUZ5NzBYQ0w0U1ZHWVo4cUxXNUVGSVBleUt0SDJ1OXhJUEE?oc=5"
+        "titulo": "Calendário olímpico 2027–2028: o que acontece até os Jogos de Los Angeles",
+        "fonte": "Espaço do Povo",
+        "data": "27/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NV3hhWVlrT0xVT0kxbVlXdTJ3MW1xTThjLVZPUlRoZFRsaUR6ekNld2xEN2ZMaGZla3haaVJwSmVWb19qend6WHY5dVg0S2N3U2VXa0dFVWFZQV9EVTZNczVIbS04WXhqVkpNVS1yTE9LSG9SdHZXSA?oc=5"
       }
     ],
     "busca_noticias": "Pan-Americano Lima 2027 OR \"Los Angeles 2028\"",

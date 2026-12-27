@@ -1349,20 +1349,20 @@
           [
             "4. Atlanta Hawks",
             "18",
-            "11",
-            ".621"
+            "12",
+            ".600"
           ],
           [
             "5. Detroit Pistons",
-            "17",
+            "18",
             "13",
-            ".567"
+            ".581"
           ],
           [
             "6. Orlando Magic",
-            "15",
+            "16",
             "14",
-            ".517"
+            ".533"
           ],
           [
             "7. New York Knicks",
@@ -1377,40 +1377,40 @@
             ".452"
           ],
           [
-            "9. Chicago Bulls",
-            "13",
+            "9. Indiana Pacers",
+            "14",
             "17",
-            ".433"
+            ".452"
           ],
           [
-            "10. Indiana Pacers",
+            "10. Chicago Bulls",
             "13",
-            "17",
-            ".433"
+            "18",
+            ".419"
           ],
           [
-            "11. Toronto Raptors",
+            "11. Charlotte Hornets",
             "12",
             "18",
             ".400"
           ],
           [
-            "12. Charlotte Hornets",
-            "11",
-            "18",
-            ".379"
+            "12. Toronto Raptors",
+            "12",
+            "19",
+            ".387"
           ],
           [
             "13. Brooklyn Nets",
-            "11",
+            "12",
             "19",
-            ".367"
+            ".387"
           ],
           [
             "14. Washington Wizards",
-            "11",
+            "12",
             "20",
-            ".355"
+            ".375"
           ],
           [
             "15. Milwaukee Bucks",
@@ -1448,22 +1448,22 @@
             ".733"
           ],
           [
-            "4. Minnesota Timberwolves",
-            "21",
+            "4. Memphis Grizzlies",
+            "22",
             "11",
-            ".656"
+            ".667"
           ],
           [
-            "5. Memphis Grizzlies",
+            "5. Minnesota Timberwolves",
             "21",
             "11",
             ".656"
           ],
           [
             "6. Dallas Mavericks",
-            "18",
+            "19",
             "11",
-            ".621"
+            ".633"
           ],
           [
             "7. Denver Nuggets",
@@ -1474,8 +1474,8 @@
           [
             "8. Portland Trail Blazers",
             "17",
-            "13",
-            ".567"
+            "14",
+            ".548"
           ],
           [
             "9. Oklahoma City Thunder",
@@ -1484,13 +1484,13 @@
             ".548"
           ],
           [
-            "10. Phoenix Suns",
+            "10. Golden State Warriors",
             "15",
-            "15",
-            ".500"
+            "16",
+            ".484"
           ],
           [
-            "11. Golden State Warriors",
+            "11. Phoenix Suns",
             "15",
             "16",
             ".484"
@@ -1498,20 +1498,20 @@
           [
             "12. Utah Jazz",
             "8",
-            "23",
-            ".258"
-          ],
-          [
-            "13. New Orleans Pelicans",
-            "8",
             "24",
             ".250"
           ],
           [
+            "13. New Orleans Pelicans",
+            "8",
+            "25",
+            ".242"
+          ],
+          [
             "14. LA Clippers",
             "6",
-            "23",
-            ".207"
+            "24",
+            ".200"
           ],
           [
             "15. Sacramento Kings",
@@ -1541,7 +1541,7 @@
       }
     ],
     "esporte": "basquete",
-    "atualizado_em": "2026-12-26"
+    "atualizado_em": "2026-12-27"
   },
   {
     "equipes": [],
@@ -1839,9 +1839,9 @@
           ],
           [
             "4. Cincinnati Bengals",
-            "9",
+            "10",
             "5",
-            ".643"
+            ".667"
           ],
           [
             "5. Kansas City Chiefs",
@@ -1894,8 +1894,8 @@
           [
             "13. Indianapolis Colts",
             "4",
-            "10",
-            ".286"
+            "11",
+            ".267"
           ],
           [
             "14. Tennessee Titans",
@@ -1947,8 +1947,8 @@
           [
             "4. Minnesota Vikings",
             "10",
-            "4",
-            ".714"
+            "5",
+            ".667"
           ],
           [
             "5. Seattle Seahawks",
@@ -1982,9 +1982,9 @@
           ],
           [
             "10. Washington Commanders",
-            "6",
             "7",
-            ".464"
+            "7",
+            ".500"
           ],
           [
             "11. Tampa Bay Buccaneers",
@@ -2044,7 +2044,7 @@
       }
     ],
     "esporte": "futebol-americano",
-    "atualizado_em": "2026-12-26"
+    "atualizado_em": "2026-12-27"
   },
   {
     "id": "brasileirao",
