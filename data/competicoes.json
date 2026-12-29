@@ -1330,9 +1330,9 @@
         "linhas": [
           [
             "1. Boston Celtics",
-            "23",
+            "24",
             "8",
-            ".742"
+            ".750"
           ],
           [
             "2. Philadelphia 76ers",
@@ -1373,8 +1373,8 @@
           [
             "8. Cleveland Cavaliers",
             "15",
-            "17",
-            ".469"
+            "18",
+            ".455"
           ],
           [
             "9. Indiana Pacers",
@@ -1396,9 +1396,9 @@
           ],
           [
             "12. Toronto Raptors",
-            "12",
+            "13",
             "19",
-            ".387"
+            ".406"
           ],
           [
             "13. Brooklyn Nets",
@@ -1448,16 +1448,16 @@
             ".710"
           ],
           [
-            "4. Memphis Grizzlies",
+            "4. Minnesota Timberwolves",
             "22",
             "12",
             ".647"
           ],
           [
-            "5. Minnesota Timberwolves",
-            "21",
+            "5. Memphis Grizzlies",
+            "22",
             "12",
-            ".636"
+            ".647"
           ],
           [
             "6. Dallas Mavericks",
@@ -1468,8 +1468,8 @@
           [
             "7. Denver Nuggets",
             "18",
-            "12",
-            ".600"
+            "13",
+            ".581"
           ],
           [
             "8. Oklahoma City Thunder",
@@ -1484,16 +1484,16 @@
             ".531"
           ],
           [
-            "10. Golden State Warriors",
+            "10. Phoenix Suns",
             "16",
             "16",
             ".500"
           ],
           [
-            "11. Phoenix Suns",
-            "15",
+            "11. Golden State Warriors",
             "16",
-            ".484"
+            "17",
+            ".485"
           ],
           [
             "12. Utah Jazz",
@@ -1504,8 +1504,8 @@
           [
             "13. New Orleans Pelicans",
             "8",
-            "25",
-            ".242"
+            "26",
+            ".235"
           ],
           [
             "14. LA Clippers",
@@ -1541,7 +1541,7 @@
       }
     ],
     "esporte": "basquete",
-    "atualizado_em": "2026-12-28"
+    "atualizado_em": "2026-12-29"
   },
   {
     "equipes": [],
@@ -1940,9 +1940,9 @@
           ],
           [
             "3. Detroit Lions",
-            "11",
+            "12",
             "3",
-            ".786"
+            ".800"
           ],
           [
             "4. Minnesota Vikings",
@@ -1957,16 +1957,16 @@
             ".667"
           ],
           [
-            "6. New York Giants",
-            "8",
-            "5",
-            ".607"
-          ],
-          [
-            "7. Carolina Panthers",
+            "6. Carolina Panthers",
             "9",
             "6",
             ".600"
+          ],
+          [
+            "7. New York Giants",
+            "8",
+            "6",
+            ".567"
           ],
           [
             "8. Los Angeles Rams",
@@ -2044,7 +2044,7 @@
       }
     ],
     "esporte": "futebol-americano",
-    "atualizado_em": "2026-12-28"
+    "atualizado_em": "2026-12-29"
   },
   {
     "id": "brasileirao",
