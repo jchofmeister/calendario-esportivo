@@ -1336,33 +1336,33 @@
           ],
           [
             "2. Philadelphia 76ers",
-            "21",
+            "22",
             "11",
-            ".656"
+            ".667"
           ],
           [
             "3. Miami Heat",
             "20",
-            "12",
-            ".625"
+            "13",
+            ".606"
           ],
           [
-            "4. Detroit Pistons",
+            "4. Atlanta Hawks",
             "19",
             "13",
             ".594"
           ],
           [
-            "5. Atlanta Hawks",
-            "18",
+            "5. Detroit Pistons",
+            "19",
             "13",
-            ".581"
+            ".594"
           ],
           [
             "6. Orlando Magic",
             "17",
-            "14",
-            ".548"
+            "15",
+            ".531"
           ],
           [
             "7. New York Knicks",
@@ -1378,24 +1378,24 @@
           ],
           [
             "9. Indiana Pacers",
+            "15",
+            "18",
+            ".455"
+          ],
+          [
+            "10. Charlotte Hornets",
             "14",
             "18",
             ".438"
           ],
           [
-            "10. Chicago Bulls",
+            "11. Toronto Raptors",
             "13",
-            "18",
-            ".419"
+            "19",
+            ".406"
           ],
           [
-            "11. Charlotte Hornets",
-            "13",
-            "18",
-            ".419"
-          ],
-          [
-            "12. Toronto Raptors",
+            "12. Chicago Bulls",
             "13",
             "19",
             ".406"
@@ -1403,8 +1403,8 @@
           [
             "13. Brooklyn Nets",
             "12",
-            "20",
-            ".375"
+            "21",
+            ".364"
           ],
           [
             "14. Washington Wizards",
@@ -1415,8 +1415,8 @@
           [
             "15. Milwaukee Bucks",
             "5",
-            "28",
-            ".152"
+            "29",
+            ".147"
           ]
         ]
       },
@@ -1431,21 +1431,21 @@
         "linhas": [
           [
             "1. San Antonio Spurs",
-            "28",
+            "29",
             "6",
-            ".824"
+            ".829"
           ],
           [
             "2. Los Angeles Lakers",
-            "24",
+            "25",
             "8",
-            ".750"
+            ".758"
           ],
           [
             "3. Houston Rockets",
             "22",
-            "9",
-            ".710"
+            "10",
+            ".688"
           ],
           [
             "4. Minnesota Timberwolves",
@@ -1454,16 +1454,16 @@
             ".647"
           ],
           [
-            "5. Memphis Grizzlies",
-            "22",
-            "12",
-            ".647"
+            "5. Dallas Mavericks",
+            "20",
+            "11",
+            ".645"
           ],
           [
-            "6. Dallas Mavericks",
-            "19",
-            "11",
-            ".633"
+            "6. Memphis Grizzlies",
+            "22",
+            "13",
+            ".629"
           ],
           [
             "7. Denver Nuggets",
@@ -1473,15 +1473,15 @@
           ],
           [
             "8. Oklahoma City Thunder",
-            "18",
+            "19",
             "14",
-            ".563"
+            ".576"
           ],
           [
             "9. Portland Trail Blazers",
-            "17",
+            "18",
             "15",
-            ".531"
+            ".545"
           ],
           [
             "10. Phoenix Suns",
@@ -1510,14 +1510,14 @@
           [
             "14. LA Clippers",
             "6",
-            "25",
-            ".194"
+            "26",
+            ".188"
           ],
           [
             "15. Sacramento Kings",
             "4",
-            "26",
-            ".133"
+            "27",
+            ".129"
           ]
         ]
       }
@@ -1541,7 +1541,7 @@
       }
     ],
     "esporte": "basquete",
-    "atualizado_em": "2026-12-29"
+    "atualizado_em": "2026-12-30"
   },
   {
     "equipes": [],
@@ -2044,7 +2044,7 @@
       }
     ],
     "esporte": "futebol-americano",
-    "atualizado_em": "2026-12-29"
+    "atualizado_em": "2026-12-30"
   },
   {
     "id": "brasileirao",
