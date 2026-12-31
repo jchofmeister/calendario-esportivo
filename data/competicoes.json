@@ -1330,15 +1330,15 @@
         "linhas": [
           [
             "1. Boston Celtics",
-            "24",
+            "25",
             "8",
-            ".750"
+            ".758"
           ],
           [
             "2. Philadelphia 76ers",
             "22",
-            "11",
-            ".667"
+            "12",
+            ".647"
           ],
           [
             "3. Miami Heat",
@@ -1347,13 +1347,13 @@
             ".606"
           ],
           [
-            "4. Atlanta Hawks",
-            "19",
+            "4. Detroit Pistons",
+            "20",
             "13",
-            ".594"
+            ".606"
           ],
           [
-            "5. Detroit Pistons",
+            "5. Atlanta Hawks",
             "19",
             "13",
             ".594"
@@ -1366,9 +1366,9 @@
           ],
           [
             "7. New York Knicks",
+            "17",
             "16",
-            "16",
-            ".500"
+            ".515"
           ],
           [
             "8. Cleveland Cavaliers",
@@ -1390,15 +1390,15 @@
           ],
           [
             "11. Toronto Raptors",
-            "13",
+            "14",
             "19",
-            ".406"
+            ".424"
           ],
           [
             "12. Chicago Bulls",
             "13",
-            "19",
-            ".406"
+            "20",
+            ".394"
           ],
           [
             "13. Brooklyn Nets",
@@ -1409,8 +1409,8 @@
           [
             "14. Washington Wizards",
             "12",
-            "21",
-            ".364"
+            "22",
+            ".353"
           ],
           [
             "15. Milwaukee Bucks",
@@ -1444,8 +1444,8 @@
           [
             "3. Houston Rockets",
             "22",
-            "10",
-            ".688"
+            "11",
+            ".667"
           ],
           [
             "4. Minnesota Timberwolves",
@@ -1485,27 +1485,27 @@
           ],
           [
             "10. Phoenix Suns",
+            "17",
             "16",
-            "16",
-            ".500"
+            ".515"
           ],
           [
             "11. Golden State Warriors",
-            "16",
             "17",
-            ".485"
+            "17",
+            ".500"
           ],
           [
             "12. Utah Jazz",
             "9",
-            "24",
-            ".273"
+            "25",
+            ".265"
           ],
           [
             "13. New Orleans Pelicans",
             "8",
-            "26",
-            ".235"
+            "27",
+            ".229"
           ],
           [
             "14. LA Clippers",
@@ -1541,7 +1541,7 @@
       }
     ],
     "esporte": "basquete",
-    "atualizado_em": "2026-12-30"
+    "atualizado_em": "2026-12-31"
   },
   {
     "equipes": [],
@@ -2044,7 +2044,7 @@
       }
     ],
     "esporte": "futebol-americano",
-    "atualizado_em": "2026-12-30"
+    "atualizado_em": "2026-12-31"
   },
   {
     "id": "brasileirao",
