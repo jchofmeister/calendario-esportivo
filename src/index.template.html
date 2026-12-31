@@ -1070,7 +1070,7 @@ function hojeHTML(){
   return `<section class="hoje" aria-label="Jogos de hoje">
     <div class="hhead"><h2>Jogos e eventos</h2><div class="htabs">${tab('vivo','<i></i>Ao vivo',vivos.length,vivos.length?' temvivo':'')}${tab('ontem','Ontem',ontem.length)}${tab('hoje','Hoje',hoje.length)}${tab('amanha','Amanhã',amanha.length)}</div></div>
     ${lista.length ? `<div class="hrow">${lista.map(cardHoje).join('')}</div>` : `<div class="hvazio">${hojeAba==='vivo' ? 'Nenhum jogo acontecendo agora.' + (hoje.length ? ' Veja os de hoje.' : '') : 'Nada marcado' + (hojeAba==='amanha'?' para amanhã':hojeAba==='ontem'?' ontem':' para hoje') + ' com os filtros atuais.'}</div>`}
-    ${liveOK===false && vivos.length ? '<p class="hnota">Placar com números aparece quando o site estiver publicado; aqui o selo indica que o jogo está em andamento.</p>' : ''}
+    ${liveOK===false ? '<p class="hnota">Aqui o placar não carrega. <a href="https://jchofmeister.github.io/calendario-esportivo/" target="_blank" rel="noopener"><b>Abrir o JP Sports com placar ao vivo ↗</b></a></p>' : ''}
   </section>`;
 }
 function atualizarHoje(){ const h = document.getElementById('hoje'); if (h) h.innerHTML = hojeHTML(); atualizarTicker(); }
