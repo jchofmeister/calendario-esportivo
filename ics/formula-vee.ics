@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario Esportivo//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F-Vee 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:formula-vee-2027-01-etapa-1@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:F-Vee Etapa 1 – Etapa 1 · Interlagos
+LOCATION:Autódromo de Interlagos\, São Paulo (SP)
+DESCRIPTION:Etapa 1 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-02-etapa-2@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:F-Vee Etapa 2 – Etapa 2 · Cascavel
+LOCATION:Autódromo Zilmar Beux\, Cascavel (PR)
+DESCRIPTION:Etapa 2 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-03-etapa-3@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:F-Vee Etapa 3 – Etapa 3 · Interlagos
+LOCATION:Autódromo de Interlagos\, São Paulo (SP)
+DESCRIPTION:Etapa 3 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-04-etapa-4@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:F-Vee Etapa 4 – Etapa 4 · Interlagos
+LOCATION:Autódromo de Interlagos\, São Paulo (SP)
+DESCRIPTION:Etapa 4 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-05-etapa-5@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:F-Vee Etapa 5 – Etapa 5 · Interlagos
+LOCATION:Autódromo de Interlagos\, São Paulo (SP)
+DESCRIPTION:Etapa 5 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-06-etapa-6@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:F-Vee Etapa 6 – Etapa 6 · Velocitta
+LOCATION:Autódromo Velocitta\, Mogi Guaçu (SP)
+DESCRIPTION:Etapa 6 – Fórmula Vee – Campeonato Paulista 2027.\nO calen
+ dário oficial diz 27/09\, que cai numa segunda-feira\; pode ser 26/09 (do
+ mingo). Confirme perto da data.\nHorário ainda não divulgado: o evento m
+ arca o dia.\nOnde assistir: Fórmula Vee (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-07-etapa-7@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:F-Vee Etapa 7 – Etapa 7 · Goiânia (data estimada)
+LOCATION:Autódromo de Goiânia (GO)
+DESCRIPTION:Etapa 7 – Fórmula Vee – Campeonato Paulista 2027.\nO calen
+ dário oficial diz só 'outubro'\; a data exata ainda não foi divulgada.\
+ nHorário ainda não divulgado: o evento marca o dia.\nOnde assistir: Fór
+ mula Vee (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-vee-2027-08-etapa-8@calendario-esportivo
+DTSTAMP:20270101T002441Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:F-Vee Etapa 8 – Etapa 8 · Interlagos
+LOCATION:Autódromo de Interlagos\, São Paulo (SP)
+DESCRIPTION:Etapa 8 – Fórmula Vee – Campeonato Paulista 2027.\nHorári
+ o ainda não divulgado: o evento marca o dia.\nOnde assistir: Fórmula Vee
+  (YouTube e Instagram).
+CATEGORIES:Fórmula Vee – Campeonato Paulista
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
